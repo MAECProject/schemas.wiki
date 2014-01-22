@@ -9,33 +9,32 @@ The latest several releases of MAEC have included discrete vocabularies relevant
 #### Proposal
 We propose to expand the following existing enumerations with the new entries described below. Note that each updated enumeration and vocabulary will also have its version modified to `1.1`; the previous version of the vocabulary and enumeration will be retained in the schema to ensure backwards compatibility between all version of MAEC 4.x.
 
-## NetworkActionNameEnum
+### NetworkActionNameEnum
 |Value|Description|
 |----|----|
 |send network packet|Specifies the defined action of send a packet on a network.|
 |receive network packet|Specifies the defined action of receiving a packet on a network.|
 
-DeviceDriverActionNameEnum
+### DeviceDriverActionNameEnum
 |Value|Description|
 |----|----|
 |emulate driver|Specifies the defined action of emulating an existing device driver.|
 
-FileActionNameEnum
+### FileActionNameEnum
 |Value|Description|
 |----|----|
 |execute file|Specifies the defined action of executing an existing file.|
 |hide file|Specifies the defined action of hiding an existing file.|
 
-DirectoryActionNameEnum
+### DirectoryActionNameEnum
 |Value|Description|
 |----|----|
 |hide directory|Specifies the defined action of hiding an existing directory.|
 
-ServiceActionNameEnum
+### ServiceActionNameEnum
 |Value|Description|
 |----|----|
 |stop service|Specifies the defined action of stopping a running service.|
-
 
 #### Impact
 There is no expected compatibility impact.
