@@ -9,7 +9,7 @@ The latest several releases of MAEC have included discrete vocabularies relevant
 #### Proposal
 We propose to expand the following existing enumerations with the new entries described below. Note that each updated enumeration and vocabulary will also have its version modified to `1.1`; the previous version of the vocabulary and enumeration will be retained in the schema to ensure backwards compatibility between all version of MAEC 4.x.
 
-### NetworkActionNameEnum
+## NetworkActionNameEnum
 |Value|Description|
 |----|----|
 |send network packet|Specifies the defined action of send a packet on a network.|
