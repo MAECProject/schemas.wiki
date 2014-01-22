@@ -1,7 +1,7 @@
 **Status**: Open  
 **Comment Period Closes**:  January xx, 2014  
 **Affects Backwards Compatibility**: No  
-**Relevant Issue**: https://github.com/MAECProject/schemas/issues/38
+**Relevant Issue**: https://github.com/MAECProject/schemas/issues/23
 
 #### Background Information
 The latest several releases of MAEC have included discrete vocabularies relevant to the description of malware operations with MAEC, including those used for describing the Actions that malware performs when executed. These vocabularies, while expansive, have some entries that have been identified by ourselves or by the MAEC community as being useful to add, in order to have a more complete set of vocabularies for use in accurately capturing malware Actions.
@@ -9,7 +9,7 @@ The latest several releases of MAEC have included discrete vocabularies relevant
 #### Proposal
 We propose to expand the following existing enumerations with the new entries described below. Note that each updated enumeration and vocabulary will also have its version modified to `1.1`; the previous version of the vocabulary and enumeration will be retained in the schema to ensure backwards compatibility between all version of MAEC 4.x.
 
-
+### NetworkActionNameEnum
 |Value|Description|
 |----|----|
 |send network packet|Specifies the defined action of send a packet on a network.|
