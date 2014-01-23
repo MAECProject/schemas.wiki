@@ -25,16 +25,42 @@ We propose to expand the following existing enumerations with the new entries de
 |----|----|
 |execute file|Specifies the defined action of executing an existing file.|
 |hide file|Specifies the defined action of hiding an existing file.|
+|close file|Specifies the defined action of closing an existing file that was opened for reading or writing.|
 
 ### DirectoryActionNameEnum
 |Value|Description|
 |----|----|
 |hide directory|Specifies the defined action of hiding an existing directory.|
 
+### DiskActionNameEnum
+|Value|Description|
+|----|----|
+|emulate disk|Specifies the defined action of emulating an existing disk.|
+|list disks|Specifies the defined action of listing all disks available on a system.|
+|monitor disk|Specifies the defined action of monitoring an existing disk for changes.|
+
 ### ServiceActionNameEnum
 |Value|Description|
 |----|----|
 |stop service|Specifies the defined action of stopping a running service.|
+
+### UserActionNameEnum
+|Value|Description|
+|----|----|
+|change password|Specifies the defined action of changing an existing user's password.|
+|add user to group|Specifies the defined action of adding an existing user to an existing group.|
+|remove user from group|Specifies the defined action of removing an existing user from an existing group.|
+|invoke user privilege|Specifies the defined action of invoking a privilege given to an existing user.|
+
+### HookingActionNameEnum
+|Value|Description|
+|----|----|
+|hide hook|Specifies the defined action of hiding an existing hook.|
+
+### LibraryActionNameEnum
+|Value|Description|
+|----|----|
+|perform api call|Specifies the defined action of performing an api call.|
 
 #### Impact
 There is no expected compatibility impact.
