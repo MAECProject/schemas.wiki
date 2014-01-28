@@ -4,7 +4,7 @@
 **Relevant Issue**: https://github.com/MAECProject/schemas/issues/39
 
 #### Background Information
-Like all software, malware can contains bugs that cause exceptions to be raised when the malware is executed. These exceptions can be caught during malware sandboxing and can provide insight into, for instance, the dependencies that the malware may rely on, or information that may be useful for the purposes of debugging and reverse engineering. Thus, it would be useful to add a structured way of capturing these fatal exceptions in MAEC.
+Like all software, malware can contains bugs that cause exceptions to be raised when the malware is executed. These exceptions can be caught during malware sandboxing and can provide insight into, for instance, the dependencies that the malware may rely on, or information that may be useful for the purposes of debugging and reverse engineering. Thus, it would be useful to add a structured way of capturing these exceptions in MAEC.
 
 #### Proposal
 
