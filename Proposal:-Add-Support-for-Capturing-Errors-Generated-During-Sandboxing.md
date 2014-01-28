@@ -21,7 +21,7 @@ We propose that the new `MalwareExceptionType` will have the following fields:
 |is_fatal|`xs:boolean`|0-1|The is_fatal field specifies whether the exception is fatal; that is, whether it caused the malware instance to terminate.|
 |Exception_Code|`xs:string`|0-1|The Exception_Code field captures the particular code that identifies the type of exception that occurred.|
 |Exception_Type|`xs:string`|0-1|The Exception_Type field captures the type of exception that occurred, as referenced by the exception code captured in the Exception_Code field.|
-|Faulting_Address|`xs:hexBinary`|0-1|The Faulting_Address field captures the memory address that caused the exception.|
+|Faulting_Address|`xs:hexBinary`|0-1|The Faulting_Address field captures the executing memory address that caused the exception.|
 |Description|`xs:string`|0-1|The Description field captures the textual description of the exception that may have been returned.|
 
 #### Impact
