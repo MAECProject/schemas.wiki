@@ -17,7 +17,7 @@ The MAEC schema documentation provides a detailed look at MAEC's schemas, and is
 
 ### Look through the Examples
 
-If you're like many people, there's no substitute for good sample data when working with a new language or tool. The MAEC project has an [examples page](http://maec.mitre.org/language/examples.html) for just that reason, containing a variety of illustrative and more real-world oriented examples for demonstrating specific features and general MAEC usage.
+If you're like many people, there's no substitute for good sample data when working with a new language or tool. The MAEC project has an [examples page](http://maec.mitre.org/language/examples.html) for just that reason, containing a variety of illustrative and real-world oriented examples for demonstrating specific features and general MAEC usage.
 
 ## Next Steps
 Once you understand the core concepts of how MAEC works and have either the schemas or the documentation so you can look up any data model questions, there are a couple options for where to look next:
