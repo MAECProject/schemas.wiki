@@ -1,2 +1,18 @@
 <table>
-<tr><td><b>Description</b></td><td>The 'compromise user data integrity' value indicates that the malware instance is able to compromise a system's user data.</td></tr><tr><td><b>Relationships</b></td><td><ul><li>Child of [[Integrity Violation]] <b>[C]</b></li><li>Parent of [[Corrupt User Data]] <b>[TO]</b></li></ul></td></tr><tr><td><b>References</b></td><td></td></tr><tr><td><b>Examples</b></td><td></td></tr></table>
+    <tr>
+        <td><b>Description</b></td>
+        <td>The 'compromise user data integrity' value indicates that the malware instance is able to compromise a system's user data.</td>
+    </tr>
+    <tr>
+        <td><b>Relationships</b></td>
+        <td><ul><li>Child of [[Integrity Violation]] <b>[C]</b></li><li>Parent of [[Corrupt User Data]] <b>[TO]</b></li></ul></td>
+    </tr>
+    <tr>
+        <td><b>References</b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td><b>Examples</b></td>
+        <td></td>
+    </tr>
+</table>

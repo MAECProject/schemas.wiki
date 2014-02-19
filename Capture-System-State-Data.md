@@ -1,2 +1,18 @@
 <table>
-<tr><td><b>Description</b></td><td>The 'capture system state data' value indicates that the malware instance is able to capture information about a system's state (e.g., from its RAM).</td></tr><tr><td><b>Relationships</b></td><td><ul><li>Child of [[Destruction]] <b>[C]</b></li><li>Parent of [[Capture File System]] <b>[TO]</b></li><li>Parent of [[Capture System Memory]] <b>[TO]</b></li></ul></td></tr><tr><td><b>References</b></td><td></td></tr><tr><td><b>Examples</b></td><td></td></tr></table>
+    <tr>
+        <td><b>Description</b></td>
+        <td>The 'capture system state data' value indicates that the malware instance is able to capture information about a system's state (e.g., from its RAM).</td>
+    </tr>
+    <tr>
+        <td><b>Relationships</b></td>
+        <td><ul><li>Child of [[Destruction]] <b>[C]</b></li><li>Parent of [[Capture File System]] <b>[TO]</b></li><li>Parent of [[Capture System Memory]] <b>[TO]</b></li></ul></td>
+    </tr>
+    <tr>
+        <td><b>References</b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td><b>Examples</b></td>
+        <td></td>
+    </tr>
+</table>

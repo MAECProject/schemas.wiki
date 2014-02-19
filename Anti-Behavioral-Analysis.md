@@ -1,2 +1,18 @@
 <table>
-<tr><td><b>Description</b></td><td>The 'anti-behavioral analysis' Capability indicates that the malware instance is able to prevent behavioral analysis or make it more difficult.</td></tr><tr><td><b>Relationships</b></td><td><ul><li>Parent of [[Infect File]] <b>[SO]</b></li><li>Parent of [[Write Code Into File]] <b>[TO]</b></li><li>Parent of [[Identify File]] <b>[TO]</b></li><li>Parent of [[Modify File]] <b>[TO]</b></li><li>Parent of [[Anti-VM]] <b>[SO]</b></li><li>Parent of [[Detect VM Environment]] <b>[TO]</b></li><li>Parent of [[Prevent Execution in VM]] <b>[TO]</b></li></ul></td></tr><tr><td><b>References</b></td><td></td></tr><tr><td><b>Examples</b></td><td></td></tr></table>
+    <tr>
+        <td><b>Description</b></td>
+        <td>The 'anti-behavioral analysis' Capability indicates that the malware instance is able to prevent behavioral analysis or make it more difficult.</td>
+    </tr>
+    <tr>
+        <td><b>Relationships</b></td>
+        <td><ul><li>Parent of [[Infect File]] <b>[SO]</b></li><li>Parent of [[Write Code Into File]] <b>[TO]</b></li><li>Parent of [[Identify File]] <b>[TO]</b></li><li>Parent of [[Modify File]] <b>[TO]</b></li><li>Parent of [[Anti-VM]] <b>[SO]</b></li><li>Parent of [[Detect VM Environment]] <b>[TO]</b></li><li>Parent of [[Prevent Execution in VM]] <b>[TO]</b></li></ul></td>
+    </tr>
+    <tr>
+        <td><b>References</b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td><b>Examples</b></td>
+        <td></td>
+    </tr>
+</table>
