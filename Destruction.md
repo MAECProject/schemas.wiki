@@ -1,0 +1,2 @@
+<table>
+<tr><td><b>Description</b></td><td>The 'destruction' Capability indicates that the malware instance is able to destroy some aspect of a system.</td></tr><tr><td><b>Relationships</b></td><td><ul><li>Parent of [[Destroy Physical Entity]]</li><li>Parent of [[Destroy Firmware]]</li><li>Parent of [[Destroy Hardware]]</li><li>Parent of [[Capture System State Data]]</li><li>Parent of [[Capture File System]]</li><li>Parent of [[Capture System Memory]]</li></ul></td></tr><tr><td><b>References</b></td><td></td></tr><tr><td><b>Examples</b></td><td></td></tr></table>
