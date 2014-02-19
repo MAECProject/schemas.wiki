@@ -5,7 +5,7 @@
     </tr>
     <tr>
         <td><b>Relationships</b></td>
-        <td><ul><li>Child of [[Probing]] <b>[C]</b></li><li>Parent of [[Map Local Network]] <b>[TO]</b></li><li>Parent of [[Check for Firewall]] <b>[TO]</b></li><li>Parent of [[Check for Network Drives]] <b>[TO]</b></li><li>Parent of [[Check for Proxy]] <b>[TO]</b></li><li>Parent of [[Check for Internet Connectivity]] <b>[TO]</b></li></ul></td>
+        <td><ul><li>Is a [Strategic Objective] (Malware-Capabilities)</li><li>Child of [[Probing]] <b>[C]</b></li><li>Parent of [[Map Local Network]] <b>[TO]</b></li><li>Parent of [[Check for Firewall]] <b>[TO]</b></li><li>Parent of [[Check for Network Drives]] <b>[TO]</b></li><li>Parent of [[Check for Proxy]] <b>[TO]</b></li><li>Parent of [[Check for Internet Connectivity]] <b>[TO]</b></li></ul></td>
     </tr>
     <tr>
         <td><b>References</b></td>

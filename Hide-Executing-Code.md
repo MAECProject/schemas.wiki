@@ -5,7 +5,7 @@
     </tr>
     <tr>
         <td><b>Relationships</b></td>
-        <td><ul><li>Child of [[Anti-Detection]] <b>[C]</b></li><li>Parent of [[Execute Before/External to Kernel/Hypervisor]] <b>[TO]</b></li><li>Parent of [[Hide Processes]] <b>[TO]</b></li><li>Parent of [[Execute Stealthy Code]] <b>[TO]</b></li><li>Parent of [[Hide Userspace Libraries]] <b>[TO]</b></li><li>Parent of [[Execute Non-Main CPU Code]] <b>[TO]</b></li><li>Parent of [[Hide Kernel Modules]] <b>[TO]</b></li><li>Parent of [[Hide Services]] <b>[TO]</b></li><li>Parent of [[Hide Threads]] <b>[TO]</b></li></ul></td>
+        <td><ul><li>Is a [Strategic Objective] (Malware-Capabilities)</li><li>Child of [[Anti-Detection]] <b>[C]</b></li><li>Parent of [[Execute Before/External to Kernel/Hypervisor]] <b>[TO]</b></li><li>Parent of [[Hide Processes]] <b>[TO]</b></li><li>Parent of [[Execute Stealthy Code]] <b>[TO]</b></li><li>Parent of [[Hide Userspace Libraries]] <b>[TO]</b></li><li>Parent of [[Execute Non-Main CPU Code]] <b>[TO]</b></li><li>Parent of [[Hide Kernel Modules]] <b>[TO]</b></li><li>Parent of [[Hide Services]] <b>[TO]</b></li><li>Parent of [[Hide Threads]] <b>[TO]</b></li></ul></td>
     </tr>
     <tr>
         <td><b>References</b></td>

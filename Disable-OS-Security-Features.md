@@ -5,7 +5,7 @@
     </tr>
     <tr>
         <td><b>Relationships</b></td>
-        <td><ul><li>Child of [[Security Degradation]] <b>[C]</b></li><li>Parent of [[Disable System File Overwrite Protection]] <b>[TO]</b></li><li>Parent of [[Disable OS Security Alerts]] <b>[TO]</b></li><li>Parent of [[Disable Kernel Patching Protection]] <b>[TO]</b></li><li>Parent of [[Disable User Account Control]] <b>[TO]</b></li></ul></td>
+        <td><ul><li>Is a [Strategic Objective] (Malware-Capabilities)</li><li>Child of [[Security Degradation]] <b>[C]</b></li><li>Parent of [[Disable System File Overwrite Protection]] <b>[TO]</b></li><li>Parent of [[Disable OS Security Alerts]] <b>[TO]</b></li><li>Parent of [[Disable Kernel Patching Protection]] <b>[TO]</b></li><li>Parent of [[Disable User Account Control]] <b>[TO]</b></li></ul></td>
     </tr>
     <tr>
         <td><b>References</b></td>

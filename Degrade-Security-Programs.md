@@ -5,7 +5,7 @@
     </tr>
     <tr>
         <td><b>Relationships</b></td>
-        <td><ul><li>Child of [[Security Degradation]] <b>[C]</b></li><li>Parent of [[Gather Security Product Info]] <b>[TO]</b></li><li>Parent of [[Prevent Access to Security Websites]] <b>[TO]</b></li><li>Parent of [[Modify Security Program Configuration]] <b>[TO]</b></li><li>Parent of [[Prevent Security Program from Running]] <b>[TO]</b></li><li>Parent of [[Stop Execution of Security Program]] <b>[TO]</b></li></ul></td>
+        <td><ul><li>Is a [Strategic Objective] (Malware-Capabilities)</li><li>Child of [[Security Degradation]] <b>[C]</b></li><li>Parent of [[Gather Security Product Info]] <b>[TO]</b></li><li>Parent of [[Prevent Access to Security Websites]] <b>[TO]</b></li><li>Parent of [[Modify Security Program Configuration]] <b>[TO]</b></li><li>Parent of [[Prevent Security Program from Running]] <b>[TO]</b></li><li>Parent of [[Stop Execution of Security Program]] <b>[TO]</b></li></ul></td>
     </tr>
     <tr>
         <td><b>References</b></td>

@@ -5,7 +5,7 @@
     </tr>
     <tr>
         <td><b>Relationships</b></td>
-        <td><ul><li>Child of [[Infection/Propagation]] <b>[C]</b></li><li>Parent of [[Perform Autonomous Remote Infection]] <b>[TO]</b></li><li>Parent of [[Inventory Victims]] <b>[TO]</b></li><li>Parent of [[Identify Target Machine(s)]] <b>[TO]</b></li><li>Parent of [[Perform Social-engineering Based Remote Infection]] <b>[TO]</b></li></ul></td>
+        <td><ul><li>Is a [Strategic Objective] (Malware-Capabilities)</li><li>Child of [[Infection/Propagation]] <b>[C]</b></li><li>Parent of [[Perform Autonomous Remote Infection]] <b>[TO]</b></li><li>Parent of [[Inventory Victims]] <b>[TO]</b></li><li>Parent of [[Identify Target Machine(s)]] <b>[TO]</b></li><li>Parent of [[Perform Social-engineering Based Remote Infection]] <b>[TO]</b></li></ul></td>
     </tr>
     <tr>
         <td><b>References</b></td>

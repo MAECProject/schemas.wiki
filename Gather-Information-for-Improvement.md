@@ -5,7 +5,7 @@
     </tr>
     <tr>
         <td><b>Relationships</b></td>
-        <td><ul><li>Child of [[Persistence]] <b>[C]</b></li><li>Parent of [[Drop/Retrieve Debug Log File]] <b>[TO]</b></li></ul></td>
+        <td><ul><li>Is a [Strategic Objective] (Malware-Capabilities)</li><li>Child of [[Persistence]] <b>[C]</b></li><li>Parent of [[Drop/Retrieve Debug Log File]] <b>[TO]</b></li></ul></td>
     </tr>
     <tr>
         <td><b>References</b></td>

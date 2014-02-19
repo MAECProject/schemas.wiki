@@ -5,7 +5,7 @@
     </tr>
     <tr>
         <td><b>Relationships</b></td>
-        <td><ul><li>Child of [[Machine Access/Control]] <b>[C]</b></li></ul></td>
+        <td><ul><li>Is a [Strategic Objective] (Malware-Capabilities)</li><li>Child of [[Machine Access/Control]] <b>[C]</b></li></ul></td>
     </tr>
     <tr>
         <td><b>References</b></td>

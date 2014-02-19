@@ -5,7 +5,7 @@
     </tr>
     <tr>
         <td><b>Relationships</b></td>
-        <td><ul><li>Child of [[Data Theft]] <b>[C]</b></li><li>Parent of [[Steal Serial Numbers]] <b>[TO]</b></li><li>Parent of [[Steal Documents]] <b>[TO]</b></li><li>Parent of [[Steal Database Content]] <b>[TO]</b></li><li>Parent of [[Steal Cryptocurrency Data]] <b>[TO]</b></li><li>Parent of [[Steal Images]] <b>[TO]</b></li></ul></td>
+        <td><ul><li>Is a [Strategic Objective] (Malware-Capabilities)</li><li>Child of [[Data Theft]] <b>[C]</b></li><li>Parent of [[Steal Serial Numbers]] <b>[TO]</b></li><li>Parent of [[Steal Documents]] <b>[TO]</b></li><li>Parent of [[Steal Database Content]] <b>[TO]</b></li><li>Parent of [[Steal Cryptocurrency Data]] <b>[TO]</b></li><li>Parent of [[Steal Images]] <b>[TO]</b></li></ul></td>
     </tr>
     <tr>
         <td><b>References</b></td>

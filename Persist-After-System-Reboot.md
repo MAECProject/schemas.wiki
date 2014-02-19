@@ -5,7 +5,7 @@
     </tr>
     <tr>
         <td><b>Relationships</b></td>
-        <td><ul><li>Child of [[Persistence]] <b>[C]</b></li><li>Child of [[Persist to Continuously Execute on System]] <b>[TO]</b></li></ul></td>
+        <td><ul><li>Is a [Tactical Objective] (Malware-Capabilities)</li><li>Child of [[Persistence]] <b>[C]</b></li><li>Child of [[Persist to Continuously Execute on System]] <b>[TO]</b></li></ul></td>
     </tr>
     <tr>
         <td><b>References</b></td>

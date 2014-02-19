@@ -5,7 +5,7 @@
     </tr>
     <tr>
         <td><b>Relationships</b></td>
-        <td><ul><li>Parent of [[Patch Operating System File(s)]] <b>[SO]</b></li><li>Parent of [[Remove Traces of Infection]] <b>[SO]</b></li><li>Parent of [[Remove System Artifacts]] <b>[TO]</b></li><li>Parent of [[Remove Self]] <b>[TO]</b></li><li>Parent of [[Lay Dormant]] <b>[SO]</b></li><li>Parent of [[Install Other Components]] <b>[SO]</b></li><li>Parent of [[Install Secondary Module]] <b>[TO]</b></li><li>Parent of [[Install Secondary Malware]] <b>[TO]</b></li><li>Parent of [[Install Legitimate Software]] <b>[TO]</b></li><li>Parent of [[Suicide Exit]] <b>[SO]</b></li><li>Parent of [[Log Activity]] <b>[SO]</b></li></ul></td>
+        <td><ul><li>Is a [Capability] (Malware-Capabilities)</li><li>Parent of [[Patch Operating System File(s)]] <b>[SO]</b></li><li>Parent of [[Remove Traces of Infection]] <b>[SO]</b></li><li>Parent of [[Remove System Artifacts]] <b>[TO]</b></li><li>Parent of [[Remove Self]] <b>[TO]</b></li><li>Parent of [[Lay Dormant]] <b>[SO]</b></li><li>Parent of [[Install Other Components]] <b>[SO]</b></li><li>Parent of [[Install Secondary Module]] <b>[TO]</b></li><li>Parent of [[Install Secondary Malware]] <b>[TO]</b></li><li>Parent of [[Install Legitimate Software]] <b>[TO]</b></li><li>Parent of [[Suicide Exit]] <b>[SO]</b></li><li>Parent of [[Log Activity]] <b>[SO]</b></li></ul></td>
     </tr>
     <tr>
         <td><b>References</b></td>

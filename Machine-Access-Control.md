@@ -5,7 +5,7 @@
     </tr>
     <tr>
         <td><b>Relationships</b></td>
-        <td><ul><li>Parent of [[Control Local Machine]] <b>[SO]</b></li><li>Parent of [[Control Machine via Remote Command]] <b>[TO]</b></li><li>Parent of [[Install Backdoor]] <b>[SO]</b></li></ul></td>
+        <td><ul><li>Is a [Capability] (Malware-Capabilities)</li><li>Parent of [[Control Local Machine]] <b>[SO]</b></li><li>Parent of [[Control Machine via Remote Command]] <b>[TO]</b></li><li>Parent of [[Install Backdoor]] <b>[SO]</b></li></ul></td>
     </tr>
     <tr>
         <td><b>References</b></td>
