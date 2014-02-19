@@ -1,0 +1,2 @@
+<table>
+<tr><td><b>Description</b></td><td>The 'install backdoor' value indicates that the malware instance is able to install a backdoor, capable of providing covert remote access to the machine on which it is resident.</td></tr><tr><td><b>Relationships</b></td><td><ul><li>Child of [[Machine Access/Control]] <b>[C]</b></li></ul></td></tr><tr><td><b>References</b></td><td></td></tr><tr><td><b>Examples</b></td><td></td></tr></table>
