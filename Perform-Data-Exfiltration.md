@@ -5,7 +5,7 @@
     </tr>
     <tr>
         <td><b>Relationships</b></td>
-        <td><ul><li>Child of [[Secondary Operation]] <b>[C]</b></li><li>Parent of [[Exfiltrate via Covert Channel]] <b>[TO]</b></li><li>Parent of [[Exfiltrate via Fax]] <b>[TO]</b></li><li>Parent of [[Exfiltrate via Physical Media]] <b>[TO]</b></li><li>Parent of [[Exfiltrate via Dumpster Dive]] <b>[TO]</b></li><li>Parent of [[Exfiltrate via Network]] <b>[TO]</b></li><li>Parent of [[Exfiltrate via VoIP/Phone]] <b>[TO]</b></li></ul></td>
+        <td><ul><li>Child of [[Data Exfiltration]] <b>[C]</b></li><li>Parent of [[Exfiltrate via Covert Channel]] <b>[TO]</b></li><li>Parent of [[Exfiltrate via Fax]] <b>[TO]</b></li><li>Parent of [[Exfiltrate via Physical Media]] <b>[TO]</b></li><li>Parent of [[Exfiltrate via Dumpster Dive]] <b>[TO]</b></li><li>Parent of [[Exfiltrate via Network]] <b>[TO]</b></li><li>Parent of [[Exfiltrate via VoIP/Phone]] <b>[TO]</b></li></ul></td>
     </tr>
     <tr>
         <td><b>References</b></td>

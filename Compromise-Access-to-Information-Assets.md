@@ -5,7 +5,7 @@
     </tr>
     <tr>
         <td><b>Relationships</b></td>
-        <td><ul><li>Child of [[Fraud]] <b>[C]</b></li><li>Child of [[Compromise Data Availability]] <b>[TO]</b></li></ul></td>
+        <td><ul><li>Child of [[Availability Violation]] <b>[C]</b></li><li>Child of [[Compromise Data Availability]] <b>[TO]</b></li></ul></td>
     </tr>
     <tr>
         <td><b>References</b></td>

@@ -5,7 +5,7 @@
     </tr>
     <tr>
         <td><b>Relationships</b></td>
-        <td><ul><li>Parent of [[Anti-Debugging]] <b>[SO]</b></li><li>Parent of [[Detect Debugging]] <b>[TO]</b></li><li>Parent of [[Prevent Debugging]] <b>[TO]</b></li><li>Parent of [[Anti-Sandbox]] <b>[SO]</b></li><li>Parent of [[Overload Sandbox]] <b>[TO]</b></li><li>Parent of [[Prevent Execution in Sandbox]] <b>[TO]</b></li><li>Parent of [[Detect Sandbox Environment]] <b>[TO]</b></li><li>Parent of [[Anti-Disassembly]] <b>[SO]</b></li><li>Parent of [[Defeat Linear Disassembler]] <b>[TO]</b></li><li>Parent of [[Defeat Call Graph Generation]] <b>[TO]</b></li><li>Parent of [[Defeat Flow-oriented (Recursive Traversal) Disassembler]] <b>[TO]</b></li><li>Parent of [[Obfuscate Imports]] <b>[TO]</b></li><li>Parent of [[Restructure Arrays]] <b>[TO]</b></li></ul></td>
+        <td><ul><li>Parent of [[Anti-Debugging]] <b>[SO]</b></li><li>Parent of [[Detect Debugging]] <b>[TO]</b></li><li>Parent of [[Prevent Debugging]] <b>[TO]</b></li><li>Parent of [[Code Obfuscation]] <b>[SO]</b></li><li>Parent of [[Transform Control Flow]] <b>[TO]</b></li><li>Parent of [[Obfuscate Instructions]] <b>[TO]</b></li><li>Parent of [[Obfuscate Runtime Code]] <b>[TO]</b></li><li>Parent of [[Anti-Disassembly]] <b>[SO]</b></li><li>Parent of [[Defeat Linear Disassembler]] <b>[TO]</b></li><li>Parent of [[Defeat Call Graph Generation]] <b>[TO]</b></li><li>Parent of [[Defeat Flow-oriented (Recursive Traversal) Disassembler]] <b>[TO]</b></li><li>Parent of [[Obfuscate Imports]] <b>[TO]</b></li><li>Parent of [[Restructure Arrays]] <b>[TO]</b></li></ul></td>
     </tr>
     <tr>
         <td><b>References</b></td>

@@ -5,7 +5,7 @@
     </tr>
     <tr>
         <td><b>Relationships</b></td>
-        <td><ul><li>Child of [[Machine Access/Control]] <b>[C]</b></li><li>Child of [[Receive Data from C2 Server]] <b>[TO]</b></li></ul></td>
+        <td><ul><li>Child of [[Command and Control]] <b>[C]</b></li><li>Child of [[Receive Data from C2 Server]] <b>[TO]</b></li></ul></td>
     </tr>
     <tr>
         <td><b>References</b></td>

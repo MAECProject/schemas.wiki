@@ -5,7 +5,7 @@
     </tr>
     <tr>
         <td><b>Relationships</b></td>
-        <td><ul><li>Parent of [[Compromise Data Availability]] <b>[SO]</b></li><li>Parent of [[Compromise Access to Information Assets]] <b>[TO]</b></li><li>Parent of [[Premium Rate Fraud]] <b>[SO]</b></li><li>Parent of [[Access Premium Service]] <b>[TO]</b></li></ul></td>
+        <td><ul><li>Parent of [[Premium Rate Fraud]] <b>[SO]</b></li><li>Parent of [[Access Premium Service]] <b>[TO]</b></li><li>Parent of [[Click Fraud]] <b>[SO]</b></li></ul></td>
     </tr>
     <tr>
         <td><b>References</b></td>

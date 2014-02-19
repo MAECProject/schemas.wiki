@@ -5,7 +5,7 @@
     </tr>
     <tr>
         <td><b>Relationships</b></td>
-        <td><ul><li>Parent of [[Control Local Machine]] <b>[SO]</b></li><li>Parent of [[Control Machine via Remote Command]] <b>[TO]</b></li><li>Parent of [[Search For Remote Machines]] <b>[SO]</b></li></ul></td>
+        <td><ul><li>Parent of [[Access Remote Machine]] <b>[SO]</b></li><li>Parent of [[Compromise Remote Machine]] <b>[TO]</b></li><li>Parent of [[Search For Remote Machines]] <b>[SO]</b></li></ul></td>
     </tr>
     <tr>
         <td><b>References</b></td>

@@ -5,7 +5,7 @@
     </tr>
     <tr>
         <td><b>Relationships</b></td>
-        <td><ul><li>Parent of [[Code Obfuscation]] <b>[SO]</b></li><li>Parent of [[Transform Control Flow]] <b>[TO]</b></li><li>Parent of [[Obfuscate Instructions]] <b>[TO]</b></li><li>Parent of [[Obfuscate Runtime Code]] <b>[TO]</b></li><li>Parent of [[Prevent Malware Artifact Deletion]] <b>[SO]</b></li><li>Parent of [[Prevent Registry Deletion]] <b>[TO]</b></li><li>Parent of [[Prevent File Deletion]] <b>[TO]</b></li><li>Parent of [[Prevent API Unhooking]] <b>[TO]</b></li></ul></td>
+        <td><ul><li>Parent of [[Prevent Malware Artifact Access]] <b>[SO]</b></li><li>Parent of [[Prevent Registry Access]] <b>[TO]</b></li><li>Parent of [[Prevent File Access]] <b>[TO]</b></li><li>Parent of [[Prevent Memory Access]] <b>[TO]</b></li><li>Parent of [[Prevent Malware Artifact Deletion]] <b>[SO]</b></li><li>Parent of [[Prevent Registry Deletion]] <b>[TO]</b></li><li>Parent of [[Prevent File Deletion]] <b>[TO]</b></li><li>Parent of [[Prevent API Unhooking]] <b>[TO]</b></li></ul></td>
     </tr>
     <tr>
         <td><b>References</b></td>

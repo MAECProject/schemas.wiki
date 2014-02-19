@@ -5,7 +5,7 @@
     </tr>
     <tr>
         <td><b>Relationships</b></td>
-        <td><ul><li>Parent of [[Destroy Physical Entity]] <b>[SO]</b></li><li>Parent of [[Destroy Firmware]] <b>[TO]</b></li><li>Parent of [[Destroy Hardware]] <b>[TO]</b></li><li>Parent of [[Capture System State Data]] <b>[SO]</b></li><li>Parent of [[Capture File System]] <b>[TO]</b></li><li>Parent of [[Capture System Memory]] <b>[TO]</b></li></ul></td>
+        <td><ul><li>Parent of [[Destroy Physical Entity]] <b>[SO]</b></li><li>Parent of [[Destroy Firmware]] <b>[TO]</b></li><li>Parent of [[Destroy Hardware]] <b>[TO]</b></li><li>Parent of [[Destroy Virtual Entity]] <b>[SO]</b></li><li>Parent of [[Erase Data]] <b>[TO]</b></li></ul></td>
     </tr>
     <tr>
         <td><b>References</b></td>

@@ -5,7 +5,7 @@
     </tr>
     <tr>
         <td><b>Relationships</b></td>
-        <td><ul><li>Child of [[Privilege Escalation]] <b>[C]</b></li><li>Parent of [[Compromise Remote Machine]] <b>[TO]</b></li></ul></td>
+        <td><ul><li>Child of [[Remote Machine Manipulation]] <b>[C]</b></li><li>Parent of [[Compromise Remote Machine]] <b>[TO]</b></li></ul></td>
     </tr>
     <tr>
         <td><b>References</b></td>

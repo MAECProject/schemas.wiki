@@ -5,7 +5,7 @@
     </tr>
     <tr>
         <td><b>Relationships</b></td>
-        <td><ul><li>Parent of [[Infect Remote Machine]] <b>[SO]</b></li><li>Parent of [[Perform Autonomous Remote Infection]] <b>[TO]</b></li><li>Parent of [[Inventory Victims]] <b>[TO]</b></li><li>Parent of [[Identify Target Machine(s)]] <b>[TO]</b></li><li>Parent of [[Perform Social-engineering Based Remote Infection]] <b>[TO]</b></li></ul></td>
+        <td><ul><li>Parent of [[Infect File]] <b>[SO]</b></li><li>Parent of [[Write Code Into File]] <b>[TO]</b></li><li>Parent of [[Identify File]] <b>[TO]</b></li><li>Parent of [[Modify File]] <b>[TO]</b></li><li>Parent of [[Infect Remote Machine]] <b>[SO]</b></li><li>Parent of [[Perform Autonomous Remote Infection]] <b>[TO]</b></li><li>Parent of [[Inventory Victims]] <b>[TO]</b></li><li>Parent of [[Identify Target Machine(s)]] <b>[TO]</b></li><li>Parent of [[Perform Social-engineering Based Remote Infection]] <b>[TO]</b></li></ul></td>
     </tr>
     <tr>
         <td><b>References</b></td>

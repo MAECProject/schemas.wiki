@@ -5,7 +5,7 @@
     </tr>
     <tr>
         <td><b>Relationships</b></td>
-        <td><ul><li>Child of [[Anti-Behavioral Analysis]] <b>[C]</b></li><li>Parent of [[Write Code Into File]] <b>[TO]</b></li><li>Parent of [[Identify File]] <b>[TO]</b></li><li>Parent of [[Modify File]] <b>[TO]</b></li></ul></td>
+        <td><ul><li>Child of [[Infection/Propagation]] <b>[C]</b></li><li>Parent of [[Write Code Into File]] <b>[TO]</b></li><li>Parent of [[Identify File]] <b>[TO]</b></li><li>Parent of [[Modify File]] <b>[TO]</b></li></ul></td>
     </tr>
     <tr>
         <td><b>References</b></td>

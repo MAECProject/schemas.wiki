@@ -5,7 +5,7 @@
     </tr>
     <tr>
         <td><b>Relationships</b></td>
-        <td><ul><li>Child of [[Anti-Code Analysis]] <b>[C]</b></li><li>Child of [[Anti-Sandbox]] <b>[TO]</b></li></ul></td>
+        <td><ul><li>Child of [[Anti-Behavioral Analysis]] <b>[C]</b></li><li>Child of [[Anti-Sandbox]] <b>[TO]</b></li></ul></td>
     </tr>
     <tr>
         <td><b>References</b></td>

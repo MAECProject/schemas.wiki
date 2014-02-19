@@ -5,7 +5,7 @@
     </tr>
     <tr>
         <td><b>Relationships</b></td>
-        <td><ul><li>Child of [[Secondary Operation]] <b>[C]</b></li><li>Child of [[Perform Data Exfiltration]] <b>[TO]</b></li></ul></td>
+        <td><ul><li>Child of [[Data Exfiltration]] <b>[C]</b></li><li>Child of [[Perform Data Exfiltration]] <b>[TO]</b></li></ul></td>
     </tr>
     <tr>
         <td><b>References</b></td>
