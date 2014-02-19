@@ -9,7 +9,7 @@
     </tr>
     <tr>
         <td><b>References</b></td>
-        <td></td>
+        <td><a href="https://github.com/MAECProject/schemas/wiki/Malware-Capabilities">Crowdstrike; End-to-End Analysis of a DGA Malware Family.</a></td>
     </tr>
     <tr>
         <td><b>Examples</b></td>
