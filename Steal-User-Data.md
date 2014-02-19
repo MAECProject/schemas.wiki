@@ -5,7 +5,7 @@
     </tr>
     <tr>
         <td><b>Relationships</b></td>
-        <td><ul><li>Is a [Strategic Objective] (Malware-Capabilities)</li><li>Child of [[Data Theft]] <b>[C]</b></li><li>Parent of [[Steal Dialed Phone Numbers]] <b>[TO]</b></li><li>Parent of [[Steal Email Data]] <b>[TO]</b></li><li>Parent of [[Steal SMS Database]] <b>[TO]</b></li><li>Parent of [[Steal Browser Cache]] <b>[TO]</b></li><li>Parent of [[Steal Browser History]] <b>[TO]</b></li><li>Parent of [[Steal Referrer URLs]] <b>[TO]</b></li><li>Parent of [[Steal Contact List Data]] <b>[TO]</b></li></ul></td>
+        <td><ul><li>Is a <a href="https://github.com/MAECProject/schemas/wiki/Malware-Capabilities">Strategic Objective</a></li><li>Child of [[Data Theft]] <b>[C]</b></li><li>Parent of [[Steal Dialed Phone Numbers]] <b>[TO]</b></li><li>Parent of [[Steal Email Data]] <b>[TO]</b></li><li>Parent of [[Steal SMS Database]] <b>[TO]</b></li><li>Parent of [[Steal Browser Cache]] <b>[TO]</b></li><li>Parent of [[Steal Browser History]] <b>[TO]</b></li><li>Parent of [[Steal Referrer URLs]] <b>[TO]</b></li><li>Parent of [[Steal Contact List Data]] <b>[TO]</b></li></ul></td>
     </tr>
     <tr>
         <td><b>References</b></td>

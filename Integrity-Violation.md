@@ -5,7 +5,7 @@
     </tr>
     <tr>
         <td><b>Relationships</b></td>
-        <td><ul><li>Is a [Capability] (Malware-Capabilities)</li><li>Parent of [[Compromise System Data Integrity]] <b>[SO]</b></li><li>Parent of [[Corrupt System Data]] <b>[TO]</b></li><li>Parent of [[Annoy User]] <b>[SO]</b></li><li>Parent of [[Annoy Remote User]] <b>[TO]</b></li><li>Parent of [[Annoy Local System User]] <b>[TO]</b></li><li>Parent of [[Compromise Network Operational Integrity]] <b>[SO]</b></li><li>Parent of [[Intercept/Manipulate Network Traffic]] <b>[TO]</b></li><li>Parent of [[Compromise User Data Integrity]] <b>[SO]</b></li><li>Parent of [[Corrupt User Data]] <b>[TO]</b></li><li>Parent of [[Compromise System Operational Integrity]] <b>[SO]</b></li><li>Parent of [[Subvert System]] <b>[TO]</b></li></ul></td>
+        <td><ul><li>Is a <a href="https://github.com/MAECProject/schemas/wiki/Malware-Capabilities">Capability</a></li><li>Parent of [[Compromise System Data Integrity]] <b>[SO]</b></li><li>Parent of [[Corrupt System Data]] <b>[TO]</b></li><li>Parent of [[Annoy User]] <b>[SO]</b></li><li>Parent of [[Annoy Remote User]] <b>[TO]</b></li><li>Parent of [[Annoy Local System User]] <b>[TO]</b></li><li>Parent of [[Compromise Network Operational Integrity]] <b>[SO]</b></li><li>Parent of [[Intercept/Manipulate Network Traffic]] <b>[TO]</b></li><li>Parent of [[Compromise User Data Integrity]] <b>[SO]</b></li><li>Parent of [[Corrupt User Data]] <b>[TO]</b></li><li>Parent of [[Compromise System Operational Integrity]] <b>[SO]</b></li><li>Parent of [[Subvert System]] <b>[TO]</b></li></ul></td>
     </tr>
     <tr>
         <td><b>References</b></td>

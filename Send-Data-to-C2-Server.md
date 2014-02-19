@@ -5,7 +5,7 @@
     </tr>
     <tr>
         <td><b>Relationships</b></td>
-        <td><ul><li>Is a [Strategic Objective] (Malware-Capabilities)</li><li>Child of [[Command and Control]] <b>[C]</b></li><li>Parent of [[Send System Information]] <b>[TO]</b></li><li>Parent of [[Send Heartbeat Data]] <b>[TO]</b></li><li>Parent of [[Check for Payload]] <b>[TO]</b></li></ul></td>
+        <td><ul><li>Is a <a href="https://github.com/MAECProject/schemas/wiki/Malware-Capabilities">Strategic Objective</a></li><li>Child of [[Command and Control]] <b>[C]</b></li><li>Parent of [[Send System Information]] <b>[TO]</b></li><li>Parent of [[Send Heartbeat Data]] <b>[TO]</b></li><li>Parent of [[Check for Payload]] <b>[TO]</b></li></ul></td>
     </tr>
     <tr>
         <td><b>References</b></td>

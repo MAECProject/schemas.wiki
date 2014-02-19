@@ -5,7 +5,7 @@
     </tr>
     <tr>
         <td><b>Relationships</b></td>
-        <td><ul><li>Is a [Capability] (Malware-Capabilities)</li><li>Parent of [[Premium Rate Fraud]] <b>[SO]</b></li><li>Parent of [[Access Premium Service]] <b>[TO]</b></li><li>Parent of [[Click Fraud]] <b>[SO]</b></li></ul></td>
+        <td><ul><li>Is a <a href="https://github.com/MAECProject/schemas/wiki/Malware-Capabilities">Capability</a></li><li>Parent of [[Premium Rate Fraud]] <b>[SO]</b></li><li>Parent of [[Access Premium Service]] <b>[TO]</b></li><li>Parent of [[Click Fraud]] <b>[SO]</b></li></ul></td>
     </tr>
     <tr>
         <td><b>References</b></td>

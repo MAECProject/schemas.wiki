@@ -5,7 +5,7 @@
     </tr>
     <tr>
         <td><b>Relationships</b></td>
-        <td><ul><li>Is a [Strategic Objective] (Malware-Capabilities)</li><li>Child of [[Anti-Behavioral Analysis]] <b>[C]</b></li><li>Parent of [[Detect VM Environment]] <b>[TO]</b></li><li>Parent of [[Prevent Execution in VM]] <b>[TO]</b></li></ul></td>
+        <td><ul><li>Is a <a href="https://github.com/MAECProject/schemas/wiki/Malware-Capabilities">Strategic Objective</a></li><li>Child of [[Anti-Behavioral Analysis]] <b>[C]</b></li><li>Parent of [[Detect VM Environment]] <b>[TO]</b></li><li>Parent of [[Prevent Execution in VM]] <b>[TO]</b></li></ul></td>
     </tr>
     <tr>
         <td><b>References</b></td>
