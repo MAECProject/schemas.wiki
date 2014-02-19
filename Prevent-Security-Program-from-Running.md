@@ -1,0 +1,18 @@
+<table>
+    <tr>
+        <td><b>Description</b></td>
+        <td>The 'prevent security program from running' value indicates that the malware instance is able to prevent one or more security programs from running on a system.</td>
+    </tr>
+    <tr>
+        <td><b>Relationships</b></td>
+        <td><ul><li>Child of [[Command and Control]] <b>[C]</b></li><li>Child of [[Degrade Security Programs]] <b>[TO]</b></li></ul></td>
+    </tr>
+    <tr>
+        <td><b>References</b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td><b>Examples</b></td>
+        <td></td>
+    </tr>
+</table>

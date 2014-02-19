@@ -1,0 +1,18 @@
+<table>
+    <tr>
+        <td><b>Description</b></td>
+        <td>The 'steal browser history' value indicates that the malware instance is able to steal a user's browser history.</td>
+    </tr>
+    <tr>
+        <td><b>Relationships</b></td>
+        <td><ul><li>Child of [[Data Theft]] <b>[C]</b></li><li>Child of [[Steal User Data]] <b>[TO]</b></li></ul></td>
+    </tr>
+    <tr>
+        <td><b>References</b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td><b>Examples</b></td>
+        <td></td>
+    </tr>
+</table>

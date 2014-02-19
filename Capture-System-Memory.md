@@ -1,0 +1,18 @@
+<table>
+    <tr>
+        <td><b>Description</b></td>
+        <td>The 'capture system memory' value indicates that the malware instance is able to capture data from a system's RAM.</td>
+    </tr>
+    <tr>
+        <td><b>Relationships</b></td>
+        <td><ul><li>Child of [[Destruction]] <b>[C]</b></li><li>Child of [[Capture System State Data]] <b>[TO]</b></li></ul></td>
+    </tr>
+    <tr>
+        <td><b>References</b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td><b>Examples</b></td>
+        <td></td>
+    </tr>
+</table>

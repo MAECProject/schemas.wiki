@@ -1,0 +1,18 @@
+<table>
+    <tr>
+        <td><b>Description</b></td>
+        <td>The 'execute non-main cpu code' value indicates that the malware instance is able to execute some or all of its code on a secondary, non CPU processor (e.g., a GPU).</td>
+    </tr>
+    <tr>
+        <td><b>Relationships</b></td>
+        <td><ul><li>Child of [[Anti-Detection]] <b>[C]</b></li><li>Child of [[Hide Executing Code]] <b>[TO]</b></li></ul></td>
+    </tr>
+    <tr>
+        <td><b>References</b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td><b>Examples</b></td>
+        <td></td>
+    </tr>
+</table>

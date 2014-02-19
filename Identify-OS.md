@@ -1,0 +1,18 @@
+<table>
+    <tr>
+        <td><b>Description</b></td>
+        <td>The 'identify os' value indicates that the malware instance is able to identify the operating system under which it executes.</td>
+    </tr>
+    <tr>
+        <td><b>Relationships</b></td>
+        <td><ul><li>Child of [[Probing]] <b>[C]</b></li><li>Child of [[Probe Host Configuration]] <b>[TO]</b></li></ul></td>
+    </tr>
+    <tr>
+        <td><b>References</b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td><b>Examples</b></td>
+        <td></td>
+    </tr>
+</table>
