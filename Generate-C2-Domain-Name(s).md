@@ -13,7 +13,7 @@
     </tr>
     <tr>
         <td><b>References</b></td>
-        <td></td>
+        <td><a href="https://media.blackhat.com/us-13/US-13-Geffner-End-To-End-Analysis-of-a-Domain-Generating-Algorithm-Malware-Family-WP.pdf">Crowdstrike; End-to-End Analysis of a DGA Malware Family.</a></td>
     </tr>
     <tr>
         <td><b>Examples</b></td>
