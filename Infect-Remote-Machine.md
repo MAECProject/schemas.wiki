@@ -9,7 +9,7 @@
     </tr>
     <tr>
         <td><b>Properties</b></td>
-        <td><ul><li>Infection Targeting: (The type of targeting employed by the Objective; i.e. whether the targeted machines are randomly selected or chosen from some particular set)</li></ul></td>
+        <td><ul><li>Infection Targeting: (The type of targeting employed by the Objective; i.e. whether the targeted machines are randomly selected or chosen from some particular set)</li><li>Autonomy: (The type of autonomy employed by the Objective; i.e. whether the remote infection is performed autonomously or through some trigger or intervention)</li></ul></td>
     </tr>
     <tr>
         <td><b>References</b></td>
