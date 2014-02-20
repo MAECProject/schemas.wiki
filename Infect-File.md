@@ -9,7 +9,7 @@
     </tr>
     <tr>
         <td><b>Properties</b></td>
-        <td><ul></ul></td>
+        <td><ul><li>Targeted File Type: (The type of files targeted by the Objective)</li><li>Targeted File Architecture Type: (The type of file architecture (e.g. x86 or x64) targeted by the Objective)</li><li>File Infection Type: (The type of file infection employed by the Objective (e.g. prepending or appending))</li></ul></td>
     </tr>
     <tr>
         <td><b>References</b></td>
