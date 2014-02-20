@@ -9,7 +9,7 @@
     </tr>
     <tr>
         <td><b>Properties</b></td>
-        <td><ul></ul></td>
+        <td><ul><li>Erasure Scope: (The scope of the erasure performed by the Objective, e.g. 'whole disk' or 'targeted files')</li></ul></td>
     </tr>
     <tr>
         <td><b>References</b></td>
