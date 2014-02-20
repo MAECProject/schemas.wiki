@@ -9,7 +9,7 @@
     </tr>
     <tr>
         <td><b>Properties</b></td>
-        <td><ul></ul></td>
+        <td><ul><li>Backdoor Type: (The type of backdoor employed by the Objective, e.g. reverse shell)</li></ul></td>
     </tr>
     <tr>
         <td><b>References</b></td>
