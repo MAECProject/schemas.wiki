@@ -9,7 +9,7 @@
     </tr>
     <tr>
         <td><b>Properties</b></td>
-        <td><ul></ul></td>
+        <td><ul><li>User Privilege Escalation Type: (The type of user privilege escalation employed by the Objective. E.g., horizontal or vertical)</li></ul></td>
     </tr>
     <tr>
         <td><b>References</b></td>
