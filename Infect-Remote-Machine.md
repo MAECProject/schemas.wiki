@@ -9,7 +9,7 @@
     </tr>
     <tr>
         <td><b>Properties</b></td>
-        <td><ul></ul></td>
+        <td><ul><li>Infection Targeting: (The type of targeting employed by the Objective; i.e. whether the targeted machines are randomly selected or chosen from some particular set)</li></ul></td>
     </tr>
     <tr>
         <td><b>References</b></td>
