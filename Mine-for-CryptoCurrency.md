@@ -9,7 +9,7 @@
     </tr>
     <tr>
         <td><b>Properties</b></td>
-        <td><ul></ul></td>
+        <td><ul><li>CryptoCurrency Type: (The name of the cryptocurrency targeted by the Objective, e.g. bitcoin)</li></ul></td>
     </tr>
     <tr>
         <td><b>References</b></td>
