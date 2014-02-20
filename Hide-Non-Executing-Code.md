@@ -8,6 +8,10 @@
         <td><ul><li>Is a <a href="https://github.com/MAECProject/schemas/wiki/Malware-Capabilities">Strategic Objective</a></li><li>Child of [[Anti-Detection]] <b>[C]</b></li><li>Parent of [[Hide Code in File]] <b>[TO]</b></li></ul></td>
     </tr>
     <tr>
+        <td><b>Properties</b></td>
+        <td><ul></ul></td>
+    </tr>
+    <tr>
         <td><b>References</b></td>
         <td></td>
     </tr>

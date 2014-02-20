@@ -8,6 +8,10 @@
         <td><ul><li>Is a <a href="https://github.com/MAECProject/schemas/wiki/Malware-Capabilities">Capability</a></li><li>Parent of [[Persist to Re-infect System]] <b>[SO]</b></li><li>Parent of [[Reinstantiate Self after Initial Detection]] <b>[TO]</b></li><li>Parent of [[Gather Information for Improvement]] <b>[SO]</b></li><li>Parent of [[Drop/Retrieve Debug Log File]] <b>[TO]</b></li><li>Parent of [[Ensure Compatibility]] <b>[SO]</b></li><li>Parent of [[Limit Application Type/Version]] <b>[TO]</b></li><li>Parent of [[Persist to Continuously Execute on System]] <b>[SO]</b></li><li>Parent of [[Persist Independent of Hard Disk/OS Changes]] <b>[TO]</b></li><li>Parent of [[Persist After OS Install/Reinstall]] <b>[TO]</b></li><li>Parent of [[Persist After System Reboot]] <b>[TO]</b></li></ul></td>
     </tr>
     <tr>
+        <td><b>Properties</b></td>
+        <td><ul></ul></td>
+    </tr>
+    <tr>
         <td><b>References</b></td>
         <td></td>
     </tr>

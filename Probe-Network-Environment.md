@@ -8,6 +8,10 @@
         <td><ul><li>Is a <a href="https://github.com/MAECProject/schemas/wiki/Malware-Capabilities">Strategic Objective</a></li><li>Child of [[Probing]] <b>[C]</b></li><li>Parent of [[Map Local Network]] <b>[TO]</b></li><li>Parent of [[Check for Firewall]] <b>[TO]</b></li><li>Parent of [[Check for Network Drives]] <b>[TO]</b></li><li>Parent of [[Check for Proxy]] <b>[TO]</b></li><li>Parent of [[Check for Internet Connectivity]] <b>[TO]</b></li></ul></td>
     </tr>
     <tr>
+        <td><b>Properties</b></td>
+        <td><ul></ul></td>
+    </tr>
+    <tr>
         <td><b>References</b></td>
         <td></td>
     </tr>

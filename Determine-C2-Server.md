@@ -8,6 +8,10 @@
         <td><ul><li>Is a <a href="https://github.com/MAECProject/schemas/wiki/Malware-Capabilities">Strategic Objective</a></li><li>Child of [[Command and Control]] <b>[C]</b></li><li>Parent of [[Generate C2 Domain Name(s)]] <b>[TO]</b></li></ul></td>
     </tr>
     <tr>
+        <td><b>Properties</b></td>
+        <td><ul></ul></td>
+    </tr>
+    <tr>
         <td><b>References</b></td>
         <td></td>
     </tr>

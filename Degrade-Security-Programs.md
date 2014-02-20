@@ -8,6 +8,10 @@
         <td><ul><li>Is a <a href="https://github.com/MAECProject/schemas/wiki/Malware-Capabilities">Strategic Objective</a></li><li>Child of [[Security Degradation]] <b>[C]</b></li><li>Parent of [[Gather Security Product Info]] <b>[TO]</b></li><li>Parent of [[Prevent Access to Security Websites]] <b>[TO]</b></li><li>Parent of [[Modify Security Program Configuration]] <b>[TO]</b></li><li>Parent of [[Prevent Security Program from Running]] <b>[TO]</b></li><li>Parent of [[Stop Execution of Security Program]] <b>[TO]</b></li></ul></td>
     </tr>
     <tr>
+        <td><b>Properties</b></td>
+        <td><ul></ul></td>
+    </tr>
+    <tr>
         <td><b>References</b></td>
         <td></td>
     </tr>
