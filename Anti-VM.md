@@ -9,7 +9,7 @@
     </tr>
     <tr>
         <td><b>Properties</b></td>
-        <td><ul></ul></td>
+        <td><ul>Targeted VM: <name of VM></ul></td>
     </tr>
     <tr>
         <td><b>References</b></td>
