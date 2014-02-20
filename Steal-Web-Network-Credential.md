@@ -9,7 +9,7 @@
     </tr>
     <tr>
         <td><b>Properties</b></td>
-        <td><ul></ul></td>
+        <td><ul><li>Targeted Website: (The domain name of a website targeted by the Objective)</li></ul></td>
     </tr>
     <tr>
         <td><b>References</b></td>
