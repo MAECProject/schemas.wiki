@@ -1,5 +1,9 @@
 <table>
     <tr>
+        <td><b>Aliases</b></td>
+        <td></td>
+    </tr>
+    <tr>
         <td><b>Description</b></td>
         <td>The 'validate data' value indicates that the malware instance is able to validate the integrity of the data it receives from a command and control server.</td>
     </tr>

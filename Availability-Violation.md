@@ -1,5 +1,9 @@
 <table>
     <tr>
+        <td><b>Aliases</b></td>
+        <td></td>
+    </tr>
+    <tr>
         <td><b>Description</b></td>
         <td>The 'availability violation' Capability indicates that the malware instance is able to compromise the availability of a system or some aspect of the system.</td>
     </tr>

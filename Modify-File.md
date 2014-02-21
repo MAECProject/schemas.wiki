@@ -1,5 +1,9 @@
 <table>
     <tr>
+        <td><b>Aliases</b></td>
+        <td></td>
+    </tr>
+    <tr>
         <td><b>Description</b></td>
         <td>The 'modify file' value indicates that the malware instance is able to modify a file in some other manner than writing code to it, such as packing it (in terms of binary executable packing). </td>
     </tr>

@@ -1,5 +1,9 @@
 <table>
     <tr>
+        <td><b>Aliases</b></td>
+        <td></td>
+    </tr>
+    <tr>
         <td><b>Description</b></td>
         <td>The 'exfiltrate via fax' value indicates that the malware instance is able to exfiltrate data using a fax system.</td>
     </tr>

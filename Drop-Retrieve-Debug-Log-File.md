@@ -1,5 +1,9 @@
 <table>
     <tr>
+        <td><b>Aliases</b></td>
+        <td></td>
+    </tr>
+    <tr>
         <td><b>Description</b></td>
         <td>The 'drop/retrieve debug log file' value indicates that the malware instance is able to generate and retrieve a log file of errors associated with the malware.</td>
     </tr>

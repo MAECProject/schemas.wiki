@@ -1,5 +1,9 @@
 <table>
     <tr>
+        <td><b>Aliases</b></td>
+        <td></td>
+    </tr>
+    <tr>
         <td><b>Description</b></td>
         <td>The 'suicide exit' value indicates that the malware instance is able to terminate itself based on some condition or value.</td>
     </tr>

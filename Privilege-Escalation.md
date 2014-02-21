@@ -1,5 +1,9 @@
 <table>
     <tr>
+        <td><b>Aliases</b></td>
+        <td></td>
+    </tr>
+    <tr>
         <td><b>Description</b></td>
         <td>The 'privilege escalation' Capability indicates that the malware instance is able to elevate the privileges under which it executes.</td>
     </tr>

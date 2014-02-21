@@ -1,5 +1,9 @@
 <table>
     <tr>
+        <td><b>Aliases</b></td>
+        <td></td>
+    </tr>
+    <tr>
         <td><b>Description</b></td>
         <td>The 'map local network' value indicates that the malware instance is able to map the layout of the local network environment in which it executes.</td>
     </tr>

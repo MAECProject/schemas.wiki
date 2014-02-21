@@ -1,5 +1,9 @@
 <table>
     <tr>
+        <td><b>Aliases</b></td>
+        <td></td>
+    </tr>
+    <tr>
         <td><b>Description</b></td>
         <td>The 'prevent file deletion' value indicates that the malware instance is able to prevent its files from being deleted from a system.</td>
     </tr>

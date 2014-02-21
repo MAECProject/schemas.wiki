@@ -1,5 +1,9 @@
 <table>
     <tr>
+        <td><b>Aliases</b></td>
+        <td></td>
+    </tr>
+    <tr>
         <td><b>Description</b></td>
         <td>The 'remove traces of infection' value indicates that the malware instance is able to remove traces of its infection of a system.</td>
     </tr>

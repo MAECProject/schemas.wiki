@@ -1,5 +1,9 @@
 <table>
     <tr>
+        <td><b>Aliases</b></td>
+        <td></td>
+    </tr>
+    <tr>
         <td><b>Description</b></td>
         <td>The 'search' for remote machines' value indicates that the malware instance is able to search for remote machines to target.</td>
     </tr>

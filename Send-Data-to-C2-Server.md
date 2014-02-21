@@ -1,5 +1,9 @@
 <table>
     <tr>
+        <td><b>Aliases</b></td>
+        <td></td>
+    </tr>
+    <tr>
         <td><b>Description</b></td>
         <td>The 'send data to c2 server' value indicates that the malware instance is able to send some data to a command and control server.</td>
     </tr>

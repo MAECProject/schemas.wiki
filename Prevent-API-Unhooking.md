@@ -1,5 +1,9 @@
 <table>
     <tr>
+        <td><b>Aliases</b></td>
+        <td></td>
+    </tr>
+    <tr>
         <td><b>Description</b></td>
         <td>The 'prevent api unhooking' value indicates that the malware instance is able to prevent its API hooks from being removed.</td>
     </tr>

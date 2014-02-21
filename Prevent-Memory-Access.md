@@ -1,5 +1,9 @@
 <table>
     <tr>
+        <td><b>Aliases</b></td>
+        <td></td>
+    </tr>
+    <tr>
         <td><b>Description</b></td>
         <td>The 'prevent memory access' value indicates that the malware instance is able to prevent access to system memory where it may be storing code or data.</td>
     </tr>

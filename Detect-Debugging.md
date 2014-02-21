@@ -1,5 +1,9 @@
 <table>
     <tr>
+        <td><b>Aliases</b></td>
+        <td></td>
+    </tr>
+    <tr>
         <td><b>Description</b></td>
         <td>The 'detect debugging' value indicates that the malware instance is able to detect its execution in a debugger.  </td>
     </tr>

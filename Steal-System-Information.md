@@ -1,5 +1,9 @@
 <table>
     <tr>
+        <td><b>Aliases</b></td>
+        <td></td>
+    </tr>
+    <tr>
         <td><b>Description</b></td>
         <td>The 'steal system information' value indicates that the malware instance is able to steal information about a system (e.g., network address data).</td>
     </tr>

@@ -1,5 +1,9 @@
 <table>
     <tr>
+        <td><b>Aliases</b></td>
+        <td></td>
+    </tr>
+    <tr>
         <td><b>Description</b></td>
         <td>The 'steal serial numbers' values indicates that the malware instance is able to steal serial numbers stored on a system.</td>
     </tr>

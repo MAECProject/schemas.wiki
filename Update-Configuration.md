@@ -1,5 +1,9 @@
 <table>
     <tr>
+        <td><b>Aliases</b></td>
+        <td></td>
+    </tr>
+    <tr>
         <td><b>Description</b></td>
         <td>The 'update configuration' value indicates that the malware instance is able to update its configuration using data received from a command and control server.</td>
     </tr>

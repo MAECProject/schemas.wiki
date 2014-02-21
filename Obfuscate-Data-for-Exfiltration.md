@@ -1,5 +1,9 @@
 <table>
     <tr>
+        <td><b>Aliases</b></td>
+        <td></td>
+    </tr>
+    <tr>
         <td><b>Description</b></td>
         <td>The 'obfuscate data for exfiltration' value indicates that the malware is able to obfuscate data that will be exfiltrated.</td>
     </tr>

@@ -1,5 +1,9 @@
 <table>
     <tr>
+        <td><b>Aliases</b></td>
+        <td></td>
+    </tr>
+    <tr>
         <td><b>Description</b></td>
         <td>The 'inventory system applications' value indicates that the malware instance is able to inventory the applications installed on the system on which it executes.</td>
     </tr>

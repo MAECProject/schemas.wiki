@@ -1,5 +1,9 @@
 <table>
     <tr>
+        <td><b>Aliases</b></td>
+        <td></td>
+    </tr>
+    <tr>
         <td><b>Description</b></td>
         <td>The 'detect vm environment' value indicates that the malware instance is able to detect whether it is being executed in a virtual machine (VM).</td>
     </tr>

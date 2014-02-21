@@ -1,5 +1,9 @@
 <table>
     <tr>
+        <td><b>Aliases</b></td>
+        <td></td>
+    </tr>
+    <tr>
         <td><b>Description</b></td>
         <td>The 'corrupt system data' value indicates that the malware instance is able to corrupt a system's data.</td>
     </tr>

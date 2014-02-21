@@ -1,5 +1,9 @@
 <table>
     <tr>
+        <td><b>Aliases</b></td>
+        <td></td>
+    </tr>
+    <tr>
         <td><b>Description</b></td>
         <td>The ‘disable service provider security features’ value indicates that the malware instance is able to bypass or disable third-party security features that would otherwise identify or notify users of its presence.</td>
     </tr>

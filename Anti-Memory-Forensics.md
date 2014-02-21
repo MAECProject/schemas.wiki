@@ -1,5 +1,9 @@
 <table>
     <tr>
+        <td><b>Aliases</b></td>
+        <td></td>
+    </tr>
+    <tr>
         <td><b>Description</b></td>
         <td>The 'anti-memory forensics' value indicates that the malware instance is able to prevent or make memory forensics more difficult.</td>
     </tr>

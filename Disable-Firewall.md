@@ -1,5 +1,9 @@
 <table>
     <tr>
+        <td><b>Aliases</b></td>
+        <td></td>
+    </tr>
+    <tr>
         <td><b>Description</b></td>
         <td>The ‘disable firewall’ value indicates that the malware instance is able to evade or disable the host-based firewall or otherwise prevent the blocking of network communications.</td>
     </tr>

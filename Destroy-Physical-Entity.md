@@ -1,5 +1,9 @@
 <table>
     <tr>
+        <td><b>Aliases</b></td>
+        <td></td>
+    </tr>
+    <tr>
         <td><b>Description</b></td>
         <td>The 'destroy physical entity' value indicates that the malware instance is able to destroy a physical entity.</td>
     </tr>

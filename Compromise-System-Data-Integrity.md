@@ -1,5 +1,9 @@
 <table>
     <tr>
+        <td><b>Aliases</b></td>
+        <td></td>
+    </tr>
+    <tr>
         <td><b>Description</b></td>
         <td>The 'compromise system data integrity' value indicates that the malware instance is able to compromise the integrity of a system's data.</td>
     </tr>

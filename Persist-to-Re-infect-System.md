@@ -1,5 +1,9 @@
 <table>
     <tr>
+        <td><b>Aliases</b></td>
+        <td></td>
+    </tr>
+    <tr>
         <td><b>Description</b></td>
         <td>The 'persist to re-infect system' value indicates that the malware instance is able to re-infect a system after some of its components have been removed.</td>
     </tr>

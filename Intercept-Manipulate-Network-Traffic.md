@@ -1,5 +1,9 @@
 <table>
     <tr>
+        <td><b>Aliases</b></td>
+        <td></td>
+    </tr>
+    <tr>
         <td><b>Description</b></td>
         <td>The 'intercept/manipulate network traffic' value indicates that the malware is able to intercept and/or manipulate traffic on a network.</td>
     </tr>

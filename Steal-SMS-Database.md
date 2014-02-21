@@ -1,5 +1,9 @@
 <table>
     <tr>
+        <td><b>Aliases</b></td>
+        <td></td>
+    </tr>
+    <tr>
         <td><b>Description</b></td>
         <td>The 'steal sms database' value indicates that the malware instance is able to steal a user's short message service (SMS) (text messaging) database.</td>
     </tr>

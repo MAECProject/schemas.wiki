@@ -1,5 +1,9 @@
 <table>
     <tr>
+        <td><b>Aliases</b></td>
+        <td></td>
+    </tr>
+    <tr>
         <td><b>Description</b></td>
         <td>The 'disable system service pack/patch installation' value indicates that the malware instance is able to disable the system's ability to install service packs or patches.</td>
     </tr>

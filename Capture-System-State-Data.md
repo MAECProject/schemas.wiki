@@ -1,5 +1,9 @@
 <table>
     <tr>
+        <td><b>Aliases</b></td>
+        <td></td>
+    </tr>
+    <tr>
         <td><b>Description</b></td>
         <td>The 'capture system state data' value indicates that the malware instance is able to capture information about a system's state (e.g., from its RAM).</td>
     </tr>

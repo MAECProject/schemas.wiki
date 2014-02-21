@@ -1,5 +1,9 @@
 <table>
     <tr>
+        <td><b>Aliases</b></td>
+        <td></td>
+    </tr>
+    <tr>
         <td><b>Description</b></td>
         <td>The 'perform data exfiltration' value indicates that the malware instance is able to perform data exfiltration via some physical or virtual means.</td>
     </tr>

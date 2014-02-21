@@ -1,5 +1,9 @@
 <table>
     <tr>
+        <td><b>Aliases</b></td>
+        <td></td>
+    </tr>
+    <tr>
         <td><b>Description</b></td>
         <td>The 'gather security product info' value indicates that the malware instance is able to gather information about the security products installed or running on a system.</td>
     </tr>

@@ -1,5 +1,9 @@
 <table>
     <tr>
+        <td><b>Aliases</b></td>
+        <td></td>
+    </tr>
+    <tr>
         <td><b>Description</b></td>
         <td>The 'determine c2 server' value indicates that the malware instance is able to identify one or more command and control (C2) servers with which to communicate.</td>
     </tr>

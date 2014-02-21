@@ -1,5 +1,9 @@
 <table>
     <tr>
+        <td><b>Aliases</b></td>
+        <td></td>
+    </tr>
+    <tr>
         <td><b>Description</b></td>
         <td>The 'prevent execution in wm' value indicates that the malware instance is able to prevent its execution in a virtual machine (VM).</td>
     </tr>

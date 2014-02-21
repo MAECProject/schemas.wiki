@@ -1,5 +1,9 @@
 <table>
     <tr>
+        <td><b>Aliases</b></td>
+        <td></td>
+    </tr>
+    <tr>
         <td><b>Description</b></td>
         <td>The 'prevent native api hooking' value indicates that the malware instance is able to prevent other software from hooking native APIs. </td>
     </tr>

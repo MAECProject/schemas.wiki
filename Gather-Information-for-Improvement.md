@@ -1,5 +1,9 @@
 <table>
     <tr>
+        <td><b>Aliases</b></td>
+        <td></td>
+    </tr>
+    <tr>
         <td><b>Description</b></td>
         <td>The 'gather information for improvement' value indicates that the malware instance is able to gather information from its environment to make itself less likely to be detected.</td>
     </tr>

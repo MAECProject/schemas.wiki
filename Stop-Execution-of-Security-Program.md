@@ -1,5 +1,9 @@
 <table>
     <tr>
+        <td><b>Aliases</b></td>
+        <td></td>
+    </tr>
+    <tr>
         <td><b>Description</b></td>
         <td>The 'stop execution of security program' value indicates that the malware instance is able to stop one or more security programs that may already be executing on a system.</td>
     </tr>

@@ -1,5 +1,9 @@
 <table>
     <tr>
+        <td><b>Aliases</b></td>
+        <td></td>
+    </tr>
+    <tr>
         <td><b>Description</b></td>
         <td>The 'steal web/network credential' value indicates that the malware instance is able to steal usernames, passwords, or other forms of network credentials.</td>
     </tr>

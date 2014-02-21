@@ -1,5 +1,9 @@
 <table>
     <tr>
+        <td><b>Aliases</b></td>
+        <td></td>
+    </tr>
+    <tr>
         <td><b>Description</b></td>
         <td>The 'steal stored information' value indicates that the malware instance is able to steal information stored on a system (e.g., files).</td>
     </tr>

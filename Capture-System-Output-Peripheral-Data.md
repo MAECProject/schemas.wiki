@@ -1,5 +1,9 @@
 <table>
     <tr>
+        <td><b>Aliases</b></td>
+        <td></td>
+    </tr>
+    <tr>
         <td><b>Description</b></td>
         <td>The 'capture system output peripheral data' value indicates that the malware instance is able to capture data sent to a system's output peripheral devices.</td>
     </tr>

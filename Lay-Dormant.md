@@ -1,5 +1,9 @@
 <table>
     <tr>
+        <td><b>Aliases</b></td>
+        <td></td>
+    </tr>
+    <tr>
         <td><b>Description</b></td>
         <td>The 'lay dormant' value indicates that the malware instance is able to lay dormant on a system for some period of time.</td>
     </tr>

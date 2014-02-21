@@ -1,5 +1,9 @@
 <table>
     <tr>
+        <td><b>Aliases</b></td>
+        <td></td>
+    </tr>
+    <tr>
         <td><b>Description</b></td>
         <td>The 'premium rate fraud' value indicates that the malware instance is able to send text messages or dial phone numbers that are charged at premium rates.</td>
     </tr>

@@ -1,5 +1,9 @@
 <table>
     <tr>
+        <td><b>Aliases</b></td>
+        <td></td>
+    </tr>
+    <tr>
         <td><b>Description</b></td>
         <td>The 'elevate cpu mode' value indicates that the malware instance is able to elevate the CPU (processor) mode under which it executes.</td>
     </tr>

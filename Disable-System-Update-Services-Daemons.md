@@ -1,5 +1,9 @@
 <table>
     <tr>
+        <td><b>Aliases</b></td>
+        <td></td>
+    </tr>
+    <tr>
         <td><b>Description</b></td>
         <td>The 'disable system update services/daemons' value indicates that the malware instance is able to disable system update services or daemons that may be running on a system.</td>
     </tr>

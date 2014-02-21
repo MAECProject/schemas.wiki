@@ -1,5 +1,9 @@
 <table>
     <tr>
+        <td><b>Aliases</b></td>
+        <td></td>
+    </tr>
+    <tr>
         <td><b>Description</b></td>
         <td>The 'click fraud' value indicates that the malware instance is able to simulate clicks on website advertisements for the purpose of revenue generation.</td>
     </tr>

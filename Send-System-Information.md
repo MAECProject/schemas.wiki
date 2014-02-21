@@ -1,5 +1,9 @@
 <table>
     <tr>
+        <td><b>Aliases</b></td>
+        <td></td>
+    </tr>
+    <tr>
         <td><b>Description</b></td>
         <td>The 'send system information' value indicates that the malware instance is able to send data regarding the system on which it is executing to a command and control server.</td>
     </tr>

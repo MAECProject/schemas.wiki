@@ -1,5 +1,9 @@
 <table>
     <tr>
+        <td><b>Aliases</b></td>
+        <td></td>
+    </tr>
+    <tr>
         <td><b>Description</b></td>
         <td>The 'remove system artifacts' value indicates that the malware instance is able to remove its artifacts from a system.</td>
     </tr>

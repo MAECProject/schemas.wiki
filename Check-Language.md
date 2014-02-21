@@ -1,5 +1,9 @@
 <table>
     <tr>
+        <td><b>Aliases</b></td>
+        <td></td>
+    </tr>
+    <tr>
         <td><b>Description</b></td>
         <td>The 'check language' value indicates that the malware instance is able to check the language of the host system on which it executes.</td>
     </tr>

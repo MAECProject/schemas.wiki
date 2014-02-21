@@ -1,5 +1,9 @@
 <table>
     <tr>
+        <td><b>Aliases</b></td>
+        <td></td>
+    </tr>
+    <tr>
         <td><b>Description</b></td>
         <td>The 'probe host configuration' value indicates that the malware instance is able to probe the configuration of the host system on which it executes.</td>
     </tr>

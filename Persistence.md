@@ -1,5 +1,9 @@
 <table>
     <tr>
+        <td><b>Aliases</b></td>
+        <td></td>
+    </tr>
+    <tr>
         <td><b>Description</b></td>
         <td>The 'persistence' Capability indicates that the malware instance is able to persist and remain on a system regardless of system events.</td>
     </tr>

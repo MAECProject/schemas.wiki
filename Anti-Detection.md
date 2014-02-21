@@ -1,5 +1,9 @@
 <table>
     <tr>
+        <td><b>Aliases</b></td>
+        <td></td>
+    </tr>
+    <tr>
         <td><b>Description</b></td>
         <td>The 'anti-detection' Capability indicates that the malware instance is able to prevent itself and its components from being detected on a system.</td>
     </tr>

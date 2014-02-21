@@ -1,5 +1,9 @@
 <table>
     <tr>
+        <td><b>Aliases</b></td>
+        <td></td>
+    </tr>
+    <tr>
         <td><b>Description</b></td>
         <td>The 'stage data for exfiltration' value indicates that the malware instance is able to gather and prepare data for exfiltration.</td>
     </tr>

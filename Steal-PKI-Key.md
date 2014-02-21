@@ -1,5 +1,9 @@
 <table>
     <tr>
+        <td><b>Aliases</b></td>
+        <td></td>
+    </tr>
+    <tr>
         <td><b>Description</b></td>
         <td>The 'steal pki key' value indicates that the malware instance is able to steal one or more public key infrastructure (PKI) keys.</td>
     </tr>

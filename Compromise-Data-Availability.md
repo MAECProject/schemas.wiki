@@ -1,5 +1,9 @@
 <table>
     <tr>
+        <td><b>Aliases</b></td>
+        <td></td>
+    </tr>
+    <tr>
         <td><b>Description</b></td>
         <td>The 'compromise data availabilty' value indicates that the malware instance is able to compromise the availability of data on a system.</td>
     </tr>

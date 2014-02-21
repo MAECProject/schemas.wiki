@@ -1,5 +1,9 @@
 <table>
     <tr>
+        <td><b>Aliases</b></td>
+        <td></td>
+    </tr>
+    <tr>
         <td><b>Description</b></td>
         <td>The 'control machine via remote command' value indicates that the malware instance executes commands issued to it from a remote source, for the purpose of controlling the machine on which it is resident.</td>
     </tr>

@@ -1,5 +1,9 @@
 <table>
     <tr>
+        <td><b>Aliases</b></td>
+        <td></td>
+    </tr>
+    <tr>
         <td><b>Description</b></td>
         <td>The 'check for shared drive' value indicates that the malware instance is able to check for network drives that may be present in the network environment.</td>
     </tr>

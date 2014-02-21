@@ -1,5 +1,9 @@
 <table>
     <tr>
+        <td><b>Aliases</b></td>
+        <td></td>
+    </tr>
+    <tr>
         <td><b>Description</b></td>
         <td>The 'infect remote machine' value indicates that the malware instance is able to self-propagate or infect a machine with malware that is different than itself. </td>
     </tr>

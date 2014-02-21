@@ -1,5 +1,9 @@
 <table>
     <tr>
+        <td><b>Aliases</b></td>
+        <td></td>
+    </tr>
+    <tr>
         <td><b>Description</b></td>
         <td>The ‘disable os security alerts’ value indicates that the malware instance is able to evade or disable identification and/or notification of its presence by inherent features of the operating system.</td>
     </tr>

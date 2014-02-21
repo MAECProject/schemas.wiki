@@ -1,5 +1,9 @@
 <table>
     <tr>
+        <td><b>Aliases</b></td>
+        <td></td>
+    </tr>
+    <tr>
         <td><b>Description</b></td>
         <td>The 'hide services' value indicates that the malware instance is able to hide any system services it creates or injects itself into.</td>
     </tr>
