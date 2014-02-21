@@ -13,7 +13,7 @@
     </tr>
     <tr>
         <td><b>Properties</b></td>
-        <td><ul></ul></td>
+        <td><ul><li>Scope: (The scope of the persistence employed by the Capability; i.e. whether the malware instance makes itself persist, or whether it makes other malware components persist)</li></ul></td>
     </tr>
     <tr>
         <td><b>References</b></td>

@@ -13,7 +13,7 @@
     </tr>
     <tr>
         <td><b>Properties</b></td>
-        <td><ul></ul></td>
+        <td><ul><li>Targeted Application: (The name of an application targeted by the Objective)</li></ul></td>
     </tr>
     <tr>
         <td><b>References</b></td>

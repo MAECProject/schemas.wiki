@@ -13,7 +13,7 @@
     </tr>
     <tr>
         <td><b>Properties</b></td>
-        <td><ul></ul></td>
+        <td><ul><li>Protocol Used: (The name of the network protocol used in the C2 capability)</li><li>Encryption Algorithm: (The name of the encryption algorithm used to encrypt the network traffic of the C2 capability)</li></ul></td>
     </tr>
     <tr>
         <td><b>References</b></td>

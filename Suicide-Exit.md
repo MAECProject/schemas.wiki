@@ -13,7 +13,7 @@
     </tr>
     <tr>
         <td><b>Properties</b></td>
-        <td><ul></ul></td>
+        <td><ul><li>Trigger Type: (A description of the trigger that causes the malware instance to suicide exit)</li></ul></td>
     </tr>
     <tr>
         <td><b>References</b></td>

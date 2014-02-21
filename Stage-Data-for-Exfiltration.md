@@ -13,7 +13,7 @@
     </tr>
     <tr>
         <td><b>Properties</b></td>
-        <td><ul></ul></td>
+        <td><ul><li>Archive Type: (The name of the file archive format used in the Objective, e.g. zip)</li></ul></td>
     </tr>
     <tr>
         <td><b>References</b></td>

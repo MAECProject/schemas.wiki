@@ -13,7 +13,7 @@
     </tr>
     <tr>
         <td><b>Properties</b></td>
-        <td><ul></ul></td>
+        <td><ul><li>Targeted Sandbox: (name of sandbox)</li></ul></td>
     </tr>
     <tr>
         <td><b>References</b></td>

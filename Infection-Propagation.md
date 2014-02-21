@@ -13,7 +13,7 @@
     </tr>
     <tr>
         <td><b>Properties</b></td>
-        <td><ul></ul></td>
+        <td><ul><li>Scope: (The scope of the infection or propagation performed by the malware instance; i.e. whether it infects just the local machine or actively propagates to other machines as well).</li></ul></td>
     </tr>
     <tr>
         <td><b>References</b></td>

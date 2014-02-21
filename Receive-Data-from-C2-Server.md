@@ -13,7 +13,7 @@
     </tr>
     <tr>
         <td><b>Properties</b></td>
-        <td><ul></ul></td>
+        <td><ul><li>Frequency: (The frequency with which the malware instance receives data from a C2 server)</li></ul></td>
     </tr>
     <tr>
         <td><b>References</b></td>

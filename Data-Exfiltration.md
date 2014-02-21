@@ -13,7 +13,7 @@
     </tr>
     <tr>
         <td><b>Properties</b></td>
-        <td><ul></ul></td>
+        <td><ul><li>File Type: (The name of the file format used for storing data to be exfiltrated as part of the Capability or its child Objectives)</li></ul></td>
     </tr>
     <tr>
         <td><b>References</b></td>
