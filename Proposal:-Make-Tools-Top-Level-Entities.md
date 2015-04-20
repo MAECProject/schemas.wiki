@@ -41,4 +41,4 @@ This change will not be backward compatible and is one of several revisions plan
 #### Requested Feedback
 
 1. Does it make sense to make Tools top-level entities?
-1. Are there preferable alternatives that would make Tools easier to use?
+1. Are there preferable alternatives for making Tools easier to use?
