@@ -7,7 +7,7 @@
 The MAEC Container was created to support the notional use case of needing to embed multiple MAEC Packages in a single document. However, there are simpler options for supporting multiple MAEC Packages.
 
 #### Related Proposals
-This proposal assumes the following proposed changes to the schema:
+This proposal is related to the following proposed change to the schema:
 https://github.com/MAECProject/schemas/wiki/Proposal:-Deprecate-MAEC-Bundle-(as-output-format)
 
 #### Proposal
