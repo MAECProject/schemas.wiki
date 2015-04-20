@@ -13,20 +13,23 @@ We propose to deprecate the MAEC Container for the sake of simplicity. The MAEC 
 #### Example
 
 ```xml
-<maecPackage:Malware_Subject>  NEED TO UDPATE>>>
-  <maecPackage:Instance_Properties>
-    <cybox:Description>Red October Downloader</cybox:Description>
-    <cybox:Properties xsi:type="WinExecutableFileObj:WindowsExecutableFileObjectType">
-      <FileObj:Hashes>
-        <cyboxCommon:Hash>
-          <cyboxCommon:Type xsi:type="cyboxVocabs:HashNameVocab-1.0">MD5</cyboxCommon:Type>
-          <cyboxCommon:Simple_Hash_Value>c3b0d1403ba35c3aba8f4529f43fb300</cyboxCommon:Simple_Hash_Value>
-        </cyboxCommon:Hash>
-      </FileObj:Hashes>
-    </cybox:Properties>
-  </maecPackage:Instance_Properties>
-...
-</maecPackage:Malware_Subject>
+<maecPackage:MAEC_Packages>
+  <maecPackage:MAEC_Package id="maec-test-pkg-1 schema_version="5.0">
+    <maecPackage:Objects>
+    ...
+    </maecPackage:Objects>
+    <maecPackage:Malware_Subjects>
+      ...
+    </maecPackage:Malware_Subjects>
+  </maecPackage:MAEC_Package>
+  <maecPackage:MAEC_Package id="maec-test-pkg-2 schema_version="5.0">
+    <maecPackage:Malware_Subjects>
+      <maecPackage:Malware_Subject>
+      ...
+      </maecPackage:Malware_Subject>
+    </maecPackage:Malware_Subjects>
+  </maecPackage:MAEC_Package>
+</maecPackage:MAEC_Packages>
 ```
 
 #### Impact
