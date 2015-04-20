@@ -33,7 +33,7 @@ We propose to deprecate the MAEC Container for the sake of simplicity. The MAEC 
 ```
 
 #### Impact
-This change will not be backward compatible. 
+This change will not be backward compatible and is one of several revisions planned in new major version. 
 
 #### Requested Feedback
 
