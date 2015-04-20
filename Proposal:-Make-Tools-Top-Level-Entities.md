@@ -4,15 +4,11 @@
 **Relevant Issue**: https://github.com/MAECProject/schemas/issues/107
 
 #### Background Information
-It is awkward to define and use Tools in the current version of the schema, especially where multiple Analyses make use of the same tool. If Tools were top-level entities, they could be more easily used.
+It is awkward to define and use Tools in the current version of the schema, especially where multiple Analyses make use of the same tool. In such cases, the Tool must be defined in one Analysis, and when it is used in another Analysis, a reference must be made to its definition in the first Analysis.  
 
 #### Proposal
 
-We propose to rename the `Malware_Instance_Object_Attributes` field to `Instance_Properties`. This new name seems appropriate both because it refers to a malware "instance" and because the word "properties" is more generic in data representations than the word "attributes" (which has a specific meaning in UML).
-
-|Field|Type|Multiplicity|Description|
-|----|----|----|----|
-|Instance_Properties|`cybox:ObjectType`|0-1|The Instance_Properties field characterizes the properties of the object (most typically a file) that represents the malware instance whose Behaviors, Actions, Objects, Process Tree, and Candidate Indicators are characterized in a Malware Subject of a MAEC Package.|
+We propose to make Tools top-level entities in the MAEC Package. Tools would then only be referenced (but not defined) from inside Analyses. This would make referencing Tools much more straightforward.
 
 #### Example
 
