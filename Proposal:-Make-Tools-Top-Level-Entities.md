@@ -32,7 +32,6 @@ We propose to make Tools top-level entities in the MAEC Package. Tools would the
     </Malware_Subject>
   </Malware_Subjects>
 </Package>
-</maecPackage:MAEC_Package>
 ```
 
 #### Impact
