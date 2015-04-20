@@ -14,7 +14,7 @@ We propose to deprecate the MAEC Container for the sake of simplicity. The MAEC 
 
 ```xml
 <maecPackage:MAEC_Packages>
-  <maecPackage:MAEC_Package id="maec-test-pkg-1 schema_version="5.0">
+  <maecPackage:MAEC_Package id="maec-test-pkg-1" schema_version="5.0">
     <maecPackage:Objects>
     ...
     </maecPackage:Objects>
@@ -22,7 +22,7 @@ We propose to deprecate the MAEC Container for the sake of simplicity. The MAEC 
       ...
     </maecPackage:Malware_Subjects>
   </maecPackage:MAEC_Package>
-  <maecPackage:MAEC_Package id="maec-test-pkg-2 schema_version="5.0">
+  <maecPackage:MAEC_Package id="maec-test-pkg-2" schema_version="5.0">
     <maecPackage:Malware_Subjects>
       <maecPackage:Malware_Subject>
       ...
@@ -37,5 +37,6 @@ This change will not be backward compatible.
 
 #### Requested Feedback
 
-1. Does the proposed deprecation simp?
-1. Are the proposed additional values appropriate?
+1. Does the proposed deprecation of the MAEC Container make sense?
+1. Is the proposed capture of multiple MAEC Packages in a single Package document reasonable?
+1. Are there alternative solutions?
