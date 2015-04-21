@@ -50,3 +50,4 @@ This change will not be backward compatible and is one of several revisions plan
 1. Should Collections be top-level entities?
 1. Should Relationships be used to associate Collections and Malware Subjects?
 1. Are there alternative solutions?
+1. Is the entity_type field necessary?
