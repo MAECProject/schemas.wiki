@@ -9,7 +9,7 @@ Bundle Collections and top level container elements (e.g., Actions, Objects) ser
 #### Related Proposals
 This proposal is related to the following proposed changes to the schema:
 https://github.com/MAECProject/schemas/wiki/Proposal:-Deprecate-MAEC-Bundle-(as-output-format)
-https://github.com/MAECProject/schemas/wiki/Proposal:-
+https://github.com/MAECProject/schemas/wiki/Proposal:-Make-Relationships-Top-Level-Entities
 
 #### Proposal
 
