@@ -8,14 +8,16 @@ Bundle Collections and top level container elements (e.g., Actions, Objects) ser
 
 #### Related Proposals
 This proposal is related to the following proposed changes to the schema:
+
 https://github.com/MAECProject/schemas/wiki/Proposal:-Deprecate-MAEC-Bundle-(as-output-format)
+
 https://github.com/MAECProject/schemas/wiki/Proposal:-Make-Relationships-Top-Level-Entities
 
 #### Proposal
 
-We propose to deprecate entity-specific collections in favor of defining Collections as top-level entities in a MAEC Package. This provides flexibility by permitting the capture of collections of any MAEC entity, including Malware Subjects. An "entity_type" field would define the type of entity captured in the Collection.  
+We propose to deprecate entity-specific collections in favor of defining Collections as top-level entities in a MAEC Package. An "entity_type" field would define the type of entity captured in the Collection. Top level Collections provide flexibility by permitting the capture of collections of any MAEC entity, including Malware Subjects.   
 
-There may be cases where a Collection must be associated with a particular Malware Subject. To handle this requirement, we propose using a first-class relationship.
+There may be cases where a Collection must be associated with a particular Malware Subject. To handle this requirement, we propose using a first-class relationship (see example).
 
 #### Example 
 
@@ -45,6 +47,6 @@ This change will not be backward compatible and is one of several revisions plan
 
 #### Requested Feedback
 
-1. Does the proposed deprecation of the MAEC Container make sense?
-1. Is the proposed capture of multiple MAEC Packages in a single Package document reasonable?
+1. Should Collections be top-level entities?
+1. Should Relationships be used to associate Collections and Malware Subjects?
 1. Are there alternative solutions?
