@@ -4,7 +4,7 @@
 **Relevant Issues**: https://github.com/MAECProject/schemas/issues/96
 
 #### Background Information
-Bundle Collections and top level container elements (e.g., Actions, Objects) serve similar functions. Collections could be refactored to be much simpler.
+Bundle Collections are not as simple as they could be because they use extensive element nesting, which makes them cumbersome to use (e.g., Collections -> Behavior_Collections -> Behavior_Collection). Also, Bundle Collections and top level container elements (e.g., Actions, Behaviors, Objects) serve similar functions - both store or reference MAEC entities.   
 
 #### Related Proposals
 This proposal is related to the following proposed changes to the schema:
@@ -16,6 +16,8 @@ https://github.com/MAECProject/schemas/wiki/Proposal:-Make-Relationships-Top-Lev
 #### Proposal
 
 We propose to deprecate entity-specific collections in favor of defining Collections as top-level entities in a MAEC Package. An "entity_type" field would define the type of entity captured in the Collection. Top level Collections provide flexibility by permitting the capture of collections of any MAEC entity, including Malware Subjects.   
+
+The following schema types will be deprecated: `maecBundle:CollectionsType`, `maecBundle:BehaviorCollectionListType`, `maecBundle:ActionCollectionListType`, 'maecBundle:ObjectCollectionListType`, `maecBundle:CandidateIndicatorCollectionListType`, `maecBundle:BehaviorCollectionType`, `maecBundle:ActionCollectionType`, `maecBundle:ObjectCollectionType`,`maecBundle:CandidateIndicatorCollectionType`, `maecBundle:BaseCollectionType`.
 
 There may be cases where a Collection must be associated with a particular Malware Subject. To handle this requirement, we propose using a first-class relationship (see example).
 
