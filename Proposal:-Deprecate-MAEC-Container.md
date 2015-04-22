@@ -12,7 +12,11 @@ https://github.com/MAECProject/schemas/wiki/Proposal:-Deprecate-MAEC-Bundle-(as-
 
 #### Proposal
 
-We propose to deprecate the MAEC Container for the sake of simplicity. The MAEC Container use case is not strong enough to warrant having the separate Container output format. A simpler alternative is to capture multiple MAEC Packages in a single Package document.
+Because there is no strong use case for the MAEC Container output format, we propose simplifying MAEC by deprecating the MAEC Container (we've also proposed that the MAEC Bundle be deprecated). As a result, the MAEC Package would be the only MAEC output format available. 
+
+The deprecation would involve removing the MAEC Container schema and output format. 
+
+In addition, a new top level "MAEC_Packages" field (of new type MAECPackageListType) could possibly be added to the MAEC Package schema in order to capture multiple MAEC Packages in a single Package document.
 
 #### Example
 
@@ -42,5 +46,6 @@ This change will not be backward compatible and is one of several revisions plan
 #### Requested Feedback
 
 1. Does the proposed deprecation of the MAEC Container make sense?
-1. Is the proposed capture of multiple MAEC Packages in a single Package document reasonable?
+1. Is it necessary to support the capture of multiple MAEC Packages?
+1. If so, is the proposed capture in a single Package document reasonable?
 1. Are there alternative solutions?
