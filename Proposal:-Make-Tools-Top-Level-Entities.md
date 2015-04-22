@@ -18,7 +18,7 @@ Schema changes would include:
 |----|----|----|----|
 |Tools|`ToolsListType`|0-1|The Tools field captures a set of one or more Tools relevant to the Package content.|
 
--- Modifying the Tools field in `maecPackage:AnalysisType` to allow only tool references (the `maecPackage:ToolReferenceType` would serve as a method for referencing Tools defined at the top level of a MAEC Package):
+-- Modifying the Tools field in `maecPackage:AnalysisType` to allow only tool references (rather than the inline definition of tools). The `maecPackage:ToolReferenceType` would serve as the method for referencing Tools, which would be defined at the top level of a MAEC Package:
 
 |Field|Type|Multiplicity|Description|
 |----|----|----|----|
