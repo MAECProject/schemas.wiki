@@ -16,7 +16,7 @@ Because there is no strong use case for the MAEC Container output format, we pro
 
 The deprecation would involve removing the MAEC Container schema and output format. 
 
-In addition, a new top level 'MAEC_Packages' field (of new type 'MAECPackageListType') could possibly be added to the MAEC Package schema in order to capture multiple MAEC Packages in a single Package document.
+In addition, a new top level `MAEC_Packages` field (of new type `MAECPackageListType`) could possibly be added to the MAEC Package schema in order to capture multiple MAEC Packages in a single Package document.
 
 #### Example
 
