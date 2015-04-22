@@ -20,7 +20,7 @@ In addition, a new top level `MAEC_Packages` field (of new type `MAECPackageList
 
 |Field|Type|Multiplicity|Description|
 |----|----|----|----|
-|MAEC_Packages|`MAECPackageListType`|0-1|The MAEC_Packages field captures each of the MAEC Packages contained in the Package document.|
+|MAEC_Packages|`MAECPackageListType`|0-1|The MAEC_Packages field captures the set of one or more MAEC Packages contained in the Package document.|
 
 #### Example
 
