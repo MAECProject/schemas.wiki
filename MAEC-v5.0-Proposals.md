@@ -4,5 +4,5 @@
 * [Proposal: Deprecate MAEC Container](https://github.com/MAECProject/schemas/wiki/Proposal:-Deprecate-MAEC-Container)
 * [Proposal: Make Collections Top-level Entities](https://github.com/MAECProject/schemas/wiki/Proposal:-Make-Collections-Top-level-Entities)
 * [Proposal: Make Tools Top-level Entities](https://github.com/MAECProject/schemas/wiki/Proposal:-Make-Tools-Top-Level-Entities)
-* [Proposal: Modify MalwareLabelEnum Enumeration](https://github.com/MAECProject/schemas/wiki/Proposal:-Modify-MalwareLabelEnum-Enumeration)
+* [Proposal: Make Relationships Top-level Entities](https://github.com/MAECProject/schemas/wiki/Proposal:-Make-Relationships-Top-Level-Entities)
 * [Proposal: Rename Malware_Instance_Object_Attributes Field](https://github.com/MAECProject/schemas/wiki/Proposal:-Rename-Malware_Instance_Object_Attributes-Field)
