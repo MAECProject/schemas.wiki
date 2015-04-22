@@ -16,13 +16,13 @@ Schema changes would include:
 
 |Field|Type|Multiplicity|Description|
 |----|----|----|----|
-|Tools|`ToolsListType`|0-N|The Tools field captures a set of one or more Tools used in the analyses of the Malware Subject.|
+|Tools|`ToolsListType`|0-1|The Tools field captures a set of one or more Tools used in the analyses of the Malware Subject.|
 
-1. Modifying the Tools field in `maecPackage:AnalysisType` to allow only tool references (the `maecPackage:ToolReferenceType` would serve as a method for referencing Tools defined at the top level of a MAEC Package):
+2. Modifying the Tools field in `maecPackage:AnalysisType` to allow only tool references (the `maecPackage:ToolReferenceType` would serve as a method for referencing Tools defined at the top level of a MAEC Package):
 
 |Field|Type|Multiplicity|Description|
 |----|----|----|----|
-|Tools|`ToolReferenceType`|0-N|The Tools field captures a set of one or more references to Tools used in the analysis of the Malware Subject.|
+|Tools|`ToolReferenceType`|0-1|The Tools field captures a set of one or more references to Tools used in the analysis of the Malware Subject.|
 
 #### Example
 
