@@ -22,7 +22,7 @@ Schema changes would include:
 
 |Field|Type|Multiplicity|Description|
 |----|----|----|----|
-|Tools|`ToolReferenceType`|0-1|The Tools field captures a set of one or more references to Tools used in the analysis of the Malware Subject.|
+|Tools|`ToolReferenceType`|0-1|The Tools field captures a set references to one or more Tools used in the analysis of a Malware Subject.|
 
 #### Example
 
