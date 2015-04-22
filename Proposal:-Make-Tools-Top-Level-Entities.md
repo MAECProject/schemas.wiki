@@ -12,13 +12,13 @@ We propose to make Tools top-level entities in the MAEC Package. Tools would the
 
 Schema changes would include:
 
-1. Modifying `maecPackage:PackageType` to have a top-level Tools field:
+-- Modifying `maecPackage:PackageType` to have a top-level Tools field:
 
 |Field|Type|Multiplicity|Description|
 |----|----|----|----|
 |Tools|`ToolsListType`|0-1|The Tools field captures a set of one or more Tools used in the analyses of the Malware Subject.|
 
-2. Modifying the Tools field in `maecPackage:AnalysisType` to allow only tool references (the `maecPackage:ToolReferenceType` would serve as a method for referencing Tools defined at the top level of a MAEC Package):
+-- Modifying the Tools field in `maecPackage:AnalysisType` to allow only tool references (the `maecPackage:ToolReferenceType` would serve as a method for referencing Tools defined at the top level of a MAEC Package):
 
 |Field|Type|Multiplicity|Description|
 |----|----|----|----|
