@@ -18,6 +18,10 @@ The deprecation would involve removing the MAEC Container schema and output form
 
 In addition, a new top level `MAEC_Packages` field (of new type `MAECPackageListType`) could possibly be added to the MAEC Package schema in order to capture multiple MAEC Packages in a single Package document.
 
+|Field|Type|Multiplicity|Description|
+|----|----|----|----|
+|MAEC_Packages|`MAECPackageListType`|0-1|The MAEC_Packages field captures each of the MAEC Packages contained in the Package document.|
+
 #### Example
 
 ```xml
