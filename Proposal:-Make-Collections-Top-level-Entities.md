@@ -24,11 +24,8 @@ A new `CollectionType` schema type would be defined in the MAEC Package schema w
 |Field|Type|Multiplicity|Description|
 |----|----|----|----|
 |id|`QName`|1|The id field specifies a unique identifier for the Collection.|
-|----|----|----|----|
 |entity_type|`maecVocabs:CollectionEntityTypeEnum`|0-1|The entity_type field specifies the type of MAEC entity that is captured in the Collection.|
-|----|----|----|----|
 |Name|`string`|0-1|The entity_type field specifies the type of MAEC entity that is captured in the Collection.|
-|----|----|----|----|
 |Entity_Reference|`QName`|0-*|The Entity_Reference field specifies the identifier of a MAEC entity that is captured in the Collection.|
 
 There may be cases where a Collection must be associated with a particular Malware Subject. To handle this requirement, we propose using a first-class relationship (see example).
@@ -62,6 +59,7 @@ This change will not be backward compatible and is one of several revisions plan
 #### Requested Feedback
 
 1. Should Collections be top-level entities?
-1. Should Relationships be used to associate Collections and Malware Subjects?
+1. Are the fields of `CollectionType` reasonably defined?
+1. Should Relationships be used to associate Collections with Malware Subjects?
 1. Are there alternative solutions?
 1. Is the entity_type field necessary?
