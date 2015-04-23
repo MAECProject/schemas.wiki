@@ -4,7 +4,7 @@
 **Relevant Issues**: https://github.com/MAECProject/schemas/issues/96
 
 #### Background Information
-Bundle Collections are not as simple as they could be because they use extensive element nesting, which makes them cumbersome to use (e.g., Collections -> Behavior_Collections -> Behavior_Collection). Also, Bundle Collections and top level container elements (e.g., Actions, Behaviors, Objects) serve similar functions - both store or reference MAEC entities.   
+Bundle Collections are perhaps unnecessarily complicated. In particular, they use extensive element nesting, which makes them cumbersome to use (e.g., Collections -> Behavior_Collections -> Behavior_Collection). Also, Bundle Collections and top level container elements (e.g., Actions, Behaviors, Objects) serve similar functions - both store or reference MAEC entities.   
 
 #### Related Proposals
 This proposal is related to the following proposed changes to the schema:
