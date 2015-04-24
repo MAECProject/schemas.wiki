@@ -4,7 +4,7 @@
 **Relevant Issues**: https://github.com/MAECProject/schemas/issues/99
 
 #### Background Information
-Currently, AV Classifications can only be captured for a malware instance characterized by a Malware Subject or Bundle (via the Malware_Instance_Object_Attributes). Unfortunately this means that AV Classifications cannot be captured for other CybOX Objects, such as those that result from Actions.
+Currently, AV Classifications can only be captured for a malware instance characterized by a Malware Subject or Bundle (via the Malware_Instance_Object_Attributes field). Unfortunately this means that AV Classifications cannot be captured for other CybOX Objects, such as those that result from Actions.
 
 #### Related Proposals
 This proposal is related to the following proposed changes to the schema:
@@ -30,9 +30,9 @@ The new `maecPackage:AVClassificationType` characterizes AV-classification relat
 |scan_date|`dateTime`|0-1|The scan_date field specifies the date and time of the scan. This field can be used to capture how a scan changes over time.|
 |Name|`string`|0-1|The Name field specifies the name of the AV scanner tool.|
 |Vendor|`string`|0-1|The Vendor field specifies the vendor organization for the AV scanner tool.|
-|Engine_Version|`string`|0-1|The Engine_Version field captures the version of the AV engine used by the AV scanner tool characterized in the Name and Vendor fields.|
-|Definition_Version|`string`|0-1|The Definition_Version field captures the version of the AV definitions used by the AV scanner tool characterized in the Name and Vendor fields.|
-|Classification_Name|`string`|0-1|The Classification_Name field captures the classification assigned to the CybOX Object by the AV scanner tool characterized in the Name and Vendor fields.|
+|Engine_Version|`string`|0-1|The Engine_Version field captures the version of the AV engine used by the AV scanner tool.|
+|Definition_Version|`string`|0-1|The Definition_Version field captures the version of the AV definitions used by the AV scanner tool.|
+|Classification_Name|`string`|0-1|The Classification_Name field captures the classification assigned to the CybOX Object by the AV scanner tool.|
 
 Note that `maecPackage:AVClassificationType` duplicates the Name and Vendor fields from `cyboxCommon:ToolInformationType`.
 
@@ -67,4 +67,6 @@ This change will not be backward compatible and is one of several revisions plan
 
 #### Requested Feedback
 
+1. Is it important to capture AV classifications of CybOX Objects (and not just Malware Subjects)?
 1. Would it be preferable to define AV Classifications as top level objects in a MAEC Package?
+1. Does it matter that the `AVClassificationType` duplicates two fields in `cyboxCommon:ToolInformationType`?
