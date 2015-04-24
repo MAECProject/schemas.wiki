@@ -16,13 +16,13 @@ We propose to make the `AVClassificationType` an extension of the CybOX `DomainS
 
 The `maecBundle:AVClassificationsType` and the `maecBundle:AVClassificationType` (which extended `cyboxCommon:ToolInformationType`) will be deprecated.
 
-We propose a new `maecPackage:AVClassificationsType` to capture a set of one or more AV Classifications of CybOX Objects:
+We propose a new `AVClassificationsType`, defined in the Package schema, to capture a set of one or more AV Classifications of CybOX Objects:
 
 |Field|Type|Multiplicity|Description|
 |----|----|----|----|
 |AV_Classification|`AVClassificationType`|1-*|The AV_Classification field captures a single AV classification of a CybOX Object.|
 
-The new `maecPackage:AVClassificationType` characterizes AV-classification related data and extends the `cybox:DomainSpecificAttributesType` base type with the following fields:
+A new `AVClassificationType`, defined in the Package schema, would characterize AV-classification related data and extend the `cybox:DomainSpecificAttributesType` base type with the following fields:
 
 |Field|Type|Multiplicity|Description|
 |----|----|----|----|
@@ -69,6 +69,6 @@ This change will not be backward compatible and is one of several revisions plan
 
 1. Is it important to capture AV classifications of CybOX Objects (and not just malware instances)?
 1. Would it be preferable to define AV Classifications as top level objects in a MAEC Package?
-1. Does it matter that the `AVClassificationType` duplicates the Name and Vendor fields in the `cyboxCommon:ToolInformationType`?
-1. Does the scan_date field work for capturing changes in scans over time?
-1. Does it work well for an Analysis to reference an AV classification by its id field?
+1. Is there any issue with `AVClassificationType` duplicating the Name and Vendor fields in the `cyboxCommon:ToolInformationType`?
+1. Is the scan_date field sufficient for capturing changes in scans over time?
+1. Would it work well for an Analysis to reference an AV classification by its id field?
