@@ -12,6 +12,22 @@ https://github.com/MAECProject/schemas/wiki/Proposal:-Deprecate-MAEC-Bundle-(as-
 
 #### Proposal
 
+Because the Bundle format will be deprecated, `maecBundle:AVClassificationTypes` and `maecBundle:AVClassificationType` will be deprecated.
+
+We propose a new `maecPackage:AVClassificationTypes` as follows:
+
+|Field|Type|Multiplicity|Description|
+|----|----|----|----|
+|AV_Classification|`AVClassificationType`|0-*|The AV_Classification field captures a single AV classification of the malware instance object.|
+
+
+We propose a new `maecPackage:AVClassificationType` which will extend the `cyboxCommon:ToolInformationType` base type with the following fields:
+
+|Field|Type|Multiplicity|Description|
+|----|----|----|----|
+|confidence|`ConfidenceMeasureEnum`|0-1|The confidence field specifies the relative confidence in the accuracy of the assigned malware instance or malware family name.|
+
+
 #### Example
 
 ```xml
@@ -37,3 +53,10 @@ https://github.com/MAECProject/schemas/wiki/Proposal:-Deprecate-MAEC-Bundle-(as-
     </Properties>
 </Object>
 ```
+
+#### Impact
+This change will not be backward compatible and is one of several revisions planned in new major version.
+
+#### Requested Feedback
+
+1. Alternatively, AV Classifications could be defined as a top level object in a MAEC Package. Would this be preferable?
