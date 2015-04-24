@@ -34,7 +34,7 @@ The new `maecPackage:AVClassificationType` characterizes AV-classification relat
 |Definition_Version|`string`|0-1|The Definition_Version field captures the version of the AV definitions used by the AV scanner tool.|
 |Classification_Name|`string`|0-1|The Classification_Name field captures the classification assigned to the CybOX Object by the AV scanner tool.|
 
-Note that `maecPackage:AVClassificationType` duplicates the Name and Vendor fields from `cyboxCommon:ToolInformationType`.
+Note that `maecPackage:AVClassificationType` duplicates the Name and Vendor fields from the `cyboxCommon:ToolInformationType`.
 
 #### Example
 
@@ -68,5 +68,5 @@ This change will not be backward compatible and is one of several revisions plan
 #### Requested Feedback
 
 1. Is it important to capture AV classifications of CybOX Objects (and not just Malware Subjects)?
-1. Would it be preferable to define AV Classifications as top level objects in a MAEC Package?
+1. Would it be preferable to define AV Classifications as a top level object in a MAEC Package?
 1. Does it matter that the `AVClassificationType` duplicates two fields in `cyboxCommon:ToolInformationType`?
