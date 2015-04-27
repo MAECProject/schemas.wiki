@@ -24,7 +24,7 @@ Schema changes would include:
 |----|----|----|----|
 |Tools|`ToolReferenceListType`|0-1|The Tools field captures a set references to one or more Tools used in the analysis of a Malware Subject.|
 
-Accordingly, the `ToolReferenceListType` would have the following field:
+Accordingly, the `ToolReferenceListType` would have the following structure:
 
 |Field|Type|Multiplicity|Description|
 |----|----|----|----|
@@ -55,7 +55,7 @@ Accordingly, the `ToolReferenceListType` would have the following field:
 ```
 
 #### Impact
-This change will not be backward compatible and is one of several revisions planned in new major version. 
+This change will not be backward compatible and is one of several revisions planned in the new major version. 
 
 #### Requested Feedback
 
