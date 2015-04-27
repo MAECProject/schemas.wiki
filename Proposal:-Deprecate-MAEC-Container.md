@@ -22,6 +22,13 @@ In addition, a new top level `MAEC_Packages` field (of new type `MAECPackageList
 |----|----|----|----|
 |MAEC_Packages|`MAECPackageListType`|0-1|The MAEC_Packages field captures the set of one or more MAEC Packages contained in the Package document.|
 
+Accordingly, the `MAECPackageListType` would have the following structure:
+
+|Field|Type|Multiplicity|Description|
+|----|----|----|----|
+|MAEC_Package|`PackageType`|0-N|The MAEC_Package field specifies a single MAEC Package.|
+
+
 #### Example
 
 ```xml
@@ -45,7 +52,7 @@ In addition, a new top level `MAEC_Packages` field (of new type `MAECPackageList
 ```
 
 #### Impact
-This change will not be backward compatible and is one of several revisions planned in new major version. 
+This change will not be backward compatible and is one of several revisions planned in the new major version. 
 
 #### Requested Feedback
 
