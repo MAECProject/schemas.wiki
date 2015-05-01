@@ -6,9 +6,13 @@
 #### Background Information
 Currently, there is not way to specify whether or not a particular AV tool actually detected a malware sample.
 
+#### Related Proposals
+This proposal is related to the following proposed changes to the schema:
+https://github.com/MAECProject/schemas/wiki/Allow-AV-Classifications-to-be-captured-for-any-CybOX-Object
+
 #### Proposal
 
-We propose the addition of a Boolean `detected` field to the AVClassificationType:
+We propose the addition of a Boolean `detected` field to `AVClassificationType`:
 
 |Field|Type|Multiplicity|Description|
 |----|----|----|----|
@@ -18,10 +22,27 @@ While the presence of the `Classification_Name` field implies that the AV tool h
 #### Example
 
 ```xml
-<Malware_Subject>
-    <Malware_Instance_Name confidence="medium">CryptoLocker.B</Malware_Instance_Name>
-    <Malware_Instance_Family confidence="high">CryptoLocker</Malware_Instance_Name>
-</Malware_Subject>
+<Object>
+    <Domain_Specific_Object_Properties xsi:type="maec:AVClassificationsType">
+      <AV_Classification id="avclass-1" scan_date="2010-05-15T03:38:44">
+          <Name>Security Essentials</Name>
+          <Vendor>Microsoft</Vendor>
+          <Engine_Version>4.2.3</Engine_Version>
+          <Definition_Version>032415-0011</Definition_Version>
+          <Classification_Name>Zeus.A.D</Classification_Name>
+      </AV_Classification>
+      <AV_Classification id="avclass-2" scan_date="2012-02-11T08:36:14">
+          <Name>Security Essentials</Name>
+          <Vendor>Microsoft</Vendor>
+          <Engine_Version>5.1.0</Engine_Version>
+          <Definition_Version>053514-0062</Definition_Version>
+          <Classification_Name>Zeus.D.C</Classification_Name>
+      </AV_Classification>
+    </Domain_Specific_Object_Properties>
+    <Properties xsi:type="FileObj:FileObjectType">
+       <File_Name>kernal32.dll</File_Name>
+    </Properties>
+</Object>
 ```
 
 #### Impact
