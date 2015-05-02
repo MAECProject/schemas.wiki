@@ -24,14 +24,13 @@ While the presence of the `Classification_Name` field implies that the AV tool h
 ```xml
 <Object>
     <Domain_Specific_Object_Properties xsi:type="maec:AVClassificationsType">
-      <AV_Classification id="avclass-1" scan_date="2010-05-15T03:38:44">
+      <AV_Classification id="avclass-1" scan_date="2010-05-15T03:38:44" detected="false">
           <Name>Security Essentials</Name>
           <Vendor>Microsoft</Vendor>
           <Engine_Version>4.2.3</Engine_Version>
           <Definition_Version>032415-0011</Definition_Version>
-          <Classification_Name>Zeus.A.D</Classification_Name>
-      </AV_Classification>
-      <AV_Classification id="avclass-2" scan_date="2012-02-11T08:36:14">
+        </AV_Classification>
+      <AV_Classification id="avclass-2" scan_date="2012-02-11T08:36:14" detected="true">
           <Name>Security Essentials</Name>
           <Vendor>Microsoft</Vendor>
           <Engine_Version>5.1.0</Engine_Version>
