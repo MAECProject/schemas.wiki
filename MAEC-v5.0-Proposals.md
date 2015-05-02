@@ -11,3 +11,5 @@
 (https://github.com/MAECProject/schemas/wiki/Allow-AV-Classifications-to-be-captured-for-any-CybOX-Object)
 * [Proposal: Add Field to AVClassificationType to Indicate AV Tool Detection]
 (https://github.com/MAECProject/schemas/wiki/Proposal:-Add-Field-to-AVClassificationType-to-Indicate-AV-Tool-Detection)
+* [Proposal: Add Field to MalwareSubjectType to Capture Static Features]
+(https://github.com/MAECProject/schemas/wiki/Proposal:-Add-Field-to-MalwareSubjectType-to-Capture-Static-Features)
