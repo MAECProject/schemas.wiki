@@ -8,5 +8,5 @@
 * [Proposal: Rename Malware_Instance_Object_Attributes Field](https://github.com/MAECProject/schemas/wiki/Proposal:-Rename-Malware_Instance_Object_Attributes-Field)
 * [Proposal: Allow AV Classifications to be captured for any CybOX Object]
 (https://github.com/MAECProject/schemas/wiki/Allow-AV-Classifications-to-be-captured-for-any-CybOX-Object)
-* [Proposal: Add Field to Indicate AV Tool Detection]
-(https://github.com/MAECProject/schemas/wiki/Proposal:-Add-Field-to-Indicate-AV-Tool-Detection)
+* [Proposal: Add Field to AVClassificationType to Indicate AV Tool Detection]
+(https://github.com/MAECProject/schemas/wiki/Proposal:-Add-Field-to-AVClassificationType-to-Indicate-AV-Tool-Detection)
