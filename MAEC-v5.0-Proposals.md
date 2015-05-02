@@ -5,6 +5,7 @@
 * [Proposal: Make Collections Top-level Entities](https://github.com/MAECProject/schemas/wiki/Proposal:-Make-Collections-Top-level-Entities)
 * [Proposal: Make Tools Top-level Entities](https://github.com/MAECProject/schemas/wiki/Proposal:-Make-Tools-Top-Level-Entities)
 * [Proposal: Make Relationships Top-level Entities](https://github.com/MAECProject/schemas/wiki/Proposal:-Make-Relationships-Top-Level-Entities)
+* [Proposal: Make Objects Top-level Entities](https://github.com/MAECProject/schemas/wiki/Proposal:-Make-Objects-Top-Level-Entities)
 * [Proposal: Rename Malware_Instance_Object_Attributes Field](https://github.com/MAECProject/schemas/wiki/Proposal:-Rename-Malware_Instance_Object_Attributes-Field)
 * [Proposal: Allow AV Classifications to be captured for any CybOX Object]
 (https://github.com/MAECProject/schemas/wiki/Allow-AV-Classifications-to-be-captured-for-any-CybOX-Object)
