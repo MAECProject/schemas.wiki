@@ -10,7 +10,7 @@ Currently, AV Classifications can only be captured for a malware instance charac
 This proposal is related to the following proposed changes to the schema:
 https://github.com/MAECProject/schemas/wiki/Proposal:-Deprecate-MAEC-Bundle-(as-output-format)
 
-https://github.com/MAECProject/schemas/wiki/Proposal:-Add-Boolean-%22Detected%22-Field-to-AVClassificationType
+https://github.com/MAECProject/schemas/wiki/Proposal:-Add-Field-to-Indicate-AV-Tool-Detection
 
 #### Proposal
 
