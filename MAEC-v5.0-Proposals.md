@@ -1,6 +1,6 @@
 * [Proposal: Modify MalwareLabelEnum Enumeration](https://github.com/MAECProject/schemas/wiki/Proposal:-Modify-MalwareLabelEnum-Enumeration)
 * [Proposal: Add Ability to Capture Common Malware/Family Names](https://github.com/MAECProject/schemas/wiki/Proposal:-Add-Ability-to-Capture-Common-Malware-Family-Names)
-* [Proposal: Deprecate MAEC Bundle (as output format)](https://github.com/MAECProject/schemas/wiki/Proposal:-Deprecate-MAEC-Bundle-(as-output-format))
+* [Proposal: Deprecate MAEC Bundle](https://github.com/MAECProject/schemas/wiki/Proposal:-Deprecate-MAEC-Bundle)
 * [Proposal: Deprecate MAEC Container](https://github.com/MAECProject/schemas/wiki/Proposal:-Deprecate-MAEC-Container)
 * [Proposal: Make Collections Top-level Entities](https://github.com/MAECProject/schemas/wiki/Proposal:-Make-Collections-Top-level-Entities)
 * [Proposal: Make Tools Top-level Entities](https://github.com/MAECProject/schemas/wiki/Proposal:-Make-Tools-Top-Level-Entities)
