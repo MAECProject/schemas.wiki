@@ -41,9 +41,11 @@ The changes to the MAEC Package schema would be the following:
     1. The `Findings_Bundle_Reference` field would be   replaced with an `Entity_Reference` field of `EntityReferenceType` (defined below). This will permit the Analysis to more granularly reference the MAEC entities (e.g., Objects, Actions, etc.) that it discovered, via their IDs.
 3. The corresponding changes would be made to the `MalwareSubjectType`: 
     1. The `Findings_Bundles` field will be deprecated. Instead, the entities previously captured in Bundles (e.g., Actions) will be directly attached to the `MalwareSubjectType`, as described below.
-    2. A new field, `Capabilities`, of type `maecCore:CapabilityListType`, will be added. This field permits the capture of the Capabilities pertaining to the Malware Subject at its root-level. 
-    3. A new field, `Behaviors`, of type `maecCore:BehaviorType`, will be added. This field permits the capture of the Behaviors pertaining to the Malware Subject at its root-level.
-    4. A new field, `Actions`, of type `maecCore:ActionListType`, will be added. This field permits the capture of the Actions pertaining to the Malware Subject at its root-level. 
+    2. A new field, `Capabilities`, of type `maecCore:CapabilityListType` (equivalent to the existing `maecPackage:CapabilityListType`), will be added. This field permits the capture of the Capabilities associated with the Malware Subject more directly, at its root-level. 
+    3. A new field, `Behaviors`, of type `maecCore:BehaviorListType` (equivalent to the existing `maecPackage:BehaviorListType`), will be added. This field permits the capture of Behaviors associated with the Malware Subject more directly, at its root-level.
+    4. A new field, `Actions`, of type `maecCore:ActionListType` (equivalent to the existing `maecPackage:ActionListType`), will be added. This field permits the capture of Actions associated with the Malware Subject more directly, at its root-level. 
+    5. A new field, `Process_Trees`, of new type `maecCore:ProcessTreeListType`, will be added. This field permits the capture of the Process Trees associated with the Malware Subject more directly, at its root-level.
+    6. A new field, `Static_Features`, of new type `maecCore:ObjectReferenceListType`, will be added. This field permits the capture of the static features associated with the Malware Subject more directly, at its root-level.
 
 |Field|Type|Multiplicity|Description|
 |----|----|----|----|
