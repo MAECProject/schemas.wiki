@@ -146,7 +146,46 @@ The following represents an example of a typical Malware Subject before this set
 The following represents an example of the same Malware Subject as above, assuming that this set of proposed changes is incorporated (i.e., as of MAEC v5.0).
 
 ```xml
+<maecPackage:Malware_Subject id="maec-test-sub-1">
+    <maecPackage:Malware_Instance_Object_Attributes id="maec-tst-obj-1">
+        <cybox:Properties xsi:type="FileObj:FileObjectType">
+            <FileObj:File_Name>qwerty.exe</FileObj:File_Name>
+        </cybox:Properties>
+    </maecPackage:Malware_Instance_Object_Attributes>
 
+    <maecCore:Capabilities>
+        <maecCore:Capability id="maec-tst-cpb-1" name="persistence"/>
+    </maecCore:Capabilities>
+
+    <maecCore:Behaviors>
+        <maecCore:Behavior id="maec-tst-bhv-1">
+            <maecCore:Description>System Reboot Persistence via Registry Startup</maecCore:Description>
+            <maecCore:Action_Composition>
+                <maecCore:Action_Reference action_id="maec-tst-act-1"/>
+            </maecCore:Action_Composition>
+        </maecCore:Behavior>
+    </maecCore:Behaviors>
+
+    <maecCore:Actions>
+        <maecCore:Action id="maec-tst-act-1">
+            <cybox:Name xsi:type="maecVocabs:RegistryActionNameVocab-1.0">create registry key value</cybox:Name>
+            <cybox:Associated_Objects>
+                <cybox:Associated_Object id="maec-tst-obj-2">
+                    <cybox:Properties xsi:type="WinRegistryKeyObj:WindowsRegistryKeyObjectType">
+                        <WinRegistryKeyObj:Key>SOFTWARE\Microsoft\Windows\CurrentVersion\Run</WinRegistryKeyObj:Key>
+                        <WinRegistryKeyObj:Hive>HKEY_LOCAL_MACHINE</WinRegistryKeyObj:Hive>
+                        <WinRegistryKeyObj:Values>
+                            <WinRegistryKeyObj:Value>
+                                <WinRegistryKeyObj:Name>MSInfo</WinRegistryKeyObj:Name>
+                                <WinRegistryKeyObj:Data>%Windir%\AVBgle.exe</WinRegistryKeyObj:Data>
+                            </WinRegistryKeyObj:Value>
+                        </WinRegistryKeyObj:Values>
+                    </cybox:Properties>
+                </cybox:Associated_Object>
+            </cybox:Associated_Objects>
+        </maecCore:Action>
+    </maecCore:Actions>
+</maecPackage:Malware_Subject>
 ```
 
 #### Impact
