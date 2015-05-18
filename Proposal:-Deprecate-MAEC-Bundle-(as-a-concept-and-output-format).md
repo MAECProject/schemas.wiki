@@ -103,6 +103,10 @@ The following represents an example of a typical Malware Subject with a Findings
         </cybox:Properties>
     </maecPackage:Malware_Instance_Object_Attributes>
     
+    <maecPackage:Analysis id="maec-tst-ana-1" method="static" type="in-depth">
+     <maecPackage:Findings_Bundle_Reference bundle_idref="maec-tst-bnd-1"/>
+    </maecPackage:Analysis>
+
     <maecPackage:Findings_Bundles>
         <maecPackage:Bundle id="maec-tst-bnd-1" defined_subject="false" schema_version="4.1">
             <maecBundle:Capabilities>
@@ -153,6 +157,14 @@ The following represents an example of the same Malware Subject as above, assumi
             <FileObj:File_Name>qwerty.exe</FileObj:File_Name>
         </cybox:Properties>
     </maecPackage:Malware_Instance_Object_Attributes>
+
+    <maecPackage:Analysis id="maec-tst-ana-1" method="static" type="in-depth">
+        <maecPackage:Entity_References>
+            <maecPackage:Entity_Reference entity_idref="maec-tst-cpb-1"/>
+            <maecPackage:Entity_Reference entity_idref="maec-tst-bhv-1"/>
+            <maecPackage:Entity_Reference entity_idref="maec-tst-act-1"/>  
+        </maecPackage:Entity_References>
+    </maecPackage:Analysis>
 
     <maecCore:Capabilities>
         <maecCore:Capability id="maec-tst-cpb-1" name="persistence"/>
