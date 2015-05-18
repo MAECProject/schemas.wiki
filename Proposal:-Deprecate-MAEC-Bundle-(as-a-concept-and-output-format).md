@@ -47,7 +47,7 @@ The changes to the MAEC Package schema would be the following:
     5. A new field, `Process_Trees`, of new type `maecCore:ProcessTreeListType`, will be added. This field permits the capture of the Process Trees associated with the Malware Subject more directly, at its root-level.
     6. A new field, `Static_Features`, of new type `maecCore:ObjectReferenceListType`, will be added. This field permits the capture of the static features associated with the Malware Subject more directly, at its root-level.
 
-##### New Fields
+##### New Fields (MAEC Package)
 
 The new fields on the `AnalysisType` would be the following:
 
@@ -65,9 +65,11 @@ The new fields on the `MalwareSubjectType` would be the following:
 |Process_Trees|`maecCore:ProcessTreeListType`|0-1|The Process_Trees field captures a list of Process Trees observed during one or more executions of the Malware Subject.|
 |Static_Features|`maecCore:ObjectReferenceListType`|0-1|The Static_Features field captures one or more Static Features associated with the Malware Subject.|
 
-##### New Types
+##### New Types (MAEC Core)
 
 Accordingly, the new types in the MAEC Core schema (formerly MAEC Bundle schema) would be:
+
+##### New Types (MAEC Package)
 
 
 #### Example
