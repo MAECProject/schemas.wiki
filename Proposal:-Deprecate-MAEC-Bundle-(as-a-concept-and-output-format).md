@@ -67,8 +67,6 @@ The new fields on the `MalwareSubjectType` would be the following:
 
 ##### New Types (MAEC Core)
 
-Accordingly, the new types in the MAEC Core schema (formerly MAEC Bundle schema) would be:
-
 `ProcessTreeListType`
 
 |Field|Type|Multiplicity|Description|
