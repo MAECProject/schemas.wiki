@@ -38,7 +38,7 @@ The changes to the MAEC Package schema would be the following:
 
 1. The `FindingsBundleListType` would be deprecated.
 2. The corresponding changes would be made to the `AnalysisType`: 
-    1. The `Findings_Bundle_Reference` field would be   replaced with an `Entity_Reference` field of `EntityReferenceType` (defined below). This will permit the Analysis to more granularly reference the MAEC entities (e.g., Objects, Actions, etc.) that it discovered, via their IDs.
+    1. The `Findings_Bundle_Reference` field would be  replaced with an `Entity_Reference` field of `EntityReferenceType` (defined below). This will permit the Analysis to more granularly reference the MAEC entities (e.g., Objects, Actions, etc.) that it discovered, via their IDs.
 3. The corresponding changes would be made to the `MalwareSubjectType`: 
     1. The `Findings_Bundles` field will be deprecated. Instead, the entities previously captured in Bundles (e.g., Actions) will be directly attached to the `MalwareSubjectType`, as described below.
     2. A new field, `Capabilities`, of type `maecCore:CapabilityListType` (equivalent to the existing `maecPackage:CapabilityListType`), will be added. This field permits the capture of the Capabilities associated with the Malware Subject more directly, at its root-level. 
@@ -47,9 +47,22 @@ The changes to the MAEC Package schema would be the following:
     5. A new field, `Process_Trees`, of new type `maecCore:ProcessTreeListType`, will be added. This field permits the capture of the Process Trees associated with the Malware Subject more directly, at its root-level.
     6. A new field, `Static_Features`, of new type `maecCore:ObjectReferenceListType`, will be added. This field permits the capture of the static features associated with the Malware Subject more directly, at its root-level.
 
+Thus, the new fields on the `AnalysisType` would be the following:
+
 |Field|Type|Multiplicity|Description|
 |----|----|----|----|
-|MAEC_Packages|`MAECPackageListType`|0-1|The MAEC_Packages field captures the set of one or more MAEC Packages contained in the Package document.|
+|Entity_Reference|`EntityReferenceType`|0-N|The Entity_Reference field specifies a reference to an existing MAEC entity in the document that corresponds to a finding of the Analysis, via its ID.|
+
+Accordingly, the new fields on the `MalwareSubjectType` would be the following:
+
+|Field|Type|Multiplicity|Description|
+|----|----|----|----|
+|Capabilities|`maecCore:CapabilityListType`|0-1|The Capabilities field captures a list of Capabilities possessed by the Malware Subject.|
+|Behaviors|`maecCore:BehaviorListType`|0-1|The Behaviors field captures a list of Behaviors exhibited by the Malware Subject.|
+|Actions|`maecCore:ActionListType`|0-1|The Actions field captures a list of Actions observed during one or more executions of the Malware Subject.|
+|Process_Trees|`maecCore:ProcessTreeListType`|0-1|The Process_Trees field captures a list of Process Trees observed during one or more executions of the Malware Subject.|
+|Static_Features|`maecCore:ObjectReferenceListType`|0-1|The Static_Features field captures one or more Static Features associated with the Malware Subject.|
+
 
 #### Example
 
