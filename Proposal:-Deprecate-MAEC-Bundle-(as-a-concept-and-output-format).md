@@ -108,6 +108,7 @@ The following represents an example of a typical Malware Subject with a Findings
             <maecBundle:Capabilities>
                 <maecBundle:Capability id="maec-tst-cpb-1" name="persistence"/>
             </maecBundle:Capabilities>
+
             <maecBundle:Behaviors>
                 <maecBundle:Behavior id="maec-tst-bhv-1">
                     <maecBundle:Description>System Reboot Persistence via Registry Startup</maecBundle:Description>
