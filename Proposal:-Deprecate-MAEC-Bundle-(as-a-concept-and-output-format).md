@@ -153,9 +153,9 @@ The following represents an example of the same Malware Subject as above, assumi
 ```xml
 <maecPackage:Malware_Subject id="maec-test-sub-1">
   <maecPackage:Malware_Instance_Object_Attributes id="maec-tst-obj-1">
-      <cybox:Properties xsi:type="FileObj:FileObjectType">
-          <FileObj:File_Name>qwerty.exe</FileObj:File_Name>
-      </cybox:Properties>
+    <cybox:Properties xsi:type="FileObj:FileObjectType">
+      <FileObj:File_Name>qwerty.exe</FileObj:File_Name>
+    </cybox:Properties>
   </maecPackage:Malware_Instance_Object_Attributes>
 
   <maecPackage:Analysis id="maec-tst-ana-1" method="static" type="in-depth">
