@@ -93,56 +93,56 @@ Accordingly, the new types in the MAEC Core schema (formerly MAEC Bundle schema)
 
 ##### Before
 
-The following represents an example of a typical Malware Subject with a Findings Bundle before this set of proposed changes (i.e., as of MAEC v4.1).
+The following represents an example of a typical Malware Subject with an Analysis and Findings Bundle before this set of proposed changes (i.e., as of MAEC v4.1).
 
 ```xml
 <maecPackage:Malware_Subject id="maec-test-sub-1">
-    <maecPackage:Malware_Instance_Object_Attributes id="maec-tst-obj-1">
-        <cybox:Properties xsi:type="FileObj:FileObjectType">
-            <FileObj:File_Name>qwerty.exe</FileObj:File_Name>
-        </cybox:Properties>
-    </maecPackage:Malware_Instance_Object_Attributes>
+  <maecPackage:Malware_Instance_Object_Attributes id="maec-tst-obj-1">
+      <cybox:Properties xsi:type="FileObj:FileObjectType">
+          <FileObj:File_Name>qwerty.exe</FileObj:File_Name>
+      </cybox:Properties>
+  </maecPackage:Malware_Instance_Object_Attributes>
     
-    <maecPackage:Analysis id="maec-tst-ana-1" method="static" type="in-depth">
-     <maecPackage:Findings_Bundle_Reference bundle_idref="maec-tst-bnd-1"/>
-    </maecPackage:Analysis>
+  <maecPackage:Analysis id="maec-tst-ana-1" method="static" type="in-depth">
+    <maecPackage:Findings_Bundle_Reference bundle_idref="maec-tst-bnd-1"/>
+  </maecPackage:Analysis>
 
-    <maecPackage:Findings_Bundles>
-        <maecPackage:Bundle id="maec-tst-bnd-1" defined_subject="false" schema_version="4.1">
-            <maecBundle:Capabilities>
-                <maecBundle:Capability id="maec-tst-cpb-1" name="persistence"/>
-            </maecBundle:Capabilities>
+  <maecPackage:Findings_Bundles>
+      <maecPackage:Bundle id="maec-tst-bnd-1" defined_subject="false" schema_version="4.1">
+          <maecBundle:Capabilities>
+            <maecBundle:Capability id="maec-tst-cpb-1" name="persistence"/>
+          </maecBundle:Capabilities>
 
-            <maecBundle:Behaviors>
-                <maecBundle:Behavior id="maec-tst-bhv-1">
-                    <maecBundle:Description>System Reboot Persistence via Registry Startup</maecBundle:Description>
-                    <maecBundle:Action_Composition>
-                        <maecBundle:Action_Reference action_id="maec-tst-act-1"/>
-                    </maecBundle:Action_Composition>
-                </maecBundle:Behavior>
-            </maecBundle:Behaviors>
+          <maecBundle:Behaviors>
+              <maecBundle:Behavior id="maec-tst-bhv-1">
+                  <maecBundle:Description>System Reboot Persistence via Registry Startup</maecBundle:Description>
+                  <maecBundle:Action_Composition>
+                      <maecBundle:Action_Reference action_id="maec-tst-act-1"/>
+                  </maecBundle:Action_Composition>
+              </maecBundle:Behavior>
+          </maecBundle:Behaviors>
 
-            <maecBundle:Actions>
-                <maecBundle:Action id="maec-tst-act-1">
-                    <cybox:Name xsi:type="maecVocabs:RegistryActionNameVocab-1.0">create registry key value</cybox:Name>
-                    <cybox:Associated_Objects>
-                        <cybox:Associated_Object id="maec-tst-obj-2">
-                            <cybox:Properties xsi:type="WinRegistryKeyObj:WindowsRegistryKeyObjectType">
+          <maecBundle:Actions>
+              <maecBundle:Action id="maec-tst-act-1">
+                  <cybox:Name xsi:type="maecVocabs:RegistryActionNameVocab-1.0">create registry key value</cybox:Name>
+                  <cybox:Associated_Objects>
+                      <cybox:Associated_Object id="maec-tst-obj-2">
+                          <cybox:Properties xsi:type="WinRegistryKeyObj:WindowsRegistryKeyObjectType">
                                 <WinRegistryKeyObj:Key>SOFTWARE\Microsoft\Windows\CurrentVersion\Run</WinRegistryKeyObj:Key>
-                                <WinRegistryKeyObj:Hive>HKEY_LOCAL_MACHINE</WinRegistryKeyObj:Hive>
-                                <WinRegistryKeyObj:Values>
-                                    <WinRegistryKeyObj:Value>
-                                        <WinRegistryKeyObj:Name>MSInfo</WinRegistryKeyObj:Name>
-                                        <WinRegistryKeyObj:Data>%Windir%\AVBgle.exe</WinRegistryKeyObj:Data>
-                                    </WinRegistryKeyObj:Value>
-                                </WinRegistryKeyObj:Values>
-                            </cybox:Properties>
-                        </cybox:Associated_Object>
-                    </cybox:Associated_Objects>
-                </maecBundle:Action>
-            </maecBundle:Actions>
-        </maecPackage:Bundle>
-    </maecPackage:Findings_Bundles>
+                              <WinRegistryKeyObj:Hive>HKEY_LOCAL_MACHINE</WinRegistryKeyObj:Hive>
+                              <WinRegistryKeyObj:Values>
+                                  <WinRegistryKeyObj:Value>
+                                      <WinRegistryKeyObj:Name>MSInfo</WinRegistryKeyObj:Name>
+                                      <WinRegistryKeyObj:Data>%Windir%\AVBgle.exe</WinRegistryKeyObj:Data>
+                                  </WinRegistryKeyObj:Value>
+                              </WinRegistryKeyObj:Values>
+                          </cybox:Properties>
+                      </cybox:Associated_Object>
+                  </cybox:Associated_Objects>
+              </maecBundle:Action>
+          </maecBundle:Actions>
+      </maecPackage:Bundle>
+  </maecPackage:Findings_Bundles>
 </maecPackage:Malware_Subject>
 ```
 
@@ -152,52 +152,52 @@ The following represents an example of the same Malware Subject as above, assumi
 
 ```xml
 <maecPackage:Malware_Subject id="maec-test-sub-1">
-    <maecPackage:Malware_Instance_Object_Attributes id="maec-tst-obj-1">
-        <cybox:Properties xsi:type="FileObj:FileObjectType">
-            <FileObj:File_Name>qwerty.exe</FileObj:File_Name>
-        </cybox:Properties>
-    </maecPackage:Malware_Instance_Object_Attributes>
+  <maecPackage:Malware_Instance_Object_Attributes id="maec-tst-obj-1">
+      <cybox:Properties xsi:type="FileObj:FileObjectType">
+          <FileObj:File_Name>qwerty.exe</FileObj:File_Name>
+      </cybox:Properties>
+  </maecPackage:Malware_Instance_Object_Attributes>
 
-    <maecPackage:Analysis id="maec-tst-ana-1" method="static" type="in-depth">
-        <maecPackage:Entity_References>
-            <maecPackage:Entity_Reference entity_idref="maec-tst-cpb-1"/>
-            <maecPackage:Entity_Reference entity_idref="maec-tst-bhv-1"/>
-            <maecPackage:Entity_Reference entity_idref="maec-tst-act-1"/>  
-        </maecPackage:Entity_References>
-    </maecPackage:Analysis>
+  <maecPackage:Analysis id="maec-tst-ana-1" method="static" type="in-depth">
+      <maecPackage:Entity_References>
+          <maecPackage:Entity_Reference entity_idref="maec-tst-cpb-1"/>
+          <maecPackage:Entity_Reference entity_idref="maec-tst-bhv-1"/>
+          <maecPackage:Entity_Reference entity_idref="maec-tst-act-1"/>  
+      </maecPackage:Entity_References>
+  </maecPackage:Analysis>
 
-    <maecCore:Capabilities>
-        <maecCore:Capability id="maec-tst-cpb-1" name="persistence"/>
-    </maecCore:Capabilities>
+  <maecCore:Capabilities>
+    <maecCore:Capability id="maec-tst-cpb-1" name="persistence"/>
+  </maecCore:Capabilities>
 
-    <maecCore:Behaviors>
-        <maecCore:Behavior id="maec-tst-bhv-1">
-            <maecCore:Description>System Reboot Persistence via Registry Startup</maecCore:Description>
-            <maecCore:Action_Composition>
-                <maecCore:Action_Reference action_id="maec-tst-act-1"/>
-            </maecCore:Action_Composition>
-        </maecCore:Behavior>
-    </maecCore:Behaviors>
+  <maecCore:Behaviors>
+    <maecCore:Behavior id="maec-tst-bhv-1">
+      <maecCore:Description>System Reboot Persistence via Registry Startup</maecCore:Description>
+      <maecCore:Action_Composition>
+        <maecCore:Action_Reference action_id="maec-tst-act-1"/>
+      </maecCore:Action_Composition>
+    </maecCore:Behavior>
+  </maecCore:Behaviors>
 
-    <maecCore:Actions>
-        <maecCore:Action id="maec-tst-act-1">
-            <cybox:Name xsi:type="maecVocabs:RegistryActionNameVocab-1.0">create registry key value</cybox:Name>
-            <cybox:Associated_Objects>
-                <cybox:Associated_Object id="maec-tst-obj-2">
-                    <cybox:Properties xsi:type="WinRegistryKeyObj:WindowsRegistryKeyObjectType">
-                        <WinRegistryKeyObj:Key>SOFTWARE\Microsoft\Windows\CurrentVersion\Run</WinRegistryKeyObj:Key>
-                        <WinRegistryKeyObj:Hive>HKEY_LOCAL_MACHINE</WinRegistryKeyObj:Hive>
-                        <WinRegistryKeyObj:Values>
-                            <WinRegistryKeyObj:Value>
-                                <WinRegistryKeyObj:Name>MSInfo</WinRegistryKeyObj:Name>
-                                <WinRegistryKeyObj:Data>%Windir%\AVBgle.exe</WinRegistryKeyObj:Data>
-                            </WinRegistryKeyObj:Value>
-                        </WinRegistryKeyObj:Values>
-                    </cybox:Properties>
-                </cybox:Associated_Object>
-            </cybox:Associated_Objects>
-        </maecCore:Action>
-    </maecCore:Actions>
+  <maecCore:Actions>
+      <maecCore:Action id="maec-tst-act-1">
+          <cybox:Name xsi:type="maecVocabs:RegistryActionNameVocab-1.0">create registry key value</cybox:Name>
+          <cybox:Associated_Objects>
+              <cybox:Associated_Object id="maec-tst-obj-2">
+                  <cybox:Properties xsi:type="WinRegistryKeyObj:WindowsRegistryKeyObjectType">
+                    <WinRegistryKeyObj:Key>SOFTWARE\Microsoft\Windows\CurrentVersion\Run</WinRegistryKeyObj:Key>
+                    <WinRegistryKeyObj:Hive>HKEY_LOCAL_MACHINE</WinRegistryKeyObj:Hive>
+                    <WinRegistryKeyObj:Values>
+                      <WinRegistryKeyObj:Value>
+                        <WinRegistryKeyObj:Name>MSInfo</WinRegistryKeyObj:Name>
+                        <WinRegistryKeyObj:Data>%Windir%\AVBgle.exe</WinRegistryKeyObj:Data>
+                      </WinRegistryKeyObj:Value>
+                    </WinRegistryKeyObj:Values>
+                  </cybox:Properties>
+              </cybox:Associated_Object>
+          </cybox:Associated_Objects>
+      </maecCore:Action>
+  </maecCore:Actions>
 </maecPackage:Malware_Subject>
 ```
 
