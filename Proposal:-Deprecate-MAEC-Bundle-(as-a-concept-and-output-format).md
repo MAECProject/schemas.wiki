@@ -206,3 +206,6 @@ This change will not be backward compatible and is one of several revisions plan
 
 #### Requested Feedback
 
+1. Does it make sense to deprecate the MAEC Bundle as an output format? Are there any use cases that we're missing that would require the use of the Bundle?
+1. Does it make sense to deprecate the concept of the MAEC Bundle, and accordingly rename it to "MAEC Core"?
+1. Do the corresponding schema changes make sense?
