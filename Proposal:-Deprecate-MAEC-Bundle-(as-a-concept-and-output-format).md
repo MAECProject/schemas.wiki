@@ -77,6 +77,11 @@ Accordingly, the new types in the MAEC Core schema (formerly MAEC Bundle schema)
 
 ##### New Types (MAEC Package)
 
+`EntityReferenceType`
+
+|Field|Type|Multiplicity|Description|
+|----|----|----|----|
+|entity_idref|`xs:anyURI`|1-1|The required entity_idref field provides a reference to an existing entity in the MAEC document, via its ID. For example, if an Action has an ID value of "action-1", setting the entity_idref field to this value would serve as a reference to this Action.|
 
 #### Example
 
