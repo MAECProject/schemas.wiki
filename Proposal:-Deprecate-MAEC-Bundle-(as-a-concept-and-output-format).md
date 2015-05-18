@@ -10,9 +10,11 @@ Accordingly, the second aspect of this proposal is to likewise deprecate the con
 
 Note that these changes do not mean that the core MAEC datatypes (e.g., the MalwareActionType and CapabilityType) currently defined in the MAEC Bundle would be deprecated; rather, it simply means that the Bundle would no longer exist as a concept and corresponding MAEC output format.
 
-#### Related Proposals
-This proposal is related to the following proposed change to the schema:
-https://github.com/MAECProject/schemas/wiki/Proposal:-Deprecate-MAEC-Container
+#### Associated Proposals
+This proposal is associated with the following proposed changes to the schema:
+* https://github.com/MAECProject/schemas/wiki/Proposal:-Deprecate-MAEC-Container
+* https://github.com/MAECProject/schemas/wiki/Proposal:-Make-Objects-Top-Level-Entities
+* https://github.com/MAECProject/schemas/wiki/Proposal:-Rename-Malware_Instance_Object_Attributes-Field
 
 #### Proposal
 There are two key components to this proposal - the deprecation of the MAEC Bundle as an output format, and the deprecation of the concept of the MAEC Bundle.
@@ -29,7 +31,7 @@ The deprecation of the concept of the MAEC Bundle is more involved and revolves 
 
 The changes to the MAEC Bundle schema would be the following:
 
-1. The MAEC Bundle schema would be renamed to "MAEC Core" and accordingly its filename would be changed to "maec_core_schema.xsd".
+1. The MAEC Bundle schema would be renamed to "MAEC Core" and accordingly its filename would be changed to `maec_core_schema.xsd`.
 2. The namespace used by the MAEC Core schema would become `http://maec.mitre.org/XMLSchema/maec-core-1`.
 3. The version number used by the MAEC Core would become `1.0`, since this would be the first release of this schema.
 4. All Bundle-related types in the schema would be deprecated, including the following: `BundleType`, `BundleReferenceType`, `BundleContentTypeEnum`.
@@ -91,7 +93,7 @@ The new fields on the `MalwareSubjectType` would be the following:
 
 ##### Before
 
-The following represents an example of a typical Malware Subject with an Analysis and Findings Bundle before this set of proposed changes (i.e., as of MAEC v4.1).
+The following represents an example of a typical Malware Subject with an Analysis and Findings Bundle before this set of proposed changes and related proposals (i.e., as of MAEC v4.1).
 
 ```xml
 <maecPackage:Malware_Subject id="maec-test-sub-1">
@@ -146,15 +148,15 @@ The following represents an example of a typical Malware Subject with an Analysi
 
 ##### After
 
-The following represents an example of the same Malware Subject as above, assuming that this set of proposed changes is incorporated (i.e., as of MAEC v5.0).
+The following represents an example of the same Malware Subject as above, assuming that this set of proposed changes and related proposals is implemented (i.e., as of MAEC v5.0).
 
 ```xml
 <maecPackage:Malware_Subject id="maec-test-sub-1">
-  <maecPackage:Malware_Instance_Object_Attributes id="maec-tst-obj-1">
+  <maecPackage:Instance_Properties id="maec-tst-obj-1">
     <cybox:Properties xsi:type="FileObj:FileObjectType">
       <FileObj:File_Name>qwerty.exe</FileObj:File_Name>
     </cybox:Properties>
-  </maecPackage:Malware_Instance_Object_Attributes>
+  </maecPackage:Instance_Properties>
 
   <maecPackage:Analysis id="maec-tst-ana-1" method="static" type="in-depth">
     <maecPackage:Entity_References>
