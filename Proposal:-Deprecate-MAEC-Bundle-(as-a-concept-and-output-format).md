@@ -69,6 +69,11 @@ The new fields on the `MalwareSubjectType` would be the following:
 
 Accordingly, the new types in the MAEC Core schema (formerly MAEC Bundle schema) would be:
 
+`ProcessTreeListType`
+|Field|Type|Multiplicity|Description|
+|----|----|----|----|
+|Process_Tree|`maecCore:ProcessTreeType`|0-1|The Process_Tree field specifies a single process tree of execution, as recorded during an execution of the Malware Subject.|
+
 ##### New Types (MAEC Package)
 
 
