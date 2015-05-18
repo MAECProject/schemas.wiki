@@ -53,7 +53,7 @@ The new fields on the `AnalysisType` would be the following:
 
 |Field|Type|Multiplicity|Description|
 |----|----|----|----|
-|Entity_Reference|`EntityReferenceType`|0-N|The Entity_Reference field specifies a reference to an existing MAEC entity in the document that corresponds to a finding of the Analysis, via its ID.|
+|Entity_References|`EntityReferenceListType`|0-1|The Entity_References field specifies a reference to one or more existing MAEC entities in the document that represent the findings of the Analysis.|
 
 The new fields on the `MalwareSubjectType` would be the following:
 
@@ -77,6 +77,12 @@ Accordingly, the new types in the MAEC Core schema (formerly MAEC Bundle schema)
 
 ##### New Types (MAEC Package)
 
+`EntityReferenceListType`
+
+|Field|Type|Multiplicity|Description|
+|----|----|----|----|
+|Entity_Reference|`EntityReferenceType`|1-N|The Entity_Reference field specifies a reference to an existing MAEC entity in the document, via its ID.|
+
 `EntityReferenceType`
 
 |Field|Type|Multiplicity|Description|
@@ -84,6 +90,18 @@ Accordingly, the new types in the MAEC Core schema (formerly MAEC Bundle schema)
 |entity_idref|`xs:anyURI`|1-1|The required entity_idref field provides a reference to an existing entity in the MAEC document, via its ID. For example, if an Action has an ID value of "action-1", setting the entity_idref field to this value would serve as a reference to this Action.|
 
 #### Example
+
+##### Before
+
+The following represents an example of a typical Malware Subject before this set of proposed changes (i.e., as of MAEC v4.1).
+
+```xml
+
+```
+
+##### After
+
+The following represents an example of the same Malware Subject as above, assuming that this set of proposed changes is incorporated (i.e., as of MAEC v5.0).
 
 ```xml
 
