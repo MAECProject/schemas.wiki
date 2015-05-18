@@ -93,7 +93,7 @@ Accordingly, the new types in the MAEC Core schema (formerly MAEC Bundle schema)
 
 ##### Before
 
-The following represents an example of a typical Malware Subject before this set of proposed changes (i.e., as of MAEC v4.1).
+The following represents an example of a typical Malware Subject with a Findings Bundle before this set of proposed changes (i.e., as of MAEC v4.1).
 
 ```xml
 <maecPackage:Malware_Subject id="maec-test-sub-1">
