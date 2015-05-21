@@ -4,11 +4,11 @@
 **Relevant Issues**: https://github.com/MAECProject/schemas/issues/104
 
 #### Background Information
-The MAEC Bundle was the original MAEC output format, and still exists as of v4.1 as a container for purely analysis-derived results relating to the analysis of a malware instance. However, given that the MAEC Package is used almost exclusively today as the de-facto container for MAEC data, it's probably worth considering deprecating the MAEC Bundle as a separate output format. This would simplify the MAEC Bundle by removing certain fields intended for use only when the Bundle was used by itself, and also generally simplify the usage of MAEC by having only a single supported output format.
- 
-Accordingly, the second aspect of this proposal is to likewise deprecate the concept of the MAEC Bundle (i.e. as a "Findings_Bundle" on a Malware Subject). Based on comments we've received and our own consensus, we feel that the concept of the Bundle may be an unnecessary layer of abstraction on top of the analysis-derived data that a Bundle contains. Instead, for the sake of simplicity and ease-of-use, it would be useful to promote the data currently contained in a Bundle directly to the Malware Subject level. 
+The MAEC Bundle was the earliest MAEC output format and still exists in MAEC v4.1 as a container for data obtained from the analysis of a single malware instance. However, given that the MAEC Package is used almost exclusively today as the de-facto container for MAEC data, it's worth considering deprecating the MAEC Bundle as an independent output format. In conjunction with the deprecation of the MAEC Container, this would simplify the usage of the MAEC Language because the MAEC Package would serve as the only output format.
 
-Note that these changes do not mean that the core MAEC datatypes (e.g., the MalwareActionType and CapabilityType) currently defined in the MAEC Bundle would be deprecated; rather, it simply means that the Bundle would no longer exist as a concept and corresponding MAEC output format.
+Accordingly, the second aspect of this proposal is to likewise deprecate the concept of the MAEC Bundle at the MAEC Package level (i.e. as a "Findings_Bundle" on a Malware Subject). Based on comments we've received and our own consensus, we feel that the concept of the Bundle may be an unnecessary layer of abstraction on top of the analysis-derived data that a Bundle contains. Instead, for the sake of simplicity and ease-of-use, it would be useful to elevate the data currently contained in a Bundle to the Malware Subject level. 
+
+Note that these changes do not mean that the core MAEC datatypes (e.g., the MalwareActionType and CapabilityType) currently defined in the MAEC Bundle schema would be deprecated; rather, it simply means that the Bundle would no longer exist as a concept relative to a MAEC Package or as a MAEC output format.
 
 #### Associated Proposals
 This proposal is associated with the following proposed changes to the schema:
@@ -17,7 +17,7 @@ This proposal is associated with the following proposed changes to the schema:
 * https://github.com/MAECProject/schemas/wiki/Proposal:-Rename-Malware_Instance_Object_Attributes-Field
 
 #### Proposal
-There are two key components to this proposal - the deprecation of the MAEC Bundle as an output format, and the deprecation of the concept of the MAEC Bundle.
+There are two key components to this proposal - the deprecation of the MAEC Bundle as an output format and the deprecation of the concept of the MAEC Bundle relative to a MAEC Package.
 
 ##### MAEC Bundle as Output Format
 
@@ -25,47 +25,65 @@ Because there is no strong use case for the MAEC Bundle as a separate output for
 
 This deprecation would simply involve removing the `MAEC_Bundle` top-level element from the MAEC Bundle schema.
   
-##### Concept of the MAEC Bundle
+##### MAEC Bundle as Concept Relative to a MAEC Package
 
-The deprecation of the concept of the MAEC Bundle is more involved and revolves around a number of changes to both the MAEC Package and MAEC Bundle schemas. 
+The deprecation of the concept of the MAEC Bundle is more involved and would require a number of changes to both the MAEC Package and MAEC Bundle schemas. 
 
 The changes to the MAEC Bundle schema would be the following:
 
-1. The MAEC Bundle schema would be renamed to "MAEC Core" and accordingly its filename would be changed to `maec_core_schema.xsd`.
-2. The namespace used by the MAEC Core schema would become `http://maec.mitre.org/XMLSchema/maec-core-1`.
-3. The version number used by the MAEC Core would become `1.0`, since this would be the first release of this schema.
-4. All Bundle-related types in the schema would be deprecated, including the following: `BundleType`, `BundleReferenceType`, `BundleContentTypeEnum`.
+* The MAEC Bundle schema would be renamed to "MAEC Core" and accordingly its filename would be changed to `maec_core_schema.xsd`.
+* The namespace used by the MAEC Core schema would become `http://maec.mitre.org/XMLSchema/maec-core-1`.
+* The version number used by the MAEC Core would become `1.0`, because this would be the first release of the MAEC Core schema.
+* All Bundle-related types in the MAEC Bundle schema would be deprecated, including the following: `BundleType`, `BundleReferenceType`, `BundleContentTypeEnum`.
+* The following MAEC Bundle schema types would be associated with the MAEC Core schema:
+    1. The type `maecBundle:CapabilityListType` would become `maecCore:CapabilityListType`.
+    2. The type `maecBundle:BehaviorListType` would become `maecCore:BehaviorListType`.
+    3. The type `maecBundle:ActionListType` would become `maecCore:ActionListType`.
+    4. The type `maecBundle:ObjectReferenceListType` would become `maecCore:ObjectReferenceListType`.
+* A new type, `maecCore:ProcessTreeListType`, would be defined.
 
 The changes to the MAEC Package schema would be the following:
 
-1. The `FindingsBundleListType` would be deprecated.
-2. The corresponding changes would be made to the `AnalysisType`: 
-    1. The `Findings_Bundle_Reference` field would be  replaced with an `Entity_Reference` field of `EntityReferenceType` (defined below). This will permit the Analysis to more granularly reference the MAEC entities (e.g., Objects, Actions, etc.) that it discovered, via their IDs.
-3. The corresponding changes would be made to the `MalwareSubjectType`: 
-    1. The `Findings_Bundles` field will be deprecated. Instead, the entities previously captured in Bundles (e.g., Actions) will be directly attached to the `MalwareSubjectType`, as described below.
-    2. A new field, `Capabilities`, of type `maecCore:CapabilityListType` (equivalent to the existing `maecPackage:CapabilityListType`), will be added. This field permits the capture of the Capabilities associated with the Malware Subject more directly, at its root-level. 
-    3. A new field, `Behaviors`, of type `maecCore:BehaviorListType` (equivalent to the existing `maecPackage:BehaviorListType`), will be added. This field permits the capture of Behaviors associated with the Malware Subject more directly, at its root-level.
-    4. A new field, `Actions`, of type `maecCore:ActionListType` (equivalent to the existing `maecPackage:ActionListType`), will be added. This field permits the capture of Actions associated with the Malware Subject more directly, at its root-level. 
-    5. A new field, `Process_Trees`, of new type `maecCore:ProcessTreeListType`, will be added. This field permits the capture of the Process Trees associated with the Malware Subject more directly, at its root-level.
-    6. A new field, `Static_Features`, of new type `maecCore:ObjectReferenceListType`, will be added. This field permits the capture of the static features associated with the Malware Subject more directly, at its root-level.
+* The `FindingsBundleListType` would be deprecated.
+* The corresponding changes would be made to the `AnalysisType`: 
+    1. The `Findings_Bundle_Reference` field would be replaced with an `Discovered_Entities` field of `EntityReferenceListType`. This will permit the Analysis to more granularly reference the MAEC Entities (e.g., Objects, Actions, etc.) that it discovered, via their IDs.
+
+|Field|Type|Multiplicity|Description|
+|----|----|----|----|
+|Discovered_Entities|`EntityReferenceListType`|0-1|The Discovered_Entities field specifies a set of one more Entities that represent the findings of the Analysis.|
+
+* The corresponding changes would be made to the `MalwareSubjectType`: 
+    1. The `Findings_Bundles` field would be deprecated. Instead, the Entities previously captured in Bundles (e.g., Actions) will be directly attached to the `MalwareSubjectType`, as described below.
+    2. A new field, `Capabilities`, of type `maecCore:CapabilityListType`, would be added. This field permits the capture of the Capabilities associated with the Malware Subject more directly, at its root-level. 
+    3. A new field, `Behaviors`, of type `maecCore:BehaviorListType`, would be added. This field permits the capture of Behaviors associated with the Malware Subject more directly, at its root-level.
+    4. A new field, `Actions`, of type `maecCore:ActionListType`, would be added. This field permits the capture of Actions associated with the Malware Subject more directly, at its root-level. 
+    5. A new field, `Process_Trees`, of type `maecCore:ProcessTreeListType`, would be added. This field permits the capture of the Process Trees associated with the Malware Subject more directly, at its root-level.
+    6. A new field, `Static_Features`, of type `maecCore:ObjectReferenceListType`, would be added. This field permits the capture of the static features associated with the Malware Subject more directly, at its root-level.
+* A new type, `maecPackage:EntityReferenceListType`, would be defined.
+
+|Field|Type|Multiplicity|Description|
+|----|----|----|----|
+|Entity_Reference|`EntityReferenceType`|1-*|The Entity_Reference field specifies a reference to an existing MAEC Entity in the document, via its ID.|
+
+* A new type, `maecPackage:EntityReferenceType`, would be defined.
+
+|Field|Type|Multiplicity|Description|
+|----|----|----|----|
+|entity_idref|`xs:anyURI`|1|The required entity_idref field provides a reference to an existing Entity in the MAEC document, via its ID. For example, if an Action has an ID value of "action-1", setting the entity_idref field to this value would serve as a reference to this Action.|
 
 ##### New Fields (MAEC Package)
 
 The new fields on the `AnalysisType` would be the following:
 
-|Field|Type|Multiplicity|Description|
-|----|----|----|----|
-|Entity_References|`EntityReferenceListType`|0-1|The Entity_References field specifies a reference to one or more existing MAEC entities in the document that represent the findings of the Analysis.|
-
 The new fields on the `MalwareSubjectType` would be the following:
 
 |Field|Type|Multiplicity|Description|
 |----|----|----|----|
-|Capabilities|`maecCore:CapabilityListType`|0-1|The Capabilities field captures a list of Capabilities possessed by the Malware Subject.|
-|Behaviors|`maecCore:BehaviorListType`|0-1|The Behaviors field captures a list of Behaviors exhibited by the Malware Subject.|
-|Actions|`maecCore:ActionListType`|0-1|The Actions field captures a list of Actions observed during one or more executions of the Malware Subject.|
-|Process_Trees|`maecCore:ProcessTreeListType`|0-1|The Process_Trees field captures a list of Process Trees observed during one or more executions of the Malware Subject.|
-|Static_Features|`maecCore:ObjectReferenceListType`|0-1|The Static_Features field captures one or more Static Features associated with the Malware Subject.|
+|Capabilities|`maecCore:CapabilityListType`|0-1|The Capabilities field specifies a set of one or more Capabilities possessed by the Malware Subject.|
+|Behaviors|`maecCore:BehaviorListType`|0-1|The Behaviors field specifies a set of one or more Behaviors exhibited by the Malware Subject.|
+|Actions|`maecCore:ActionListType`|0-1|The Actions field specifies a set of one or more Actions discovered for the Malware Subject.|
+|Process_Trees|`maecCore:ProcessTreeListType`|0-1|The Process_Trees field specifies a set of one or more Process Trees observed during one or more executions of the Malware Subject.|
+|Static_Features|`maecCore:ObjectReferenceListType`|0-1|The Static_Features field specifies a set of one or more Static Features associated with the Malware Subject.|
 
 ##### New Types (MAEC Core)
 
@@ -79,15 +97,7 @@ The new fields on the `MalwareSubjectType` would be the following:
 
 `EntityReferenceListType`
 
-|Field|Type|Multiplicity|Description|
-|----|----|----|----|
-|Entity_Reference|`EntityReferenceType`|1-N|The Entity_Reference field specifies a reference to an existing MAEC entity in the document, via its ID.|
-
 `EntityReferenceType`
-
-|Field|Type|Multiplicity|Description|
-|----|----|----|----|
-|entity_idref|`xs:anyURI`|1-1|The required entity_idref field provides a reference to an existing entity in the MAEC document, via its ID. For example, if an Action has an ID value of "action-1", setting the entity_idref field to this value would serve as a reference to this Action.|
 
 #### Example
 
