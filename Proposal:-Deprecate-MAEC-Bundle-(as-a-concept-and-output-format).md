@@ -154,11 +154,11 @@ The following represents an example of the same Malware Subject as above, assumi
   </maecPackage:Instance_Properties>
 
   <maecPackage:Analysis id="maec-tst-ana-1" method="static" type="in-depth">
-    <maecPackage:Entity_References>
+    <maecPackage:Discovered_Entities>
       <maecPackage:Entity_Reference entity_idref="maec-tst-cpb-1"/>
       <maecPackage:Entity_Reference entity_idref="maec-tst-bhv-1"/>
       <maecPackage:Entity_Reference entity_idref="maec-tst-act-1"/>  
-    </maecPackage:Entity_References>
+    </maecPackage:Discovered_Entities>
   </maecPackage:Analysis>
 
   <maecCore:Capabilities>
