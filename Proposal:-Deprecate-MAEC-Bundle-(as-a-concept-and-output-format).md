@@ -40,7 +40,11 @@ The changes to the MAEC Bundle schema would be the following:
     2. The type `maecBundle:BehaviorListType` would become `maecCore:BehaviorListType`.
     3. The type `maecBundle:ActionListType` would become `maecCore:ActionListType`.
     4. The type `maecBundle:ObjectReferenceListType` would become `maecCore:ObjectReferenceListType`.
-* A new type, `maecCore:ProcessTreeListType`, would be defined.
+* A new type, `maecCore:ProcessTreeListType`, would be defined:
+
+|Field|Type|Multiplicity|Description|
+|----|----|----|----|
+|Process_Tree|`maecCore:ProcessTreeType`|0-*|The Process_Tree field specifies a single process tree of execution, as recorded during an execution of the Malware Subject.|
 
 The changes to the MAEC Package schema would be the following:
 
@@ -59,23 +63,6 @@ The changes to the MAEC Package schema would be the following:
     4. A new field, `Actions`, of type `maecCore:ActionListType`, would be added. This field permits the capture of Actions associated with the Malware Subject more directly, at its root-level. 
     5. A new field, `Process_Trees`, of type `maecCore:ProcessTreeListType`, would be added. This field permits the capture of the Process Trees associated with the Malware Subject more directly, at its root-level.
     6. A new field, `Static_Features`, of type `maecCore:ObjectReferenceListType`, would be added. This field permits the capture of the static features associated with the Malware Subject more directly, at its root-level.
-* A new type, `maecPackage:EntityReferenceListType`, would be defined.
-
-|Field|Type|Multiplicity|Description|
-|----|----|----|----|
-|Entity_Reference|`EntityReferenceType`|1-*|The Entity_Reference field specifies a reference to an existing MAEC Entity in the document, via its ID.|
-
-* A new type, `maecPackage:EntityReferenceType`, would be defined.
-
-|Field|Type|Multiplicity|Description|
-|----|----|----|----|
-|entity_idref|`xs:anyURI`|1|The required entity_idref field provides a reference to an existing Entity in the MAEC document, via its ID. For example, if an Action has an ID value of "action-1", setting the entity_idref field to this value would serve as a reference to this Action.|
-
-##### New Fields (MAEC Package)
-
-The new fields on the `AnalysisType` would be the following:
-
-The new fields on the `MalwareSubjectType` would be the following:
 
 |Field|Type|Multiplicity|Description|
 |----|----|----|----|
@@ -83,21 +70,19 @@ The new fields on the `MalwareSubjectType` would be the following:
 |Behaviors|`maecCore:BehaviorListType`|0-1|The Behaviors field specifies a set of one or more Behaviors exhibited by the Malware Subject.|
 |Actions|`maecCore:ActionListType`|0-1|The Actions field specifies a set of one or more Actions discovered for the Malware Subject.|
 |Process_Trees|`maecCore:ProcessTreeListType`|0-1|The Process_Trees field specifies a set of one or more Process Trees observed during one or more executions of the Malware Subject.|
-|Static_Features|`maecCore:ObjectReferenceListType`|0-1|The Static_Features field specifies a set of one or more Static Features associated with the Malware Subject.|
+|Static_Features|`maecCore:ObjectReferenceListType`|0-1|The Static_Features field specifies a set of one or more Static Features, represented as CybOX Objects, associated with the Malware Subject.|
 
-##### New Types (MAEC Core)
-
-`ProcessTreeListType`
+* A new type, `maecPackage:EntityReferenceListType`, would be defined:
 
 |Field|Type|Multiplicity|Description|
 |----|----|----|----|
-|Process_Tree|`maecCore:ProcessTreeType`|0-1|The Process_Tree field specifies a single process tree of execution, as recorded during an execution of the Malware Subject.|
+|Entity_Reference|`EntityReferenceType`|1-*|The Entity_Reference field specifies a reference to an existing MAEC Entity in the document, via its ID.|
 
-##### New Types (MAEC Package)
+* A new type, `maecPackage:EntityReferenceType`, would be defined:
 
-`EntityReferenceListType`
-
-`EntityReferenceType`
+|Field|Type|Multiplicity|Description|
+|----|----|----|----|
+|entity_idref|`xs:anyURI`|1|The required entity_idref field provides a reference to an existing Entity in the MAEC document, via its ID. For example, if an Action has an ID value of "action-1", setting the entity_idref field to this value would serve as a reference to this Action.|
 
 #### Example
 
