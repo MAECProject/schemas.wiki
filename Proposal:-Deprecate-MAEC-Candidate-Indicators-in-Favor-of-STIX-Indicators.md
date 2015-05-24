@@ -9,7 +9,7 @@ There are currently two separate structures for Indicators: MAEC Candidate Indic
 #### Proposal
 Rather than defining MAEC Candidate Indicators, we propose populating STIX TTPs directly with information on Capabilities and Behaviors. Note that this will require modification to STIX TTPs so that they allow references to MAEC-derived malware data (e.g., Behaviors).
 
-Collections could be used to capture Behaviors that could be used as Indicators. The entity_type would include a "potential_indicator" value.
+To allow MAEC users to tag data as potential indicators, Collections could be used. The Collection `entity_type` field would include a "potential_indicator" value.
 
 Indicator patterns would be captured in STIX, not in MAEC. 
 
