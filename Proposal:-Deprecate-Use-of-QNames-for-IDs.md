@@ -1,6 +1,6 @@
 **Status**: Open  
 **Comment Period Closes**:
-**Affects Backwards Compatibility**: No   
+**Affects Backwards Compatibility**: Yes   
 **Relevant Issue**: https://github.com/MAECProject/schemas/issues/106
 
 #### Background Information
