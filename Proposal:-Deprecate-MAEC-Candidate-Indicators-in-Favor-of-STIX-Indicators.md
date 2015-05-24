@@ -6,6 +6,10 @@
 #### Background Information
 There are currently two separate structures for Indicators: MAEC Candidate Indicators and STIX Indicators. Although they are intended to accomplish different goals, having two separate Indicator-related structures is redundant and potentially confusing for users of MAEC.
 
+#### Related Proposals
+This proposal is related to the following proposed change to the schema:
+https://github.com/MAECProject/schemas/wiki/Proposal:-Make-Collections-Top-Level-Entities
+
 #### Proposal
 Rather than defining MAEC Candidate Indicators, we propose populating STIX TTPs directly with information on Capabilities and Behaviors. Note that this will require modification to STIX TTPs so that they allow references to MAEC-derived malware data (e.g., Behaviors).
 
