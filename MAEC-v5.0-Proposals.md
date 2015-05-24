@@ -13,3 +13,5 @@
 (https://github.com/MAECProject/schemas/wiki/Proposal:-Add-Field-to-AVClassificationType-to-Indicate-AV-Tool-Detection)
 * [Proposal: Add Field to MalwareSubjectType to Capture Static Features]
 (https://github.com/MAECProject/schemas/wiki/Proposal:-Add-Field-to-MalwareSubjectType-to-Capture-Static-Features)
+* [Proposal: Deprecate Use of QNames for IDs]
+(https://github.com/MAECProject/schemas/wiki/Proposal:-Deprecate-Use-of-QNames-for-IDs)
