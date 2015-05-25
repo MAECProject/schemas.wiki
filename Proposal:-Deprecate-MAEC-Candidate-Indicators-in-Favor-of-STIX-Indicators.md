@@ -11,11 +11,11 @@ This proposal is related to the following proposed change to the schema:
 https://github.com/MAECProject/schemas/wiki/Proposal:-Make-Collections-Top-Level-Entities
 
 #### Proposal
-Rather than defining MAEC Candidate Indicators, we propose populating STIX TTPs directly with information on Capabilities and Behaviors. Note that this will require modification to STIX TTPs so that they allow references to MAEC-derived malware data (i.e., Actions and Behaviors).
+Rather than defining MAEC Candidate Indicators, we propose populating STIX TTPs directly with information on Actions and Behaviors. Note that this will require modification to STIX TTPs so that they allow references to MAEC-derived malware data (i.e., Actions and Behaviors).
 
 Indicator patterns would be captured in STIX, not in MAEC.
 
-To allow MAEC users to tag data as potential indicators, without needing a full Indicator structure, MAEC Collections could be used. The Collection-related `maecVocabs:CollectionEntityTypeEnum` that defines the Collection `entity_type` field would include a "potential indicator" value.
+To allow MAEC users to tag data as a potential indicator, without needing a full Indicator structure, MAEC Collections could be used. The Collection-related `maecVocabs:CollectionEntityTypeEnum` that defines the Collection `entity_type` field would include a "potential indicator" value.
 
 #### Example
 
