@@ -15,3 +15,5 @@
 (https://github.com/MAECProject/schemas/wiki/Proposal:-Add-Field-to-MalwareSubjectType-to-Capture-Static-Features)
 * [Proposal: Deprecate Use of QNames for IDs]
 (https://github.com/MAECProject/schemas/wiki/Proposal:-Deprecate-Use-of-QNames-for-IDs)
+* [Proposal: Deprecate MAEC Candidate Indicators in Favor of STIX Indicators]
+(https://github.com/MAECProject/schemas/wiki/Proposal:-Deprecate-MAEC-Candidate-Indicators-in-Favor-of-STIX-Indicators)
