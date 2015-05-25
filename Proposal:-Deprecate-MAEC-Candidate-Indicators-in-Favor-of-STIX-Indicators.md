@@ -15,7 +15,7 @@ Rather than defining MAEC Candidate Indicators, we propose populating STIX TTPs 
 
 Indicator patterns would be captured in STIX, not in MAEC.
 
-To allow MAEC users to tag data as a potential indicator, without needing a full Indicator structure, MAEC Collections could be used. The Collection-related `maecVocabs:CollectionEntityTypeEnum` that defines the Collection `entity_type` field would include a "potential indicator" value.
+To allow MAEC users to tag data as a potential indicator, without needing a full Indicator structure, a MAEC Collection could be used. The Collection-related `maecVocabs:CollectionEntityTypeEnum` that defines the Collection `entity_type` field would include a "potential indicator" value.
 
 #### Example
 
@@ -35,4 +35,5 @@ This change will not be backward compatible and is one of several revisions plan
 
 1. Should MAEC Candidate Indicators be deprecated in favor of using STIX Indicators?
 1. Should potential Indicators be captured in MAEC Collections?
-1. Should an entity_type be specified with value "potential_indicator"?
+1. Should the `entity_type` field of a Collection be specified with the value "potential indicator"?
+1. How should STIX TTPs be modified to capture MAEC-derived data?
