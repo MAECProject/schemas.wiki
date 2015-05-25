@@ -4,51 +4,28 @@
 **Relevant Issues**: https://github.com/MAECProject/schemas/issues/84
 
 #### Background Information
-There are currently two separate structures for Indicators: MAEC Candidate Indicators and STIX Indicators. Although they are intended to accomplish different goals, having two separate Indicator-related structures is redundant and potentially confusing for users of MAEC.
+There are currently two separate structures for Indicators: MAEC Candidate Indicators and STIX Indicators. Each is intended to accomplish a different goal: a MAEC Candidate Indicator references MAEC entities - Behaviors, Actions, and CybOX Objects - relevant to a particular malware instance, while a STIX Indicator is inherently a mapping between a specific set of observable conditions (the “observable pattern”, comprised of CybOX Objects and/or Events) and some sort of adversary modus operandi (the TTP). Although each construct serves its own purpose, having two separate Indicator-related structures is redundant and potentially confusing for MAEC and STIX users.
 
 #### Related Proposals
 This proposal is related to the following proposed change to the schema:
 https://github.com/MAECProject/schemas/wiki/Proposal:-Make-Collections-Top-Level-Entities
 
 #### Proposal
-Rather than defining MAEC Candidate Indicators, we propose populating STIX TTPs directly with information on Capabilities and Behaviors. Note that this will require modification to STIX TTPs so that they allow references to MAEC-derived malware data (e.g., Behaviors).
+Rather than defining MAEC Candidate Indicators, we propose populating STIX TTPs directly with information on Capabilities and Behaviors. Note that this will require modification to STIX TTPs so that they allow references to MAEC-derived malware data (i.e., Actions and Behaviors).
 
-To allow MAEC users to tag data as potential indicators, without needing the full Indicator structure, Collections could be used. The Collection `entity_type` field would include a "potential_indicator" value.
+Indicator patterns would be captured in STIX, not in MAEC.
 
-Indicator patterns would be captured in STIX, not in MAEC. 
-
-
-|Field|Type|Multiplicity|Description|
-|----|----|----|----|
-|MAEC_Packages|`MAECPackageListType`|0-1|The MAEC_Packages field captures the set of one or more MAEC Packages contained in the Package document.|
-
-Accordingly, the `MAECPackageListType` would have the following structure:
-
-|Field|Type|Multiplicity|Description|
-|----|----|----|----|
-|MAEC_Package|`PackageType`|0-N|The MAEC_Package field specifies a single MAEC Package.|
-
+To allow MAEC users to tag data as potential indicators, without needing a full Indicator structure, MAEC Collections could be used. The Collection-related `maecVocabs:CollectionEntityTypeEnum` that defines the Collection `entity_type` field would include a "potential indicator" value.
 
 #### Example
 
 ```xml
-<maecPackage:MAEC_Packages>
-  <maecPackage:MAEC_Package id="maec-test-pkg-1" schema_version="5.0">
-    <maecPackage:Objects>
-    ...
-    </maecPackage:Objects>
-    <maecPackage:Malware_Subjects>
-      ...
-    </maecPackage:Malware_Subjects>
-  </maecPackage:MAEC_Package>
-  <maecPackage:MAEC_Package id="maec-test-pkg-2" schema_version="5.0">
-    <maecPackage:Malware_Subjects>
-      <maecPackage:Malware_Subject>
-      ...
-      </maecPackage:Malware_Subject>
-    </maecPackage:Malware_Subjects>
-  </maecPackage:MAEC_Package>
-</maecPackage:MAEC_Packages>
+<Collection id="collection-1" entity_type="potential indicator">
+  <Name>Example Potential Indicator Collection</Name> 
+  <Entity_Reference entity_id="action-1"/>
+  <Entity_Reference entity_id="action-2"/>
+  <Entity_Reference entity_id="behavior-1"/>
+</Collection>
 ```
 
 #### Impact
