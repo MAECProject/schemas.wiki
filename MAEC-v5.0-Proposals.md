@@ -18,4 +18,4 @@
 * [Proposal: Deprecate MAEC Candidate Indicators in Favor of STIX Indicators]
 (https://github.com/MAECProject/schemas/wiki/Proposal:-Deprecate-MAEC-Candidate-Indicators-in-Favor-of-STIX-Indicators)
 * [Proposal: Rename ExploitType to VulnerabilityExploitType and Expand Fields]
-(https://github.com/MAECProject/schemas/wiki/Proposal:-Rename-ExploitType-to-VulnerabilityExploitType-and-Expand-Fields)
+(https://github.com/MAECProject/schemas/wiki/Proposal:-Rename-ExploitType-and-Expand-Fields)
