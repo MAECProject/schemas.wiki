@@ -14,7 +14,7 @@ We propose to capture "interesting" data in MAEC through an Observation field of
 |type|`ObservationTypeEnum`|0-1|The type field specifies the type of observation.|
 |target_id|`String`|0-1|The target_id field specifies the MAEC Entity (e.g., Action, Behavior) that is being tagged as interesting.|
 
-It is not clear whether the Observation should be captured as part of a Malware Subject or as part of a particular Analysis. Analyst comments are currently captured as part of an Analysis (Comments field of type `CommentListType`), which suggests that Observations should also be captured as part of an Analysis.
+As stated in the Requested Feedback section, it is not clear whether the Observation should be captured as part of a Malware Subject or as part of a particular Analysis. Analyst comments are currently captured as part of an Analysis (Comments field of type `CommentListType`), which suggests that Observations should also be captured as part of an Analysis.
 
 Also, the values for the `ObservationTypeEnum` enumeration will need to be specified.
 
