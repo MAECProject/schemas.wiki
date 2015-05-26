@@ -19,3 +19,5 @@
 (https://github.com/MAECProject/schemas/wiki/Proposal:-Deprecate-MAEC-Candidate-Indicators-in-Favor-of-STIX-Indicators)
 * [Proposal: Rename ExploitType and Expand Fields]
 (https://github.com/MAECProject/schemas/wiki/Proposal:-Rename-ExploitType-and-Expand-Fields)
+* [Proposal: Add Support for Characterizing Interesting Data]
+(https://github.com/MAECProject/schemas/wiki/Proposal:-Add-Support-for-Characterizing-Interesting-Data)
