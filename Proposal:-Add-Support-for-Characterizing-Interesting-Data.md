@@ -16,11 +16,11 @@ We propose to capture "interesting" data in MAEC through an Observation field of
 |Field|Type|Multiplicity|Description|
 |----|----|----|----|
 |type|`ObservationTypeEnum`|0-1|The type field specifies the type of observation.|
-|target_id|`URI`|0-1|The target_id field specifies the MAEC Entity (e.g., Action, Behavior) that is being tagged as interesting.|
+|target_id|`xs:anyURI`|0-1|The target_id field specifies the MAEC Entity (e.g., Action, Behavior) that is being tagged as interesting.|
 
 As stated in the Requested Feedback section, it is not clear whether the Observation should be captured as part of a Malware Subject or as part of a particular Analysis. Analyst comments are currently captured as part of an Analysis (Comments field of type `CommentListType`), which suggests that Observations should also be captured as part of an Analysis.
 
-Also, the values for the `ObservationTypeEnum` enumeration will need to be specified.
+Also, the values for the `ObservationTypeEnum` enumeration, representing the default set of "observations" specified in MAEC, will need to be specified.
 
 #### Example 
 
@@ -36,6 +36,7 @@ This change will not be backward compatible and is one of several revisions plan
 #### Requested Feedback
 
 1. Is it necessary to capture "interesting" data?
-1. If so, should Observations be associated with Malware Subjects or Analyses?
-1. What should be the values of `ObservationTypeEnum`?
+    1. If so, should Observations be associated with Malware Subjects or Analyses?
+1. Is it feasible to define a default set of "interesting" observations?
+    1. If so, what should be the values of `ObservationTypeEnum`?
 1. Should an `ObservationListType` be defined? Or should the multiplicity of the Observation field be 0..*?
