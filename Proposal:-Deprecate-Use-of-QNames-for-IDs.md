@@ -7,7 +7,7 @@
 In MAEC v4.1, all MAEC identifiers (IDs) are captured and formatted as qualified names (QNames). Each ID includes both a namespace portion (optional) and an ID portion (required), separated by a colon (":"). To use these IDs, MAEC producers and consumers must map prefixes to namespaces.
 
 #### Proposal
-We propose using Uniform Resource Identifiers (URIs) instead of QNames for IDs. This follows a W3C recommendation (see http://www.w3.org/2001/tag/doc/qnameids) and will make the use of IDs more direct.
+We propose using Uniform Resource Identifiers (URIs) instead of QNames for IDs; this would involve replacing the existing `xs:QName` type used in ID attributes with `xs:anyURI`. This follows a W3C recommendation (see http://www.w3.org/2001/tag/doc/qnameids) and will make the use of IDs more direct.
 
 #### Example
 
