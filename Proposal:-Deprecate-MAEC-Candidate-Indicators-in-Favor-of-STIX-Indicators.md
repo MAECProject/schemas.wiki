@@ -43,5 +43,5 @@ This change will not be backward compatible and is one of several revisions plan
 
 1. Should MAEC Candidate Indicators be deprecated in favor of using STIX Indicators?
 1. Should potential Indicators be captured in MAEC Collections?
-1. If so, should the `entity_type` field of a Collection be specified with the value "potential indicator"?
-1. How should STIX TTPs be modified to capture MAEC-derived data?
+    1. If so, should the `entity_type` field of a Collection be specified with the value "potential indicator"?
+1. More speculatively, how should STIX TTPs be modified to capture MAEC-derived data?
