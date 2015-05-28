@@ -24,6 +24,7 @@ Accordingly, the following types in the MAEC Bundle schema would be deprecated:
 1. `CandidateIndicatorCompositionType`
 1. `CandidateIndicatorCollectionType`
 1. `CandidateIndicatorCollectionListType`
+1. `MalwareEntityType`
 
 #### Example
 
