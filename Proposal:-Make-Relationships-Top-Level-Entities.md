@@ -6,6 +6,10 @@
 #### Background Information
 Currently, relationships in MAEC (such as those between Malware Subjects) are defined on their respective objects, making them single-ended and cumbersome to define and use. To make relationships easier to use, define, and more flexible, we suggest deprecating their current, object-defined implementation, and instead make them top-level entities.
 
+#### Related Proposals
+This proposal is related to the following proposed changes to the schema:
+https://github.com/MAECProject/schemas/wiki/Proposal:-Deprecate-MAEC-Bundle-(as-a-concept-and-output-format)
+
 #### Proposal
 
 We propose to deprecate object-defined relationships in favor of top-level relationships. Such top-level relationships would have several benefits over the existing object-defined (e.g., on the Malware Subject) relationships:
@@ -19,21 +23,65 @@ We propose to deprecate object-defined relationships in favor of top-level relat
 
 Accordingly, this would involve deprecating the following types and fields:  
 
-The following schema types would be deprecated: `maecBundle:CollectionsType`, `maecBundle:BehaviorCollectionListType`, `maecBundle:BehaviorCollectionType`, `maecBundle:ActionCollectionListType`, `maecBundle:ActionCollectionType`, `maecBundle:ObjectCollectionListType`, `maecBundle:ObjectCollectionType`, `maecBundle:CandidateIndicatorCollectionListType`, `maecBundle:CandidateIndicatorCollectionType`, `maecBundle:BaseCollectionType`.
+The following schema types would be deprecated: 
+* `maecBundle:BehaviorRelationshipType`
+* `maecBundle:CapabilityRelationshipType`
+* `maecPackage:MalwareSubjectRelationshipType`
+* `maecPackage:ObjectEquivalenceListType`
+* `maecPackage:GroupingRelationshipType`
+* `maecPackage:ActionEquivalenceType`
+* `maecPackage:ActionEquivalenceListType`
 
-A new `CollectionType` schema type would be defined in the MAEC Package schema with the following fields:
+A new `RelationshipType` schema type would be defined in the MAEC Package schema with the following fields:
 
 |Field|Type|Multiplicity|Description|
 |----|----|----|----|
-|id|`QName`|1|The id field specifies a unique identifier for the Collection.|
-|entity_type|`maecVocabs:CollectionEntityTypeEnum`|0-1|The entity_type field specifies the type of MAEC entity that is captured in the Collection. Example types would be 'Object' or 'Various'.|
-|Name|`string`|0-1|The Name field specifies the name of the Collection.|
-|Entity_Reference|`QName`|0-*|The Entity_Reference field specifies the identifier of a MAEC entity that is captured in the Collection.|
+|source_id|`xs:anyURI`|0-1|The source_id field specifies a reference to the ID of the entity in the MAEC document that corresponds to the source in the (source->target) relationship.|
+|target_id|`xs:anyURI`|0-1|The target field specifies a reference to the ID of the entity in the MAEC document that corresponds to the target in the (source->target) relationship.|
+|scope|`maecPackage:ScopeEnum`|0-1|The scope field specifies the scope of the relationship, especially in terms of whether it is a pair-wise relationship (i.e. just between the two entities specified in the source_id and target_id fields) or global (i.e. between all entities in the MAEC document).|
+|Type|`cyboxCommon:ControlledVocabularyStringType`|0-1|The Type field specifies the type of relationship being expressed, and may make use of a defined controlled vocabulary when used with the xsi:type extension mechanism.|
 
-There may be cases where a Collection must be associated with a particular Malware Subject. To handle this requirement, we propose using a first-class relationship (see example).
+Accordingly, a new 'GeneralRelationshipEnum' enumeration and corresponding vocabulary type would be added to the MAEC Default vocabularies schema with the following values:
+
+|Value|Description|
+|----|----|
+|equivalent|The 'equivalent' value specifies that the entities referenced by the source_id and target_id fields in the relationship are equivalent.|
+
+Also, the new 'ScopeEnum' enumeration would have the following values:
+
+|Value|Description|
+|----|----|
+|pair-wise|The 'pair-wise' value specifies that the relationship is between a pair of entities in the MAEC document, defined by the source_id and target_id fields.|
+|global:malware subjects|The 'global:malware subjects' value specifies that the relationship is global and between ALL malware subjects in the document.|
+|global:objects|The 'global:objects' value specifies that the relationship is global and between ALL CybOX Objects in the document.|
+|global:actions|The 'global:actions' value specifies that the relationship is global and between ALL Actions in the document.|
+|global:behaviors|The 'global:behaviors' value specifies that the relationship is global and between ALL Behaviors in the document.|
 
 #### Example 
 
+Before (with old object-defined relationships)
+```xml
+<MAEC_Package>
+  <Collections>
+    <Collection id="collection-1" entity_type="Action">
+      <Name>Network Actions</Name>
+      <Entity_Reference entity_id="action-1"/>
+      <Entity_Reference entity_id="action-1"/>
+      <Entity_Reference entity_id="action-1"/>
+    </Collection>
+  </Collections>
+
+  <Malware_Subject id="malware-subject-1">
+  ...
+  </Malware_Subject>
+ 
+  <Relationship source_id="malware-subject-1" target_id="collection-1">
+    <Type>belongs to</Type>
+  </Relationship>
+</MAEC_Package>
+```
+
+After (with top-level relationships)
 ```xml
 <MAEC_Package>
   <Collections>
