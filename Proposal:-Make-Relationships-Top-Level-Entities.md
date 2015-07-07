@@ -53,6 +53,13 @@ Finally, a new 'Relationships' field, for capturing all relationships in a MAEC 
 |----|----|----|----|
 |Relationships|`maecPackage:RelationshipListType`|0-1|The Relationships field captures the relationships between the entities in the MAEC document.|
 
+Accordingly, the following existing fields would be deprecated:
+
+* `Relationships` in the `maecBundle:BehaviorType`
+* `Relationship` in the `maecBundle:CapabilityType`
+* `Relationships` in the `maecPackage:MalwareSubjectType`
+* `Grouping_Relationships` in the `maecPackage:PackageType`
+
 With regards to enumerations and vocabularies, a new 'GeneralRelationshipEnum' enumeration and corresponding vocabulary type would be added to the MAEC Default vocabularies schema with the following values:
 
 |Value|Description|
