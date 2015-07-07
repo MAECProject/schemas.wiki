@@ -38,16 +38,28 @@ A new `RelationshipType` schema type would be defined in the MAEC Package schema
 |----|----|----|----|
 |source_id|`xs:anyURI`|0-1|The source_id field specifies a reference to the ID of the entity in the MAEC document that corresponds to the source in the (source->target) relationship.|
 |target_id|`xs:anyURI`|0-1|The target field specifies a reference to the ID of the entity in the MAEC document that corresponds to the target in the (source->target) relationship.|
-|scope|`maecPackage:ScopeEnum`|0-1|The scope field specifies the scope of the relationship, especially in terms of whether it is a pair-wise relationship (i.e. just between the two entities specified in the source_id and target_id fields) or global (i.e. between all entities in the MAEC document).|
+|scope|`maecPackage:RelationshipScopeEnum`|0-1|The scope field specifies the scope of the relationship, especially in terms of whether it is a pair-wise relationship (i.e. just between the two entities specified in the source_id and target_id fields) or global (i.e. between all entities in the MAEC document).|
 |Type|`cyboxCommon:ControlledVocabularyStringType`|0-1|The Type field specifies the type of relationship being expressed, and may make use of a defined controlled vocabulary when used with the xsi:type extension mechanism.|
 
-Accordingly, a new 'GeneralRelationshipEnum' enumeration and corresponding vocabulary type would be added to the MAEC Default vocabularies schema with the following values:
+A new `RelationshipListType` schema type would be defined in the MAEC Package schema with the following fields:
+
+|Field|Type|Multiplicity|Description|
+|----|----|----|----|
+|Relationship|`maecPackage:RelationshipType`|0-1|The Relationship field captures a single relationship between two or more entities in the MAEC document.|
+
+Finally, a new 'Relationships' field, for capturing all relationships in a MAEC document, would be appended to the existing `PackageType` in the MAEC Package schema:
+
+|Field|Type|Multiplicity|Description|
+|----|----|----|----|
+|Relationships|`maecPackage:RelationshipListType`|0-1|The Relationships field captures the relationships between the entities in the MAEC document.|
+
+With regards to enumerations and vocabularies, a new 'GeneralRelationshipEnum' enumeration and corresponding vocabulary type would be added to the MAEC Default vocabularies schema with the following values:
 
 |Value|Description|
 |----|----|
 |equivalent|The 'equivalent' value specifies that the entities referenced by the source_id and target_id fields in the relationship are equivalent.|
 
-Also, the new 'ScopeEnum' enumeration would have the following values:
+Also, the new 'RelationshipScopeEnum' enumeration would have the following values:
 
 |Value|Description|
 |----|----|
@@ -61,46 +73,40 @@ Also, the new 'ScopeEnum' enumeration would have the following values:
 
 Before (with old object-defined relationships)
 ```xml
-<MAEC_Package>
-  <Collections>
-    <Collection id="collection-1" entity_type="Action">
-      <Name>Network Actions</Name>
-      <Entity_Reference entity_id="action-1"/>
-      <Entity_Reference entity_id="action-1"/>
-      <Entity_Reference entity_id="action-1"/>
-    </Collection>
-  </Collections>
+<Malware_Subject id="malware-subject-1">
+  <Relationships>
+    <Relationship>
+      <Type xsi:type="maecVocabs:MalwareSubjectRelationshipTypeVocab-1.1">drops</Type>
+      <Malware_Subject_Reference malware_subject_idref="malware-subject-2"/>
+    </Relationship>
+  </Relationships>
+</Malware_Subject>
 
-  <Malware_Subject id="malware-subject-1">
-  ...
-  </Malware_Subject>
- 
-  <Relationship source_id="malware-subject-1" target_id="collection-1">
-    <Type>belongs to</Type>
-  </Relationship>
-</MAEC_Package>
+<Malware_Subject id="malware-subject-2">
+  <Relationships>
+    <Relationship>
+      <Type xsi:type="maecVocabs:MalwareSubjectRelationshipTypeVocab-1.1">dropped by</Type>
+      <Malware_Subject_Reference malware_subject_idref="malware-subject-1"/>
+    </Relationship>
+  </Relationships>
+</Malware_Subject>
 ```
 
 After (with top-level relationships)
 ```xml
-<MAEC_Package>
-  <Collections>
-    <Collection id="collection-1" entity_type="Action">
-      <Name>Network Actions</Name>
-      <Entity_Reference entity_id="action-1"/>
-      <Entity_Reference entity_id="action-1"/>
-      <Entity_Reference entity_id="action-1"/>
-    </Collection>
-  </Collections>
+<Malware_Subject id="malware-subject-1">
+...
+</Malware_Subject>
 
-  <Malware_Subject id="malware-subject-1">
-  ...
-  </Malware_Subject>
- 
-  <Relationship source_id="malware-subject-1" target_id="collection-1">
-    <Type>belongs to</Type>
+<Malware_Subject id="malware-subject-2">
+...
+</Malware_Subject>
+
+<Relationships>
+  <Relationship source_id="malware-subject-1" target_id="malware-subject-2">
+    <Type xsi:type="maecVocabs:MalwareSubjectRelationshipTypeVocab-1.1">drops</Type>
   </Relationship>
-</MAEC_Package>
+</Relationships>
 ```
 
 #### Impact
@@ -108,9 +114,7 @@ This change will not be backward compatible and is one of several revisions plan
 
 #### Requested Feedback
 
-1. Should Collections be top-level entities?
-1. Should Collections be able to capture any set of related entities?
-1. Is the `CollectionType` schema type reasonably defined?
-1. Is the entity_type field useful and necessary?
-1. Should Relationships be used to associate Collections with Malware Subjects?
-1. Are there alternative solutions to making Collections more meaningful and easier to use?
+1. Should Relationships be top-level entities?
+1. Does the outlined set of changes to Relationships to enable them to serve as top-level Relationships make sense?
+1. Do the values in the `GeneralRelationshipEnum` and `RelationshipScopeEnum` make sense? Are there any missing values that should be added to these enumerations?
+
