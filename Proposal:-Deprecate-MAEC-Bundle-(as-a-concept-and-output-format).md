@@ -46,6 +46,8 @@ The changes to the MAEC Bundle schema would be the following:
 |----|----|----|----|
 |Process_Tree|`maecCore:ProcessTreeType`|0-*|The Process_Tree field specifies a single process tree of execution, as recorded during an execution of the Malware Subject.|
 
+***
+
 The changes to the MAEC Package schema would be the following:
 
 * The `FindingsBundleListType` would be deprecated.
