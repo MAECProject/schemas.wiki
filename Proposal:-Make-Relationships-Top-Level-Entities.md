@@ -19,18 +19,19 @@ We propose to deprecate object-defined relationships in favor of top-level relat
      * Relationships between any two identifiable entities can be expressed
      * Relationships that weren't possible with object-defined relationships can now be expressed
 * Relationships would be easier to use and define
-    * All relationships would now reside in the same place
+    * All relationships would now reside in the same place  
 
-Accordingly, this would involve deprecating the following types and fields:  
+***
 
 The following schema types would be deprecated: 
 * `maecBundle:BehaviorRelationshipType`
 * `maecBundle:CapabilityRelationshipType`
 * `maecPackage:MalwareSubjectRelationshipType`
 * `maecPackage:ObjectEquivalenceListType`
-* `maecPackage:GroupingRelationshipType`
 * `maecPackage:ActionEquivalenceType`
 * `maecPackage:ActionEquivalenceListType`
+
+***
 
 A new `RelationshipType` schema type would be defined in the MAEC Package schema with the following fields:
 
@@ -39,7 +40,18 @@ A new `RelationshipType` schema type would be defined in the MAEC Package schema
 |source_id|`xs:anyURI`|0-1|The source_id field specifies a reference to the ID of the entity in the MAEC document that corresponds to the source in the (source->target) relationship.|
 |target_id|`xs:anyURI`|0-1|The target field specifies a reference to the ID of the entity in the MAEC document that corresponds to the target in the (source->target) relationship.|
 |scope|`maecPackage:RelationshipScopeEnum`|0-1|The scope field specifies the scope of the relationship, especially in terms of whether it is a pair-wise relationship (i.e. just between the two entities specified in the source_id and target_id fields) or global (i.e. between all entities in the MAEC document).|
-|Type|`cyboxCommon:ControlledVocabularyStringType`|0-1|The Type field specifies the type of relationship being expressed, and may make use of a defined controlled vocabulary when used with the xsi:type extension mechanism.|
+|Type|`cyboxCommon:ControlledVocabularyStringType`|1|The Type field specifies the type of relationship being expressed, and may make use of a defined controlled vocabulary when used with the xsi:type extension mechanism.|
+|Supporting_Information|`maecPackage:RelationshipSupportingInformationType`|0-1|The Supporting_Information field captures any supporting information relevant to the relationship, including information specific to global (grouping) relationships.|
+
+***
+
+A new `RelationshipSupportingInformationType` schema type would be defined in the MAEC Package schema with the following fields:
+
+|Field|Type|Multiplicity|Description|
+|----|----|----|----|
+|Grouping_Relationship_Information|`maecPackage:GroupingRelationshipInformationType`|0-1|The Grouping_Relationship_Information field captures information specific to global/grouping relationships.|
+
+***
 
 A new `RelationshipListType` schema type would be defined in the MAEC Package schema with the following fields:
 
@@ -47,11 +59,19 @@ A new `RelationshipListType` schema type would be defined in the MAEC Package sc
 |----|----|----|----|
 |Relationship|`maecPackage:RelationshipType`|0-1|The Relationship field captures a single relationship between two or more entities in the MAEC document.|
 
-Finally, a new 'Relationships' field, for capturing all relationships in a MAEC document, would be appended to the existing `PackageType` in the MAEC Package schema:
+***
+
+A new 'Relationships' field, for capturing all relationships in a MAEC document, would be appended to the existing `PackageType` in the MAEC Package schema:
 
 |Field|Type|Multiplicity|Description|
 |----|----|----|----|
 |Relationships|`maecPackage:RelationshipListType`|0-1|The Relationships field captures the relationships between the entities in the MAEC document.|
+
+***
+
+The existing `maecPackage:GroupingRelationshipType` would be renamed to `maecPackage:GroupingRelationshipInformationType` and its `Type` field would be deprecated.
+
+***
 
 Accordingly, the following existing fields would be deprecated:
 
@@ -59,6 +79,9 @@ Accordingly, the following existing fields would be deprecated:
 * `Relationship` in the `maecBundle:CapabilityType`
 * `Relationships` in the `maecPackage:MalwareSubjectType`
 * `Grouping_Relationships` in the `maecPackage:PackageType`
+* `Type` in the `maecPackage:GroupingRelationshipType`
+
+***
 
 With regards to enumerations and vocabularies, a new 'GeneralRelationshipEnum' enumeration and corresponding vocabulary type would be added to the MAEC Default vocabularies schema with the following values:
 
@@ -124,4 +147,3 @@ This change will not be backward compatible and is one of several revisions plan
 1. Should Relationships be top-level entities?
 1. Does the outlined set of changes to Relationships to enable them to serve as top-level Relationships make sense?
 1. Do the values in the `GeneralRelationshipEnum` and `RelationshipScopeEnum` make sense? Are there any missing values that should be added to these enumerations?
-
