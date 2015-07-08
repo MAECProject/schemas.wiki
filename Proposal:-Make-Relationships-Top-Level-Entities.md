@@ -50,6 +50,7 @@ A new `RelationshipSupportingInformationType` schema type would be defined in th
 |Field|Type|Multiplicity|Description|
 |----|----|----|----|
 |Grouping_Relationship_Information|`maecPackage:GroupingRelationshipInformationType`|0-1|The Grouping_Relationship_Information field captures information specific to global/grouping relationships.|
+|Supporting_Reference|`maecPackage:EntityReferenceType`|0-N|The Supporting_Reference field references an entity in the MAEC document that may support the relationship, such as an Action or Object.|
 
 ***
 
