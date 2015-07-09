@@ -12,7 +12,12 @@ https://github.com/MAECProject/schemas/wiki/Proposal:-Deprecate-MAEC-Bundle-(as-
 
 #### Proposal
 
-We propose to deprecate entity-specific collections in favor of defining more general Collections as top-level entities in a MAEC Package. An "entity_type" field would optionally define the type of entity captured in the Collection. General, top level Collections would provide flexibility by permitting the capture of collections of any MAEC entity(ies), including Malware Subjects.   
+We propose to replace all uses of CybOX Objects in MAEC with Object References, and allow for a single top-level `Objects` list where the Objects themselves will be defined. This will have the following benefits:
+
+* It will eliminate any confusion as to when Objects should be defined inline or referenced, since this will now be enforced via the data model. All Objects will be defined in the top-level Objects list of the Package and then referenced elsewhere.
+* It will eliminate any ambiguities/issues with Actions that reference Objects used in Malware_Subjects. Currently, an Action that operates on a the Object used in a Malware_Subject (for example, if the Action creates the Object used in the Malware_Subject) must reference the Malware_Instance_Object_Attributes of the Malware_Subject (rather than the Malware_Subject directly) via its ID. This is ambiguous because the Action is operating on the Malware_Instance_Object_Attributes rather than another Object. Thus, instead of Action -> Malware_Instance_Object_Attributes, we'll have Action -> Object.
+* It will serve as a container for any Objects that have yet to be analyzed or verified as being malware, thus better aligning with the general malware analysis process of triaging unknown samples and then deciding whether to perform further analysis upon them (i.e. as Malware Subjects).
+* It will make it easier to extract and manipulate Objects, since they will all be in one place.
 
 The following schema types would be deprecated: `maecBundle:CollectionsType`, `maecBundle:BehaviorCollectionListType`, `maecBundle:BehaviorCollectionType`, `maecBundle:ActionCollectionListType`, `maecBundle:ActionCollectionType`, `maecBundle:ObjectCollectionListType`, `maecBundle:ObjectCollectionType`, `maecBundle:CandidateIndicatorCollectionListType`, `maecBundle:CandidateIndicatorCollectionType`, `maecBundle:BaseCollectionType`.
 
