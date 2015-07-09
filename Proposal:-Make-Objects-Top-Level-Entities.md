@@ -19,7 +19,19 @@ We propose to replace all uses of CybOX Objects in MAEC with Object References, 
 * It will serve as a container for any Objects that have yet to be analyzed or verified as being malware, thus better aligning with the general malware analysis process of triaging unknown samples and then deciding whether to perform further analysis upon them (i.e. as Malware Subjects).
 * It will make it easier to extract and manipulate Objects, since they will all be in one place.
 
-The following schema types would be deprecated: `maecBundle:CollectionsType`, `maecBundle:BehaviorCollectionListType`, `maecBundle:BehaviorCollectionType`, `maecBundle:ActionCollectionListType`, `maecBundle:ActionCollectionType`, `maecBundle:ObjectCollectionListType`, `maecBundle:ObjectCollectionType`, `maecBundle:CandidateIndicatorCollectionListType`, `maecBundle:CandidateIndicatorCollectionType`, `maecBundle:BaseCollectionType`.
+
+***
+
+The main addition with regards to this change is a new field in the `PackageType` of the MAEC Package schema, for capturing all defined CybOX Objects in a MAEC document:
+
+|Field|Type|Multiplicity|Description|
+|----|----|----|----|
+|Objects|`maecCore:ObjectListType`|0-1|The Objects field captures any defined CybOX Objects that are then referenced elsewhere throughout the MAEC document.|
+
+***
+The following schema types would be deprecated: `maecBundle:CollectionsType`
+
+***
 
 A new `CollectionType` schema type would be defined in the MAEC Package schema with the following fields:
 
