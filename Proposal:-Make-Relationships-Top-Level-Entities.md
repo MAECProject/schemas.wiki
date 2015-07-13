@@ -12,7 +12,7 @@ https://github.com/MAECProject/schemas/wiki/Proposal:-Deprecate-MAEC-Bundle-(as-
 
 #### Proposal
 
-We propose to deprecate entity-defined relationships in favor of top-level relationships. Top-level relationships would be easier to use and more flexible because:
+We propose to deprecate entity-defined relationships in favor of top-level relationships. Top-level relationships would be easier to use and be more flexible because:
 * Relationships could be expressed between any two identifiable entities, not just between Actions, Behaviors, Capabilities, Malware Subjects, and Objects.
 * Each relationship would be bidirectional, capturing both the source and target entity.
 * All relationships would reside in the same location in a MAEC document.  
