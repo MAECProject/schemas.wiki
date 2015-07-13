@@ -4,7 +4,7 @@
 **Relevant Issues**: https://github.com/MAECProject/schemas/issues/74
 
 #### Background Information
-Currently, relationships in MAEC (such as those between Malware Subjects) are defined on their respective objects, making them single-ended and cumbersome to define and use. To make relationships easier to use, define, and more flexible, we suggest deprecating their current, object-defined implementation, and instead make them top-level entities.
+Currently, relationships in MAEC are unidirectional, which means that a relationship between two entities must be defined separately on each entity (such as on two Malware Subjects), making them cumbersome to define and use. To make relationships easier to use, define, and more flexible, we suggest deprecating their current, entity-defined implementation, and instead making them top-level entities.
 
 #### Related Proposals
 This proposal is related to the following proposed changes to the schema:
@@ -12,24 +12,25 @@ https://github.com/MAECProject/schemas/wiki/Proposal:-Deprecate-MAEC-Bundle-(as-
 
 #### Proposal
 
-We propose to deprecate object-defined relationships in favor of top-level relationships. Such top-level relationships would have several benefits over the existing object-defined (e.g., on the Malware Subject) relationships:
-* Each relationship would now be bi-directional
-    * i.e., capturing both source and target 
-* Relationships would be more flexible
-     * Relationships between any two identifiable entities can be expressed
-     * Relationships that weren't possible with object-defined relationships can now be expressed
-* Relationships would be easier to use and define
-    * All relationships would now reside in the same place  
+We propose to deprecate entity-defined relationships in favor of top-level relationships. Top-level relationships would be easier to use and more flexible because:
+* Relationships could be expressed between any two identifiable entities, not just between Actions, Behaviors, Capabilities, Malware Subjects, and Objects.
+* Each relationship would be bidirectional, capturing both the source and target entity.
+* All relationships would reside in the same location in a MAEC document.  
 
 ***
 
 The following schema types would be deprecated: 
 * `maecBundle:BehaviorRelationshipType`
+* `maecBundle:BehaviorRelationshipListType`
 * `maecBundle:CapabilityRelationshipType`
+* `maecBundle:CapabilityObjectiveRelationshipType`
 * `maecPackage:MalwareSubjectRelationshipType`
+* `maecPackage:MalwareSubjectRelationshipListType`
 * `maecPackage:ObjectEquivalenceListType`
 * `maecPackage:ActionEquivalenceType`
 * `maecPackage:ActionEquivalenceListType`
+* `maecPackage:GroupingRelationshipType (renamed, not actually deprecated)`
+* `maecPackage:GroupingRelationshipListType`
 
 ***
 
@@ -37,9 +38,9 @@ A new `RelationshipType` schema type would be defined in the MAEC Package schema
 
 |Field|Type|Multiplicity|Description|
 |----|----|----|----|
-|source_id|`xs:anyURI`|0-1|The source_id field specifies a reference to the ID of the entity in the MAEC document that corresponds to the source in the (source->target) relationship.|
-|target_id|`xs:anyURI`|0-1|The target field specifies a reference to the ID of the entity in the MAEC document that corresponds to the target in the (source->target) relationship.|
-|scope|`maecPackage:RelationshipScopeEnum`|0-1|The scope field specifies the scope of the relationship, especially in terms of whether it is a pair-wise relationship (i.e. just between the two entities specified in the source_id and target_id fields) or global (i.e. between all entities in the MAEC document).|
+|source_id|`xs:anyURI`|0-1|The source_id field specifies a reference to the ID of the entity in the MAEC document that corresponds to the source in the (source->target) relationship. This field should only be used for pairwise relationships, that is, when the scope field is set to a value of "pairwise".|
+|target_id|`xs:anyURI`|0-1|The target field specifies a reference to the ID of the entity in the MAEC document that corresponds to the target in the (source->target) relationship. This field should only be used for pairwise relationships, that is, when the scope field is set to a value of "pairwise".|
+|scope|`maecPackage:RelationshipScopeEnum`|1|The required scope field specifies the scope of the relationship, in terms of whether it is a pairwise relationship (i.e. just between the two entities specified in the source_id and target_id fields) or global (i.e. between all entities in the MAEC document). The default value for this field is "pairwise".|
 |Type|`cyboxCommon:ControlledVocabularyStringType`|1|The Type field specifies the type of relationship being expressed, and may make use of a defined controlled vocabulary when used with the xsi:type extension mechanism.|
 |Supporting_Information|`maecPackage:RelationshipSupportingInformationType`|0-1|The Supporting_Information field captures any supporting information relevant to the relationship, including information specific to global (grouping) relationships.|
 
