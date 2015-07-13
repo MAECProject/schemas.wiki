@@ -41,7 +41,7 @@ A new `RelationshipType` schema type would be defined in the MAEC Package schema
 |source_id|`xs:anyURI`|0-1|The source_id field specifies a reference to the ID of the entity in the MAEC document that corresponds to the source in the (source->target) relationship. This field should only be used for pairwise relationships, that is, when the scope field is set to a value of "pairwise".|
 |target_id|`xs:anyURI`|0-1|The target field specifies a reference to the ID of the entity in the MAEC document that corresponds to the target in the (source->target) relationship. This field should only be used for pairwise relationships, that is, when the scope field is set to a value of "pairwise".|
 |scope|`maecPackage:RelationshipScopeEnum`|1|The required scope field specifies the scope of the relationship, in terms of whether it is a pairwise relationship (i.e. just between the two entities specified in the source_id and target_id fields) or global (i.e. between all entities in the MAEC document). The default value for this field is "pairwise".|
-|Type|`cyboxCommon:ControlledVocabularyStringType`|1|The Type field specifies the type of relationship being expressed, and may make use of a defined controlled vocabulary when used with the xsi:type extension mechanism.|
+|Type|`cyboxCommon:ControlledVocabularyStringType`|1|The Type field specifies the type of relationship being expressed, and may make use of a defined controlled vocabulary when used with the xsi:type extension mechanism. The possible vocabularies for use with this field are the MalwareSubjectRelationshipTypeVocab, CapabilityObjectiveRelationshipTypeVocab, GroupingRelationshipTypeVocab, and GeneralRelationshipTypeVocab.|
 |Supporting_Information|`maecPackage:RelationshipSupportingInformationType`|0-1|The Supporting_Information field captures any supporting information relevant to the relationship, including information specific to global (grouping) relationships.|
 
 ***
@@ -51,7 +51,7 @@ A new `RelationshipSupportingInformationType` schema type would be defined in th
 |Field|Type|Multiplicity|Description|
 |----|----|----|----|
 |Grouping_Relationship_Information|`maecPackage:GroupingRelationshipInformationType`|0-1|The Grouping_Relationship_Information field captures information specific to global/grouping relationships.|
-|Supporting_Reference|`maecPackage:EntityReferenceType`|0-N|The Supporting_Reference field references an entity in the MAEC document that may support the relationship, such as an Action or Object.|
+|Supporting_Reference|`maecPackage:EntityReferenceType`|0-*|The Supporting_Reference field references an entity in the MAEC document that may support the relationship, such as an Action or Object.|
 
 ***
 
@@ -59,7 +59,7 @@ A new `RelationshipListType` schema type would be defined in the MAEC Package sc
 
 |Field|Type|Multiplicity|Description|
 |----|----|----|----|
-|Relationship|`maecPackage:RelationshipType`|0-1|The Relationship field captures a single relationship between two or more entities in the MAEC document.|
+|Relationship|`maecPackage:RelationshipType`|0-*|The Relationship field captures a single relationship between two or more entities in the MAEC document.|
 
 ***
 
@@ -81,25 +81,31 @@ Accordingly, the following existing fields would be deprecated:
 * `Relationship` in the `maecBundle:CapabilityType`
 * `Relationships` in the `maecPackage:MalwareSubjectType`
 * `Grouping_Relationships` in the `maecPackage:PackageType`
-* `Type` in the `maecPackage:GroupingRelationshipType`
+* `Type` in the `maecPackage:GroupingRelationshipType` (which will be renamed to `maecPackage:GroupingRelationshipInformationType`)
 
 ***
 
-With regards to enumerations and vocabularies, a new 'GeneralRelationshipEnum' enumeration and corresponding vocabulary type would be added to the MAEC Default vocabularies schema with the following values:
+With regards to enumerations and vocabularies, a new 'GeneralRelationshipTypeEnum' enumeration and corresponding vocabulary type, `GeneralRelationshipTypeVocab-1.0`, would be added to the MAEC Default vocabularies schema with the following values:
 
 |Value|Description|
 |----|----|
-|equivalent|The 'equivalent' value specifies that the entities referenced by the source_id and target_id fields in the relationship are equivalent.|
+|equivalent|The 'equivalent' value specifies that the entities referenced by the source_id and target_id fields in the relationship are equivalent. Note that this relationship is only valid for pairwise instances.|
 
 Also, the new 'RelationshipScopeEnum' enumeration would have the following values:
 
 |Value|Description|
 |----|----|
-|pair-wise|The 'pair-wise' value specifies that the relationship is between a pair of entities in the MAEC document, defined by the source_id and target_id fields.|
-|global:malware subjects|The 'global:malware subjects' value specifies that the relationship is global and between ALL malware subjects in the document.|
-|global:objects|The 'global:objects' value specifies that the relationship is global and between ALL CybOX Objects in the document.|
-|global:actions|The 'global:actions' value specifies that the relationship is global and between ALL Actions in the document.|
-|global:behaviors|The 'global:behaviors' value specifies that the relationship is global and between ALL Behaviors in the document.|
+|pairwise|The 'pairwise' value specifies that the relationship is between a pair of entities in the MAEC document, defined by the source_id and target_id fields.|
+|malware subjects|The 'malware subjects' value specifies that the relationship is global and between ALL Malware Subjects in the document.|
+|objects|The 'objects' value specifies that the relationship is global and between ALL CybOX Objects in the document.|
+|actions|The 'actions' value specifies that the relationship is global and between ALL Actions in the document.|
+|behaviors|The 'behaviors' value specifies that the relationship is global and between ALL Behaviors in the document.|
+
+Accordingly, the following existing vocabularies pertaining to relationships will remain unchanged:
+
+* `CapabilityObjectRelationshipTypeVocab`
+* `GroupingRelationshipTypeVocab`
+* `MalwareSubjectRelationshipTypeVocab`
 
 #### Example 
 
@@ -147,5 +153,5 @@ This change will not be backward compatible and is one of several revisions plan
 #### Requested Feedback
 
 1. Should Relationships be top-level entities?
-1. Does the outlined set of changes to Relationships to enable them to serve as top-level Relationships make sense?
-1. Do the values in the `GeneralRelationshipEnum` and `RelationshipScopeEnum` make sense? Are there any missing values that should be added to these enumerations?
+1. Does the outlined set of changes to the MAEC schema to enable relationships to serve as top-level entities make sense?
+1. Do the values in the `GeneralRelationshipTypeEnum` and `RelationshipScopeEnum` make sense? Are there any missing values that should be added to these enumerations?
