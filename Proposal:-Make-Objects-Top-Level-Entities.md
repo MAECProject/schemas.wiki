@@ -30,7 +30,20 @@ The main addition with regards to this change is a new field in the `PackageType
 |Objects|`maecCore:ObjectListType`|0-1|The Objects field captures any defined CybOX Objects that are then referenced elsewhere throughout the MAEC document.|
 
 ***
-The following schema types would be deprecated: `maecBundle:CollectionsType`
+The following schema types would be modified: 
+
+**MAEC Package**
+
+* In the `MalwareSubjectType`, the type of the `Instance_Properties` field would be changed from `cybox:ObjectType` to `maecCore:ObjectReferenceType`.
+* In the `MinorVariantListType`, the type of the `Minor_Variant` field would be changed from `cybox:ObjectType` to `maecCore:ObjectReferenceType`.
+* In the `MalwareConfigurationStorageDetailsType`, the type of the `File` field would be changed from `FileObj:FileObjectType` to `maecCore:ObjectReferenceType`. Accordingly, the annotation for this field would be updated to state that it MUST reference a File Object.
+* In the `MalwareConfigurationStorageDetailsType`, the type of the `URL` field would be changed from `URIObj:URIObjectType` to `maecCore:ObjectReferenceType`. Accordingly, the annotation for this field would be updated to state that it MUST reference a URI Object.
+* In the `MalwareDevelopmentEnvironmentType`, the type of the `Debugging_File` field would be changed from `FileObj:FileObjectType` to `maecCore:ObjectReferenceType`. Accordingly, the annotation for this field would be updated to state that it MUST reference a File Object.
+
+**MAEC Core (formerly MAEC Bundle)**
+
+* In the `ActionImplementationType`, the type of the `Code` field would be changed from `CodeObj:CodeObjectType` to `maecCore:ObjectReferenceType`. Accordingly, the annotation for this field would be updated to state that it MUST reference a Code Object.
+* In the `AssociatedCodeType`, the type of the `Code_Snippet` field would be changed from `CodeObj:CodeObjectType` to `maecCore:ObjectReferenceType`. Accordingly, the annotation for this field would be updated to state that it MUST reference a Code Object.
 
 ***
 
