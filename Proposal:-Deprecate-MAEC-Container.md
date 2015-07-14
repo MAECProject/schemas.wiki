@@ -1,5 +1,5 @@
 **Status**: Open  
-**Comment Period Closes**:    
+**Comment Period Closes**: July 28th, 2015  
 **Affects Backwards Compatibility**: Yes   
 **Relevant Issues**: https://github.com/MAECProject/schemas/issues/103
 
