@@ -104,9 +104,5 @@ This change will not be backward compatible and is one of several revisions plan
 
 #### Requested Feedback
 
-1. Should Collections be top-level entities?
-1. Should Collections be able to capture any set of related entities?
-1. Is the `CollectionType` schema type reasonably defined?
-1. Is the entity_type field useful and necessary?
-1. Should Relationships be used to associate Collections with Malware Subjects?
-1. Are there alternative solutions to making Collections more meaningful and easier to use?
+1. Should Objects be top-level entities?
+1. Do the changes to the existing types in the MAEC Package and MAEC Core (formerly MAEC Bundle) schemas make sense?
