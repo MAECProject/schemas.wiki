@@ -48,7 +48,7 @@ The following schema types would be modified:
 
 #### Example 
 
-**Before this change**
+**Before this change - MAEC 4.1**
 ```xml
 <MAEC_Package>
   <Malware_Subjects>
@@ -71,16 +71,16 @@ The following schema types would be modified:
 </MAEC_Package>
 ```
 
-**After this change**
+**After this change (and the others listed in the related proposals) - MAEC 5.0**
 ```xml
 <MAEC_Package>
   <Malware_Subjects>
     <Malware_Subject id="malware-subject-1">
-      <Malware_Instance_Object_Attributes object_idref="object-1"/>
+      <Instance_Properties object_idref="object-1"/>
     </Malware_Subject>
 
     <Malware_Subject id="malware-subject-2">
-      <Malware_Instance_Object_Attributes object_idref="object-2">
+      <Instance_Properties object_idref="object-2">
     </Malware_Subject>
   </Malware_Subjects>
 
