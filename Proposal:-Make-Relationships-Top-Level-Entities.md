@@ -109,7 +109,7 @@ Accordingly, the following existing vocabularies pertaining to relationships wil
 
 #### Example 
 
-Before (with old object-defined relationships)
+Before (with old entity-defined relationships) - MAEC 4.1
 ```xml
 <Malware_Subject id="malware-subject-1">
   <Relationships>
@@ -130,7 +130,7 @@ Before (with old object-defined relationships)
 </Malware_Subject>
 ```
 
-After (with top-level relationships)
+After (with top-level relationships) - MAEC 5.0
 ```xml
 <Malware_Subject id="malware-subject-1">
 ...
