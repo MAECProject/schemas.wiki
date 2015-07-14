@@ -48,7 +48,7 @@ The following schema types would be modified:
 
 #### Example 
 
-** Before this change **
+**Before this change**
 ```xml
 <MAEC_Package>
   <Malware_Subjects>
@@ -71,7 +71,7 @@ The following schema types would be modified:
 </MAEC_Package>
 ```
 
-** After this change **
+**After this change**
 ```xml
 <MAEC_Package>
   <Malware_Subjects>
