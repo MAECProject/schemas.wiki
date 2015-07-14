@@ -30,6 +30,7 @@ The main addition with regards to this change is a new field in the `PackageType
 |Objects|`maecCore:ObjectListType`|0-1|The Objects field captures any defined CybOX Objects that are then referenced elsewhere throughout the MAEC document.|
 
 ***
+
 The following schema types would be modified: 
 
 **MAEC Package**
@@ -44,19 +45,6 @@ The following schema types would be modified:
 
 * In the `ActionImplementationType`, the type of the `Code` field would be changed from `CodeObj:CodeObjectType` to `maecCore:ObjectReferenceType`. Accordingly, the annotation for this field would be updated to state that it MUST reference a Code Object.
 * In the `AssociatedCodeType`, the type of the `Code_Snippet` field would be changed from `CodeObj:CodeObjectType` to `maecCore:ObjectReferenceType`. Accordingly, the annotation for this field would be updated to state that it MUST reference a Code Object.
-
-***
-
-A new `CollectionType` schema type would be defined in the MAEC Package schema with the following fields:
-
-|Field|Type|Multiplicity|Description|
-|----|----|----|----|
-|id|`QName`|1|The id field specifies a unique identifier for the Collection.|
-|entity_type|`maecVocabs:CollectionEntityTypeEnum`|0-1|The entity_type field specifies the type of MAEC entity that is captured in the Collection. Example types would be 'Object' or 'Various'.|
-|Name|`string`|0-1|The Name field specifies the name of the Collection.|
-|Entity_Reference|`QName`|0-*|The Entity_Reference field specifies the identifier of a MAEC entity that is captured in the Collection.|
-
-There may be cases where a Collection must be associated with a particular Malware Subject. To handle this requirement, we propose using a first-class relationship (see example).
 
 #### Example 
 
