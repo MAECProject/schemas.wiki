@@ -1,4 +1,4 @@
-Status: Open
+Status: **Open**
 
 **Comments close on July 28th**
 
