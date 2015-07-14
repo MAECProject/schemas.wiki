@@ -4,21 +4,22 @@
 **Relevant Issues**: https://github.com/MAECProject/schemas/issues/108
 
 #### Background Information
-Currently, CybOX Objects in MAEC can either be embedded in place (inside their respective parent structure) or referenced. While this offers a great deal of flexibility, it also results in several issues, including those relating to the semantics of how Malware Subjects are defined and then referenced. For example, in order to reference the actual CybOX Object that represents the properties of the malware instance being characterized by a Malware Subject, one must reference the Malware_Instance_Object_Attributes field instead of an explicit Object. Accordingly, to solve these issues and simplify how Objects are captured and represented in MAEC, we propose making Objects top-level entities - that is, they would be defined in a single location and referenced everywhere else.
+Currently, CybOX Objects in MAEC can used in two ways: they can be defined in place (inside their respective parent structure), or referenced via their ID. While this offers a great deal of flexibility, it also results in several issues, including those relating to the semantics of how Malware Subjects are defined and then referenced. Accordingly, to solve these issues and simplify how Objects are captured and represented in MAEC, we propose making Objects top-level entities - that is, they would be defined in a single location and referenced everywhere else.
 
 #### Related Proposals
 This proposal is related to the following proposed changes to the schema:
 https://github.com/MAECProject/schemas/wiki/Proposal:-Deprecate-MAEC-Bundle-(as-a-concept-and-output-format)
+https://github.com/MAECProject/schemas/wiki/Proposal:-Make-Collections-Top-Level-Entities
+https://github.com/MAECProject/schemas/wiki/Proposal:-Rename-Malware_Instance_Object_Attributes-Field
 
 #### Proposal
 
-We propose to replace all uses of CybOX Objects in MAEC with Object References, and allow for a single top-level `Objects` list where the Objects themselves will be defined. This will have the following benefits:
+The core of this proposal revolves around the replacement of all uses of CybOX Objects in MAEC with Object References, and allow for a single top-level `Objects` list in the MAEC Package where the Objects themselves will be defined. Doing so will have the following benefits:
 
+* It will serve as a container for any Objects that have yet to be analyzed or verified as being malware, thus better aligning with the general malware analysis process of first triaging unknown samples and then deciding whether to perform further analysis upon them (i.e., as Malware Subjects).
 * It will eliminate any confusion as to when Objects should be defined inline or referenced, since this will now be enforced via the data model. All Objects will be defined in the top-level Objects list of the Package and then referenced elsewhere.
-* It will eliminate any ambiguities/issues with Actions that reference Objects used in Malware_Subjects. Currently, an Action that operates on a the Object used in a Malware_Subject (for example, if the Action creates the Object used in the Malware_Subject) must reference the Malware_Instance_Object_Attributes of the Malware_Subject (rather than the Malware_Subject directly) via its ID. This is ambiguous because the Action is operating on the Malware_Instance_Object_Attributes rather than another Object. Thus, instead of Action -> Malware_Instance_Object_Attributes, we'll have Action -> Object.
-* It will serve as a container for any Objects that have yet to be analyzed or verified as being malware, thus better aligning with the general malware analysis process of triaging unknown samples and then deciding whether to perform further analysis upon them (i.e. as Malware Subjects).
+* It will eliminate any ambiguities and issues with Actions that reference Objects used in Malware Subjects. Currently, an Action that operates on a the Object used in a Malware_Subject (for example, if the Action creates the Object used in the Malware_Subject) must reference the Malware_Instance_Object_Attributes of the Malware_Subject (rather than the Malware_Subject directly) via its ID. This is ambiguous because the Action is referencing the Malware_Instance_Object_Attributes rather than another Object, so it's unclear if this should be treated equivalently to referencing an Object or as a special case. Accordingly, with top-level Objects, we'll have the unambiguous Action -> Object reference.
 * It will make it easier to extract and manipulate Objects, since they will all be in one place.
-
 
 ***
 
