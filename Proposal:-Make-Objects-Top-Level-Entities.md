@@ -48,24 +48,54 @@ The following schema types would be modified:
 
 #### Example 
 
+** Before this change **
 ```xml
 <MAEC_Package>
-  <Collections>
-    <Collection id="collection-1" entity_type="Action">
-      <Name>Network Actions</Name>
-      <Entity_Reference entity_id="action-1"/>
-      <Entity_Reference entity_id="action-1"/>
-      <Entity_Reference entity_id="action-1"/>
-    </Collection>
-  </Collections>
+  <Malware_Subjects>
+    <Malware_Subject id="malware-subject-1">
+      <Malware_Instance_Object_Attributes id="inst-1">
+        <Properties xsi:type="FileObj:FileObjectType">
+          <FileObj:File_Name>abcd.dll</FileObj:File_Name>
+        </Properties>
+      </Malware_Instance_Object_Attributes>
+    </Malware_Subject>
 
-  <Malware_Subject id="malware-subject-1">
-  ...
-  </Malware_Subject>
- 
-  <Relationship source_id="malware-subject-1" target_id="collection-1">
-    <Type>belongs to</Type>
-  </Relationship>
+    <Malware_Subject id="malware-subject-2">
+      <Malware_Instance_Object_Attributes id="inst-2">
+        <Properties xsi:type="FileObj:FileObjectType">
+          <FileObj:File_Name>spl0itz.exe</FileObj:File_Name>
+        </Properties>
+      </Malware_Instance_Object_Attributes>
+    </Malware_Subject>
+  </Malware_Subjects>
+</MAEC_Package>
+```
+
+** After this change **
+```xml
+<MAEC_Package>
+  <Malware_Subjects>
+    <Malware_Subject id="malware-subject-1">
+      <Malware_Instance_Object_Attributes object_idref="object-1"/>
+    </Malware_Subject>
+
+    <Malware_Subject id="malware-subject-2">
+      <Malware_Instance_Object_Attributes object_idref="object-2">
+    </Malware_Subject>
+  </Malware_Subjects>
+
+  <Objects>
+    <Object id="object-1">
+      <Properties xsi:type="FileObj:FileObjectType">
+        <FileObj:File_Name>abcd.dll</FileObj:File_Name>
+      </Properties>
+    </Object>
+    <Object id="object-2">
+      <Properties xsi:type="FileObj:FileObjectType">
+        <FileObj:File_Name>spl0itz.exe</FileObj:File_Name>
+      </Properties>
+    </Object>
+  </Objects>
 </MAEC_Package>
 ```
 
