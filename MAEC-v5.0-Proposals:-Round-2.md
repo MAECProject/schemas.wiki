@@ -17,4 +17,4 @@ Status:
 * [Proposal: Add Support for Characterizing Interesting Data]
 (https://github.com/MAECProject/schemas/wiki/Proposal:-Add-Support-for-Characterizing-Interesting-Data)
 * [Proposal: Refactor Malware Actions]
-(https://github.com/MAECProject/schemas/wiki/Proposal:-Recator-Malware-Actions)
+(https://github.com/MAECProject/schemas/wiki/Proposal:-Refactor-Malware-Actions)
