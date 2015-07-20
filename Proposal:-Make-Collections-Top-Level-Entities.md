@@ -16,18 +16,34 @@ https://github.com/MAECProject/schemas/wiki/Proposal:-Make-Relationships-Top-Lev
 
 We propose to deprecate entity-specific collections in favor of defining more general Collections as top-level entities in a MAEC Package. An "entity_type" field would optionally define the type of entity captured in the Collection. General, top level Collections would provide flexibility by permitting the capture of collections of any MAEC entity(ies), including Malware Subjects.   
 
+***
+
 The following schema types would be deprecated: `maecBundle:CollectionsType`, `maecBundle:BehaviorCollectionListType`, `maecBundle:BehaviorCollectionType`, `maecBundle:ActionCollectionListType`, `maecBundle:ActionCollectionType`, `maecBundle:ObjectCollectionListType`, `maecBundle:ObjectCollectionType`, `maecBundle:CandidateIndicatorCollectionListType`, `maecBundle:CandidateIndicatorCollectionType`, `maecBundle:BaseCollectionType`.
+
+***
 
 A new `CollectionType` schema type would be defined in the MAEC Package schema with the following fields:
 
 |Field|Type|Multiplicity|Description|
 |----|----|----|----|
 |id|`xs:anyURI`|1|The id field specifies a unique identifier for the Collection.|
-|entity_type|`maecVocabs:CollectionEntityTypeEnum`|0-1|The entity_type field specifies the type of MAEC entity that is captured in the Collection. Example types would be 'Object' or 'Various'.|
+|entity_type|`maecVocabs:CollectionEntityTypeEnum`|0-1|The entity_type field specifies the type of MAEC entity that is captured in the Collection, via the CollectionEntityTypeEnum. Example types would be 'objects' or 'various'.|
 |Name|`xs:string`|0-1|The Name field specifies the name of the Collection.|
 |Entity_Reference|`maecCore:EntityReferenceType`|0-*|The Entity_Reference field references an existing MAEC entity that is captured in the Collection, via its ID.|
 
 There may be cases where a Collection must be associated with a particular Malware Subject. To handle this requirement, we propose using a first-class relationship (see example).
+
+***
+
+A new enumeration of possible entity types that can be captured as part of a collection, the `CollectionEntityTypeEnum`, would be created with the following values:
+
+|Value|Description|
+|----|----|
+|actions|The 'actions' value specifies that the collection contains ONLY MAEC Malware Actions.|
+|objects|The 'objects' value specifies that the collection contains ONLY CybOX Objects.|
+|behaviors|The 'behaviors' value specifies that the collection contains ONLY MAEC Behaviors.|
+|process trees|The 'process trees' value specifies that the collection contains ONLY MAEC Process Trees.|
+|various|The 'various' value specifies that the collection contains various types of entities, such as Malware Acitons and CybOX Objects, for example.|
 
 #### Example 
 
@@ -63,4 +79,3 @@ This change will not be backward compatible and is one of several revisions plan
 1. Is the entity_type field useful and necessary?
 1. Should Relationships be used to associate Collections with Malware Subjects?
 1. Are there alternative solutions to making Collections more meaningful and easier to use?
-
