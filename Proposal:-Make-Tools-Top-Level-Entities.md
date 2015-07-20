@@ -22,7 +22,7 @@ Modifying `maecPackage:PackageType` to have a top-level Tools field:
 
 ***
 
-Modifying the Tools field in `maecPackage:AnalysisType` to allow only tool references (rather than the inline definition of tools). The `maecPackage:ToolReferenceListType` would serve as the method for referencing the Tools defined at the top level of a MAEC Package:
+Modifying the Tools field in `maecPackage:AnalysisType` to allow only tool references (rather than the inline definition of tools), through the use of the `maecPackage:ToolReferenceListType`:
 
 |Field|Type|Multiplicity|Description|
 |----|----|----|----|
