@@ -35,12 +35,12 @@ A new `AVClassificationType`, defined in the Package schema, would characterize 
 |Field|Type|Multiplicity|Description|
 |----|----|----|----|
 |id|`QName`|0-1|The id field specifies a unique identifier for the AV Classification. It can be used to reference an AV classification from an Analysis.|
-|scan_date|`dateTime`|0-1|The scan_date field specifies the date and time of the scan. This field can be used to capture how a scan changes over time.|
-|Name|`string`|0-1|The Name field specifies the name of the AV scanner tool.|
-|Vendor|`string`|0-1|The Vendor field specifies the vendor organization for the AV scanner tool.|
-|Engine_Version|`string`|0-1|The Engine_Version field captures the version of the AV engine used by the AV scanner tool.|
-|Definition_Version|`string`|0-1|The Definition_Version field captures the version of the AV definitions used by the AV scanner tool.|
-|Classification_Name|`string`|0-1|The Classification_Name field captures the classification assigned to the CybOX Object by the AV scanner tool.|
+|scan_date|`xs:dateTime`|0-1|The scan_date field specifies the date and time of the scan. This field can be used to capture how a scan changes over time.|
+|Name|`xs:string`|0-1|The Name field specifies the name of the AV scanner tool.|
+|Vendor|`xs:string`|0-1|The Vendor field specifies the vendor organization for the AV scanner tool.|
+|Engine_Version|`xs:string`|0-1|The Engine_Version field captures the version of the AV engine used by the AV scanner tool.|
+|Definition_Version|`xs:string`|0-1|The Definition_Version field captures the version of the AV definitions used by the AV scanner tool.|
+|Classification_Name|`xs:string`|0-1|The Classification_Name field captures the classification assigned to the CybOX Object by the AV scanner tool.|
 
 Note that `maecPackage:AVClassificationType` duplicates the Name and Vendor fields from the `cyboxCommon:ToolInformationType`.
 
