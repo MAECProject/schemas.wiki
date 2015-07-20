@@ -16,13 +16,19 @@ https://github.com/MAECProject/schemas/wiki/Proposal:-Add-Field-to-Indicate-AV-T
 
 We propose to make the `AVClassificationType` an extension of the CybOX `DomainSpecificAttributesType`, so that it can be used in the Domain_Specific_Object_Properties field on a CybOX Object.
 
+***
+
 The `maecBundle:AVClassificationsType` and the `maecBundle:AVClassificationType` (which extended `cyboxCommon:ToolInformationType`) will be deprecated.
+
+***
 
 We propose a new `AVClassificationsType`, defined in the Package schema, to capture a set of one or more AV Classifications of CybOX Objects:
 
 |Field|Type|Multiplicity|Description|
 |----|----|----|----|
 |AV_Classification|`AVClassificationType`|1-*|The AV_Classification field captures a single AV classification of a CybOX Object.|
+
+***
 
 A new `AVClassificationType`, defined in the Package schema, would characterize AV-classification related data and extend the `cybox:DomainSpecificAttributesType` base type with the following fields:
 
