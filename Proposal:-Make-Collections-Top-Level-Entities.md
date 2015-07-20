@@ -36,9 +36,9 @@ There may be cases where a Collection must be associated with a particular Malwa
   <Collections>
     <Collection id="collection-1" entity_type="Action">
       <Name>Network Actions</Name>
-      <Entity_Reference entity_id="action-1"/>
-      <Entity_Reference entity_id="action-1"/>
-      <Entity_Reference entity_id="action-1"/>
+      <Entity_Reference entity_idref="action-1"/>
+      <Entity_Reference entity_idref="action-1"/>
+      <Entity_Reference entity_idref="action-1"/>
     </Collection>
   </Collections>
 
