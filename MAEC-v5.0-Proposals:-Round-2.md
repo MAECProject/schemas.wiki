@@ -3,6 +3,8 @@ Status:
 * Refactoring for simplicity and ease of use
     * [Proposal: Deprecate MAEC Bundle (as a concept and output format)](https://github.com/MAECProject/schemas/wiki/Proposal:-Deprecate-MAEC-Bundle-(as-a-concept-and-output-format))
     * [Proposal: Deprecate MAEC Container](https://github.com/MAECProject/schemas/wiki/Proposal:-Deprecate-MAEC-Container)
+    * [Proposal: Deprecate MAEC Candidate Indicators in Favor of STIX Indicators]
+(https://github.com/MAECProject/schemas/wiki/Proposal:-Deprecate-MAEC-Candidate-Indicators-in-Favor-of-STIX-Indicators)
     * [Proposal: Make Collections Top Level Entities](https://github.com/MAECProject/schemas/wiki/Proposal:-Make-Collections-Top-Level-Entities)
     * [Proposal: Make Tools Top Level Entities](https://github.com/MAECProject/schemas/wiki/Proposal:-Make-Tools-Top-Level-Entities)
     * [Proposal: Make Relationships Top Level Entities](https://github.com/MAECProject/schemas/wiki/Proposal:-Make-Relationships-Top-Level-Entities)
@@ -16,7 +18,5 @@ Status:
 (https://github.com/MAECProject/schemas/wiki/Proposal:-Add-Field-to-AVClassificationType-to-Indicate-AV-Tool-Detection)
     * [Proposal: Add Field to MalwareSubjectType to Capture Static Features]
 (https://github.com/MAECProject/schemas/wiki/Proposal:-Add-Field-to-MalwareSubjectType-to-Capture-Static-Features)
-    * [Proposal: Deprecate MAEC Candidate Indicators in Favor of STIX Indicators]
-(https://github.com/MAECProject/schemas/wiki/Proposal:-Deprecate-MAEC-Candidate-Indicators-in-Favor-of-STIX-Indicators)
     * [Proposal: Add Support for Characterizing Interesting Data]
 (https://github.com/MAECProject/schemas/wiki/Proposal:-Add-Support-for-Characterizing-Interesting-Data)
