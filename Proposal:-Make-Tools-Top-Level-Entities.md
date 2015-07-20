@@ -36,6 +36,12 @@ Accordingly, the `ToolReferenceListType` would have the following structure:
 |----|----|----|----|
 |Tool_Reference|`ToolReferenceType`|0-N|The Tool_Reference field specifies a reference to an existing tool found in the MAEC Package document.|
 
+Likewise, the `ToolReferenceType` used in the `ToolReferenceListType` would have the following structure:
+
+|Field|Type|Multiplicity|Description|
+|----|----|----|----|
+|@tool_idref|`xs:anyURI`|0-N|The tool_idref field specifies a reference to an existing tool found in the MAEC document, via its ID.|
+
 #### Example
 
 ```xml
