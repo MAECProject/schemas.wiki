@@ -39,18 +39,19 @@ A new enumeration of possible entity types that can be captured as part of a col
 
 |Value|Description|
 |----|----|
+|malware subjects|The 'malware subjects' value specifies that the collection contains ONLY MAEC Malware Subjects.|
 |actions|The 'actions' value specifies that the collection contains ONLY MAEC Malware Actions.|
 |objects|The 'objects' value specifies that the collection contains ONLY CybOX Objects.|
 |behaviors|The 'behaviors' value specifies that the collection contains ONLY MAEC Behaviors.|
 |process trees|The 'process trees' value specifies that the collection contains ONLY MAEC Process Trees.|
-|various|The 'various' value specifies that the collection contains various types of entities, such as Malware Acitons and CybOX Objects, for example.|
+|various|The 'various' value specifies that the collection contains various types of entities, such as Malware Actions AND CybOX Objects, for example.|
 
 #### Example 
 
 ```xml
 <MAEC_Package>
   <Collections>
-    <Collection id="collection-1" entity_type="Action">
+    <Collection id="collection-1" entity_type="actions">
       <Name>Network Actions</Name>
       <Entity_Reference entity_idref="action-1"/>
       <Entity_Reference entity_idref="action-1"/>
