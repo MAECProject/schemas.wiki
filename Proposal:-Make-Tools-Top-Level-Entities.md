@@ -51,7 +51,7 @@ Accordingly, the `ToolReferenceListType` would have the following structure:
       <Analyses>
         <Analysis id="analysis-1">
           <Tools>
-            <Tool_Reference tool_id="tool-1"/>
+            <Tool_Reference tool_idref="tool-1"/>
           </Tools>
         </Analysis>
       </Analysis>
