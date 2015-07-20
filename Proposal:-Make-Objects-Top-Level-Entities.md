@@ -4,7 +4,7 @@
 **Relevant Issues**: https://github.com/MAECProject/schemas/issues/108
 
 #### Background Information
-Currently, CybOX Objects in MAEC schema fields (via the `cybox:ObjectType`) can be used in two distinct ways: they can be defined in place, or used to reference another Object via its ID. While this offers a great deal of flexibility for producers of MAEC content, it also results in several issues, including those relating to the semantics of how Malware Subjects are defined and then referenced. Accordingly, to solve these issues and simplify how Objects are captured and represented in MAEC, we propose making Objects top-level entities - that is, they would only be allowed to be defined in a single location and must be referenced for all other uses.
+Currently, CybOX Objects in MAEC schema fields (via the `cybox:ObjectType`) can be used in two distinct ways: they can be used to define an Object in place, or to reference another Object via its ID. While this offers a great deal of flexibility for producers of MAEC content, it also results in several issues, including those relating to the semantics of how Malware Subjects are defined and then referenced. Accordingly, to solve these issues and simplify how Objects are captured and represented in MAEC, we propose making Objects top-level entities - that is, they would only be allowed to be defined in a single location and must be referenced for all other uses.
 
 #### Related Proposals
 This proposal is related to the following proposed changes to the schema:
