@@ -34,7 +34,7 @@ A new `AVClassificationType`, defined in the Package schema, would characterize 
 
 |Field|Type|Multiplicity|Description|
 |----|----|----|----|
-|@id|`QName`|0-1|The id field specifies a unique identifier for the AV Classification. It can be used to reference an AV classification from an Analysis.|
+|@id|`xs:QName`|0-1|The id field specifies a unique identifier for the AV Classification. It can be used to reference an AV classification from an Analysis.|
 |@scan_date|`xs:dateTime`|0-1|The scan_date field specifies the date and time of the scan. This field can be used to capture how a scan changes over time.|
 |Name|`xs:string`|0-1|The Name field specifies the name of the AV scanner tool.|
 |Vendor|`xs:string`|0-1|The Vendor field specifies the vendor organization for the AV scanner tool.|
