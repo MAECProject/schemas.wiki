@@ -9,7 +9,6 @@ Currently, AV Classifications can only be captured for a malware instance charac
 #### Related Proposals
 This proposal is related to the following proposed changes to the schema:
 https://github.com/MAECProject/schemas/wiki/Proposal:-Deprecate-MAEC-Bundle-(as-output-format)
-
 https://github.com/MAECProject/schemas/wiki/Proposal:-Add-Field-to-Indicate-AV-Tool-Detection
 
 #### Proposal
@@ -18,11 +17,11 @@ We propose to make the `AVClassificationType` an extension of the CybOX `DomainS
 
 ***
 
-The `maecBundle:AVClassificationsType` and the `maecBundle:AVClassificationType` (which extended `cyboxCommon:ToolInformationType`) will be deprecated.
+The existing `maecBundle:AVClassificationsType` will be deprecated.
 
 ***
 
-We propose a new `AVClassificationsType`, defined in the Package schema, to capture a set of one or more AV Classifications of CybOX Objects:
+We propose a new `AVClassificationsType`, defined in the Package schema, to capture a set of one or more AV Classifications of CybOX Objects. This type extends the `cybox:DomainSpecificAttributesType` base type with the following fields:
 
 |Field|Type|Multiplicity|Description|
 |----|----|----|----|
@@ -30,19 +29,16 @@ We propose a new `AVClassificationsType`, defined in the Package schema, to capt
 
 ***
 
-A new `AVClassificationType`, defined in the Package schema, would characterize AV-classification related data and extend the `cybox:DomainSpecificAttributesType` base type with the following fields:
+Similar to before, the `AVClassificationType`, defined in the MAEC Core (formerly MAEC Bundle) schema, extends the `cyboxCommon:ToolInformationType` with the following fields:
 
 |Field|Type|Multiplicity|Description|
 |----|----|----|----|
-|@id|`xs:QName`|0-1|The id field specifies a unique identifier for the AV Classification. It can be used to reference an AV classification from an Analysis.|
 |@scan_date|`xs:dateTime`|0-1|The scan_date field specifies the date and time of the scan. This field can be used to capture how a scan changes over time.|
-|Name|`xs:string`|0-1|The Name field specifies the name of the AV scanner tool.|
-|Vendor|`xs:string`|0-1|The Vendor field specifies the vendor organization for the AV scanner tool.|
 |Engine_Version|`xs:string`|0-1|The Engine_Version field captures the version of the AV engine used by the AV scanner tool.|
 |Definition_Version|`xs:string`|0-1|The Definition_Version field captures the version of the AV definitions used by the AV scanner tool.|
 |Classification_Name|`xs:string`|0-1|The Classification_Name field captures the classification assigned to the CybOX Object by the AV scanner tool.|
 
-Note that `maecPackage:AVClassificationType` duplicates the Name and Vendor fields from the `cyboxCommon:ToolInformationType`.
+Note that the only difference between this type and the previous (MAEC v4.1) version is the addition of the `@scan_date` field.
 
 #### Example
 
