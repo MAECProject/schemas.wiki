@@ -4,7 +4,7 @@
 **Relevant Issues**: https://github.com/MAECProject/schemas/issues/84
 
 #### Background Information
-There are currently two separate structures for Indicators: MAEC Candidate Indicators and STIX Indicators. Each is intended to accomplish a different goal: a MAEC Candidate Indicator references the MAEC entities - Behaviors, Actions, and CybOX Objects - that may be relevant to detecting a particular malware instance, while a STIX Indicator is inherently a mapping between a specific set of observable conditions (the “observable pattern”, comprised of CybOX Objects and/or Events) and some sort of adversary modus operandi (the TTP). Although each construct serves its own purpose, having two separate Indicator-related structures is redundant and potentially confusing for MAEC and STIX users.
+There are currently two separate structures for Indicators: MAEC Candidate Indicators and STIX Indicators. Each is intended to accomplish a different goal: a MAEC Candidate Indicator references the MAEC entities - Behaviors, Actions, and CybOX Objects - that may be relevant to detecting a particular malware instance. On the other hand, a STIX Indicator is inherently a mapping between a specific set of observable conditions (the “observable pattern”, comprised of CybOX Objects and/or Events) and some sort of adversary modus operandi (the TTP). Although each construct serves its own purpose, having two separate Indicator-related structures is redundant and potentially confusing for MAEC and STIX users.
 
 #### Related Proposals
 This proposal is related to the following proposed change to the schema:
@@ -15,7 +15,11 @@ Rather than defining MAEC Candidate Indicators, we propose populating STIX TTPs 
 
 Indicator patterns for malware artifacts (e.g., files and registry keys) would be captured in STIX, not in MAEC, through the use of the existing `Indicator:IndicatorType` structure.
 
+***
+
 To continue to allow MAEC users to tag data as a potential indicator, without needing a full Indicator structure, a MAEC Collection could be used. The Collection-related `maecVocabs:CollectionEntityTypeEnum` that defines the Collection `entity_type` field would include a "potential indicator" value.
+
+***
 
 Accordingly, the following types in the MAEC Bundle schema would be deprecated:
 
