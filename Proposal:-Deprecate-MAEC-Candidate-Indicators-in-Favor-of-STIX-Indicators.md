@@ -4,14 +4,14 @@
 **Relevant Issues**: https://github.com/MAECProject/schemas/issues/84
 
 #### Background Information
-There are currently two separate structures for Indicators: MAEC Candidate Indicators and STIX Indicators. Each is intended to accomplish a different goal: a MAEC Candidate Indicator references the MAEC entities - Behaviors, Actions, and CybOX Objects - that may be relevant to detecting a particular malware instance. On the other hand, a STIX Indicator is inherently a mapping between a specific set of observable conditions (the “observable pattern”, comprised of CybOX Objects and/or Events) and some sort of adversary modus operandi (the TTP). Although each construct serves its own purpose, having two separate Indicator-related structures is redundant and potentially confusing for MAEC and STIX users.
+Between MAEC and STIX, there currently exist two separate structures for Indicators: MAEC Candidate Indicators and STIX Indicators. Each is intended to accomplish a different goal: a MAEC Candidate Indicator references the MAEC entities - Behaviors, Actions, and CybOX Objects - that may be relevant to detecting a particular malware instance. On the other hand, a STIX Indicator is inherently a mapping between a specific set of observable conditions (the “observable pattern”, comprised of CybOX Objects and/or Events) and some sort of adversary modus operandi (the TTP). Although each construct serves its own purpose, having two separate Indicator-related structures is redundant and potentially confusing for MAEC and STIX users.
 
 #### Related Proposals
 This proposal is related to the following proposed change to the schema:
 https://github.com/MAECProject/schemas/wiki/Proposal:-Make-Collections-Top-Level-Entities
 
 #### Proposal
-Rather than defining MAEC Candidate Indicators, we propose populating STIX TTPs directly with information on Actions and Behaviors. Note that this will require modification to STIX TTPs so that they allow references to MAEC-derived malware data (i.e., Actions and Behaviors).
+Rather than defining MAEC Candidate Indicators, we propose having the ability to populate STIX TTPs directly with information on Actions and Behaviors. Note that this will require modification to STIX TTPs so that they allow references to MAEC-derived malware data (i.e., Actions and Behaviors).
 
 Indicator patterns for malware artifacts (e.g., files and registry keys) would be captured in STIX, not in MAEC, through the use of the existing `Indicator:IndicatorType` structure.
 
@@ -21,7 +21,7 @@ To continue to allow MAEC users to tag data as a potential indicator, without ne
 
 ***
 
-Accordingly, the following types in the MAEC Bundle schema would be deprecated:
+Accordingly, the following types in the MAEC Core (formerly MAEC Bundle) schema would be deprecated:
 
 1. `CandidateIndicatorType`
 1. `CandidateIndicatorListType`
