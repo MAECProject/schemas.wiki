@@ -9,6 +9,7 @@ Between MAEC and STIX, there currently exist two separate structures for Indicat
 #### Related Proposals
 This proposal is related to the following proposed change to the schema:
 https://github.com/MAECProject/schemas/wiki/Proposal:-Make-Collections-Top-Level-Entities
+https://github.com/MAECProject/schemas/wiki/Proposal:-Deprecate-MAEC-Bundle-(as-a-concept-and-output-format)
 
 #### Proposal
 Rather than defining MAEC Candidate Indicators, we propose having the ability to populate STIX TTPs directly with information on Actions and Behaviors. Note that this will require modification to STIX TTPs so that they allow references to MAEC-derived malware data (i.e., Actions and Behaviors).
