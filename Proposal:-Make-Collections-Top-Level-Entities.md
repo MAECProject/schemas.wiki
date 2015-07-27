@@ -8,9 +8,8 @@ Because of their extensive use of nesting (e.g., Collections -> Behavior_Collect
 
 #### Related Proposals
 This proposal is related to the following proposed changes to the schema:
-https://github.com/MAECProject/schemas/wiki/Proposal:-Deprecate-MAEC-Bundle-(as-a-concept-and-output-format)
-
-https://github.com/MAECProject/schemas/wiki/Proposal:-Make-Relationships-Top-Level-Entities
+* https://github.com/MAECProject/schemas/wiki/Proposal:-Deprecate-MAEC-Bundle-(as-a-concept-and-output-format)
+* https://github.com/MAECProject/schemas/wiki/Proposal:-Make-Relationships-Top-Level-Entities
 
 #### Proposal
 
