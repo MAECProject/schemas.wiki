@@ -38,8 +38,9 @@ A new `RelationshipType` schema type would be defined in the MAEC Package schema
 
 |Field|Type|Multiplicity|Description|
 |----|----|----|----|
-|source_id|`xs:QName`|0-1|The source_id field specifies a reference to the ID of the entity in the MAEC document that corresponds to the source in the (source->target) relationship. This field should only be used for pairwise relationships, that is, when the scope field is set to a value of "pairwise".|
-|target_id|`xs:QName`|0-1|The target field specifies a reference to the ID of the entity in the MAEC document that corresponds to the target in the (source->target) relationship. This field should only be used for pairwise relationships, that is, when the scope field is set to a value of "pairwise".|
+|@source_id|`xs:QName`|0-1|The source_id field specifies a reference to the ID of the entity in the MAEC document that corresponds to the source in the (source->target) relationship. This field should only be used for pairwise relationships, that is, when the scope field is set to a value of "pairwise".|
+|@target_id|`xs:QName`|0-1|The target field specifies a reference to the ID of the entity in the MAEC document that corresponds to the target in the (source->target) relationship. This field should only be used for pairwise relationships, that is, when the scope field is set to a value of "pairwise".|
+|@timestamp|`xs:dateTime`|0-1|The timestamp field specifies a timestamp that states when the relationship was created.|
 |scope|`maecPackage:RelationshipScopeEnum`|1|The required scope field specifies the scope of the relationship, in terms of whether it is a pairwise relationship (i.e. just between the two entities specified in the source_id and target_id fields) or global (i.e. between all entities in the MAEC document). The default value for this field is "pairwise".|
 |Type|`cyboxCommon:ControlledVocabularyStringType`|1|The Type field specifies the type of relationship being expressed, and may make use of a defined controlled vocabulary when used with the xsi:type extension mechanism. The possible vocabularies for use with this field are the MalwareSubjectRelationshipTypeVocab, CapabilityObjectiveRelationshipTypeVocab, GroupingRelationshipTypeVocab, and GeneralRelationshipTypeVocab.|
 |Supporting_Information|`maecPackage:RelationshipSupportingInformationType`|0-1|The Supporting_Information field captures any supporting information relevant to the relationship, including information specific to global (grouping) relationships.|
@@ -141,7 +142,7 @@ After (with top-level relationships) - MAEC 5.0
 </Malware_Subject>
 
 <Relationships>
-  <Relationship source_id="malware-subject-1" target_id="malware-subject-2">
+  <Relationship source_id="malware-subject-1" target_id="malware-subject-2" timestamp="2015-05-30T09:00:00">
     <Type xsi:type="maecVocabs:MalwareSubjectRelationshipTypeVocab-1.1">drops</Type>
   </Relationship>
 </Relationships>
