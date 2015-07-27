@@ -1,3 +1,7 @@
+Status: 
+Focus: New feature addition
+
+**Comments close on xxxxx**
 
 * [Proposal: Allow AV Classifications to be captured for any CybOX Object]
 (https://github.com/MAECProject/schemas/wiki/Proposal:-Allow-AV-Classifications-to-be-captured-for-any-CybOX-Object)
