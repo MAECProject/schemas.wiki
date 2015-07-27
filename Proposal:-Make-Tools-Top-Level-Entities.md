@@ -4,7 +4,7 @@
 **Relevant Issue**: https://github.com/MAECProject/schemas/issues/107
 
 #### Background Information
-It is awkward to define and use Tools in the current version of the schema, especially where multiple Analyses make use of the same tool. In such cases, the Tool must be defined in one Analysis, and when it is used in another Analysis, a reference must be made to its definition in the first Analysis.  
+It is awkward to define and use Tools in the current version of the schema, especially where multiple Analyses make use of the same tool. In such cases, the Tool must be defined in one Analysis, and when it is used in another Analysis, a reference must be made to its nested definition in the first Analysis.  
 
 #### Proposal
 
@@ -40,7 +40,7 @@ Likewise, the `ToolReferenceType` used in the `ToolReferenceListType` would have
 
 |Field|Type|Multiplicity|Description|
 |----|----|----|----|
-|@tool_idref|`xs:anyURI`|0-N|The tool_idref field specifies a reference to an existing tool found in the MAEC document, via its ID.|
+|@tool_idref|`xs:QName`|0-N|The tool_idref field specifies a reference to an existing tool found in the MAEC document, via its ID.|
 
 #### Example
 
