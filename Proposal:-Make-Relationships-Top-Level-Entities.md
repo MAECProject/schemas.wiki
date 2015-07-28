@@ -143,7 +143,7 @@ After (with top-level relationships) - MAEC 5.0
 </Malware_Subject>
 
 <Relationships>
-  <Relationship id="relationship-1" source_id="malware-subject-1" target_id="malware-subject-2" timestamp="2015-05-30T09:00:00">
+  <Relationship id="relationship-1" scope="pair-wise" source_id="malware-subject-1" target_id="malware-subject-2" timestamp="2015-05-30T09:00:00">
     <Type xsi:type="maecVocabs:MalwareSubjectRelationshipTypeVocab-1.1">drops</Type>
   </Relationship>
 </Relationships>
