@@ -12,5 +12,5 @@ Comments close on **August 13th, 2015**
 * [Proposal: Make Collections Top Level Entities](https://github.com/MAECProject/schemas/wiki/Proposal:-Make-Collections-Top-Level-Entities)
 * [Proposal: Make Tools Top Level Entities](https://github.com/MAECProject/schemas/wiki/Proposal:-Make-Tools-Top-Level-Entities)
 * [Proposal: Make Relationships Top Level Entities](https://github.com/MAECProject/schemas/wiki/Proposal:-Make-Relationships-Top-Level-Entities)
-* [Proposal: Make CybOX Objects Top Level Entities](https://github.com/MAECProject/schemas/wiki/Proposal:-Make-Objects-Top-Level-Entities)
+* [Proposal: Make CybOX Objects Top Level Entities](https://github.com/MAECProject/schemas/wiki/Proposal:-Make-CybOX-Objects-Top-Level-Entities)
 
