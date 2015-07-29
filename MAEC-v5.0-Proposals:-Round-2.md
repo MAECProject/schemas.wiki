@@ -1,7 +1,7 @@
 Status:  
 Focus: Refactoring for simplicity and ease of use  
 
-Comments close on xxxxx
+Comments close on **August 13th, 2015**
 
 * [Proposal: Deprecate MAEC Bundle (as a concept and output format)](https://github.com/MAECProject/schemas/wiki/Proposal:-Deprecate-MAEC-Bundle-(as-a-concept-and-output-format))
 * [Proposal: Deprecate MAEC Container](https://github.com/MAECProject/schemas/wiki/Proposal:-Deprecate-MAEC-Container)
