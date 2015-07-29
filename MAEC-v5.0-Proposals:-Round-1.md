@@ -1,6 +1,6 @@
-Status: **Open**
+Status: **Closed**
 
-**Comments close on July 28th**
+**Comments closed on July 28th**
 
 * [Proposal: Add Ability to Capture Common Malware/Family Names](https://github.com/MAECProject/schemas/wiki/Proposal:-Add-Ability-to-Capture-Common-Malware-Family-Names)
 * [Proposal: Modify MalwareLabelEnum Enumeration](https://github.com/MAECProject/schemas/wiki/Proposal:-Modify-MalwareLabelEnum-Enumeration)
