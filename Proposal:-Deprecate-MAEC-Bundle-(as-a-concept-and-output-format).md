@@ -89,7 +89,7 @@ The changes to the MAEC Package schema would be the following:
 
 #### Example
 
-##### Before
+##### Before - MAEC v4.1
 
 The following represents an example of a typical Malware Subject with an Analysis and Findings Bundle before this set of proposed changes and related proposals (i.e., as of MAEC v4.1).
 
@@ -146,7 +146,7 @@ The following represents an example of a typical Malware Subject with an Analysi
 </maecPackage:Malware_Subjects>
 ```
 
-##### After
+##### After - MAEC v5.0
 
 The following represents an example of the same Malware Subject as above, assuming that this set of proposed changes and related proposals is implemented (i.e., as of MAEC v5.0).
 
