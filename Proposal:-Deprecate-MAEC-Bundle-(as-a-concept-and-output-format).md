@@ -15,6 +15,7 @@ This proposal is associated with the following proposed changes to the schema:
 * https://github.com/MAECProject/schemas/wiki/Proposal:-Deprecate-MAEC-Container
 * https://github.com/MAECProject/schemas/wiki/Proposal:-Make-Objects-Top-Level-Entities
 * https://github.com/MAECProject/schemas/wiki/Proposal:-Rename-Malware_Instance_Object_Attributes-Field
+* https://github.com/MAECProject/schemas/wiki/Proposal:-Refactor-Malware-Actions
 
 #### Proposal
 There are two key components to this proposal - the deprecation of the MAEC Bundle as an output format and the deprecation of the concept of the MAEC Bundle relative to a MAEC Package.
