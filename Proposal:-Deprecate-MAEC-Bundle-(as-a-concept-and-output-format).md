@@ -149,12 +149,27 @@ The following represents an example of a typical Malware Subject with an Analysi
 The following represents an example of the same Malware Subject as above, assuming that this set of proposed changes and related proposals is implemented (i.e., as of MAEC v5.0).
 
 ```xml
-<maecPackage:Malware_Subject id="maec-test-sub-1">
-  <maecPackage:Instance_Object id="maec-tst-obj-1">
+<maecPackage:Objects>
+  <maecPackage:Object id="maec-tst-obj-1">
     <cybox:Properties xsi:type="FileObj:FileObjectType">
       <FileObj:File_Name>qwerty.exe</FileObj:File_Name>
     </cybox:Properties>
-  </maecPackage:Instance_Object>
+  </maecPackage:Object>
+  <maecPackage:Object id="maec-tst-obj-2">
+    <cybox:Properties xsi:type="WinRegistryKeyObj:WindowsRegistryKeyObjectType">
+      <WinRegistryKeyObj:Key>SOFTWARE\Microsoft\Windows\CurrentVersion\Run</WinRegistryKeyObj:Key>
+      <WinRegistryKeyObj:Hive>HKEY_LOCAL_MACHINE</WinRegistryKeyObj:Hive>
+      <WinRegistryKeyObj:Values>
+        <WinRegistryKeyObj:Value>
+          <WinRegistryKeyObj:Name>MSInfo</WinRegistryKeyObj:Name>
+          <WinRegistryKeyObj:Data>%Windir%\AVBgle.exe</WinRegistryKeyObj:Data>
+        </WinRegistryKeyObj:Value>
+      </WinRegistryKeyObj:Values>
+    </cybox:Properties>
+  </maecPackage:Object> 
+</maecPackage:Objects>
+<maecPackage:Malware_Subject id="maec-test-sub-1">
+  <maecPackage:Instance_Object object_id="maec-tst-obj-1"/>
 
   <maecPackage:Analysis id="maec-tst-ana-1" method="static" type="in-depth">
     <maecPackage:Discovered_Entities>
@@ -178,22 +193,8 @@ The following represents an example of the same Malware Subject as above, assumi
   </maecCore:Behaviors>
 
   <maecCore:Actions>
-    <maecCore:Action id="maec-tst-act-1">
-      <cybox:Name xsi:type="maecVocabs:RegistryActionNameVocab-1.0">create registry key value</cybox:Name>
-      <cybox:Associated_Objects>
-        <cybox:Associated_Object id="maec-tst-obj-2">
-          <cybox:Properties xsi:type="WinRegistryKeyObj:WindowsRegistryKeyObjectType">
-            <WinRegistryKeyObj:Key>SOFTWARE\Microsoft\Windows\CurrentVersion\Run</WinRegistryKeyObj:Key>
-            <WinRegistryKeyObj:Hive>HKEY_LOCAL_MACHINE</WinRegistryKeyObj:Hive>
-            <WinRegistryKeyObj:Values>
-              <WinRegistryKeyObj:Value>
-                <WinRegistryKeyObj:Name>MSInfo</WinRegistryKeyObj:Name>
-                <WinRegistryKeyObj:Data>%Windir%\AVBgle.exe</WinRegistryKeyObj:Data>
-              </WinRegistryKeyObj:Value>
-            </WinRegistryKeyObj:Values>
-          </cybox:Properties>
-        </cybox:Associated_Object>
-      </cybox:Associated_Objects>
+    <maecCore:Action id="maec-tst-act-1" name="create registry key value">
+      <maecCore:Associated_Object id="maec-tst-obj-2"/>
     </maecCore:Action>
   </maecCore:Actions>
 </maecPackage:Malware_Subject>
