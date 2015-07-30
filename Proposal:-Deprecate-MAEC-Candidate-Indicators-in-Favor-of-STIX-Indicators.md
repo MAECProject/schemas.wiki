@@ -18,7 +18,7 @@ Indicator patterns for malware artifacts (e.g., files and registry keys) would b
 
 ***
 
-To continue to allow MAEC users to tag data as a potential indicator, without needing a full Indicator structure, a MAEC Collection could be used. The Collection-related `maecVocabs:CollectionEntityTypeEnum` that defines the Collection `entity_type` field would include a "potential indicator" value.
+To continue to allow MAEC users to tag data as a potential indicator, without needing a full Indicator structure, a MAEC Collection could be used. The Name of the Collection could be used to specify that it contains potential indicators.
 
 ***
 
@@ -34,7 +34,7 @@ Accordingly, the following types in the MAEC Core (formerly MAEC Bundle) schema 
 #### Example
 
 ```xml
-<Collection id="collection-1" entity_type="potential indicator">
+<Collection id="collection-1" entity_type="various">
   <Name>Example Potential Indicator Collection</Name> 
   <Entity_Reference entity_id="action-1"/>
   <Entity_Reference entity_id="action-2"/>
