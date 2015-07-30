@@ -25,8 +25,8 @@ A new `CollectionType` schema type would be defined in the MAEC Package schema w
 
 |Field|Type|Multiplicity|Description|
 |----|----|----|----|
-|id|`xs:anyURI`|1|The id field specifies a unique identifier for the Collection.|
-|entity_type|`maecVocabs:CollectionEntityTypeEnum`|0-1|The entity_type field specifies the type of MAEC entity that is captured in the Collection, via the CollectionEntityTypeEnum. Example types would be 'objects' or 'various'.|
+|@id|`xs:anyURI`|1|The id field specifies a unique identifier for the Collection.|
+|@entity_type|`maecVocabs:CollectionEntityTypeEnum`|0-1|The entity_type field specifies the type of MAEC entity that is captured in the Collection, via the CollectionEntityTypeEnum. Example types would be 'objects' or 'various'.|
 |Name|`xs:string`|0-1|The Name field specifies the name of the Collection.|
 |Entity_Reference|`maecCore:EntityReferenceType`|0-*|The Entity_Reference field references an existing MAEC entity that is captured in the Collection, via its ID.|
 
