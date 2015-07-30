@@ -11,6 +11,7 @@ This proposal is related to the following proposed changes to the schema:
 https://github.com/MAECProject/schemas/wiki/Proposal:-Deprecate-MAEC-Bundle-(as-a-concept-and-output-format)
 https://github.com/MAECProject/schemas/wiki/Proposal:-Make-Collections-Top-Level-Entities
 https://github.com/MAECProject/schemas/wiki/Proposal:-Rename-Malware_Instance_Object_Attributes-Field
+https://github.com/MAECProject/schemas/wiki/Proposal:-Refactor-Malware-Actions
 
 #### Proposal
 
