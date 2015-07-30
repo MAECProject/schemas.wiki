@@ -57,14 +57,18 @@ A new enumeration of possible entity types that can be captured as part of a col
       <Entity_Reference entity_idref="action-1"/>
     </Collection>
   </Collections>
-
-  <Malware_Subject id="malware-subject-1">
-  ...
-  </Malware_Subject>
+  
+  <Malware_Subjects>
+    <Malware_Subject id="malware-subject-1">
+     ...
+    </Malware_Subject>
+  </Malware_Subjects>
  
-  <Relationship source_id="malware-subject-1" target_id="collection-1">
-    <Type>belongs to</Type>
-  </Relationship>
+  <Relationships>
+    <Relationship source_id="malware-subject-1" target_id="collection-1">
+      <Type>belongs to</Type>
+    </Relationship>
+  </Relationships>
 </MAEC_Package>
 ```
 
