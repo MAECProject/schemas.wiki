@@ -113,34 +113,38 @@ Accordingly, the following existing vocabularies pertaining to relationships wil
 
 Before (with old entity-defined relationships) - MAEC 4.1
 ```xml
-<Malware_Subject id="malware-subject-1">
-  <Relationships>
-    <Relationship>
-      <Type xsi:type="maecVocabs:MalwareSubjectRelationshipTypeVocab-1.1">drops</Type>
-      <Malware_Subject_Reference malware_subject_idref="malware-subject-2"/>
-    </Relationship>
-  </Relationships>
-</Malware_Subject>
+<Malware_Subjects>
+  <Malware_Subject id="malware-subject-1">
+    <Relationships>
+      <Relationship>
+        <Type xsi:type="maecVocabs:MalwareSubjectRelationshipTypeVocab-1.1">drops</Type>
+        <Malware_Subject_Reference malware_subject_idref="malware-subject-2"/>
+      </Relationship>
+    </Relationships>
+  </Malware_Subject>
 
-<Malware_Subject id="malware-subject-2">
-  <Relationships>
-    <Relationship>
-      <Type xsi:type="maecVocabs:MalwareSubjectRelationshipTypeVocab-1.1">dropped by</Type>
-      <Malware_Subject_Reference malware_subject_idref="malware-subject-1"/>
-    </Relationship>
-  </Relationships>
-</Malware_Subject>
+  <Malware_Subject id="malware-subject-2">
+    <Relationships>
+      <Relationship>
+        <Type xsi:type="maecVocabs:MalwareSubjectRelationshipTypeVocab-1.1">dropped by</Type>
+        <Malware_Subject_Reference malware_subject_idref="malware-subject-1"/>
+      </Relationship>
+    </Relationships>
+  </Malware_Subject>
+</Malware_Subjects>
 ```
 
 After (with top-level relationships) - MAEC 5.0
 ```xml
-<Malware_Subject id="malware-subject-1">
-...
-</Malware_Subject>
+<Malware_Subjects>
+  <Malware_Subject id="malware-subject-1">
+   ...
+  </Malware_Subject>
 
-<Malware_Subject id="malware-subject-2">
-...
-</Malware_Subject>
+  <Malware_Subject id="malware-subject-2">
+   ...
+  </Malware_Subject>
+</Malware_Subjects>
 
 <Relationships>
   <Relationship id="relationship-1" scope="pairwise" source_id="malware-subject-1" target_id="malware-subject-2" timestamp="2015-05-30T09:00:00">
