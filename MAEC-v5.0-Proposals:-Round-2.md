@@ -1,5 +1,5 @@
-Status:  
-Focus: Refactoring for simplicity and ease of use  
+Status:  **Open**
+Focus: **Refactoring for simplicity and ease of use**
 
 Comments close on **August 13th, 2015**
 
