@@ -25,7 +25,7 @@ A new `CollectionType` schema type would be defined in the MAEC Package schema w
 
 |Field|Type|Multiplicity|Description|
 |----|----|----|----|
-|@id|`xs:anyURI`|1|The id field specifies a unique identifier for the Collection.|
+|@id|`xs:QName`|1|The id field specifies a unique identifier for the Collection.|
 |@entity_type|`maecVocabs:CollectionEntityTypeEnum`|0-1|The entity_type field specifies the type of MAEC entity that is captured in the Collection, via the CollectionEntityTypeEnum. Example types would be 'objects' or 'various'.|
 |Name|`xs:string`|0-1|The Name field specifies the name of the Collection.|
 |Entity_Reference|`maecCore:EntityReferenceType`|0-*|The Entity_Reference field references an existing MAEC entity that is captured in the Collection, via its ID.|
@@ -65,7 +65,7 @@ A new enumeration of possible entity types that can be captured as part of a col
   </Malware_Subjects>
  
   <Relationships>
-    <Relationship source_id="malware-subject-1" target_id="collection-1">
+    <Relationship id="relationship-1" source_id="malware-subject-1" target_id="collection-1">
       <Type>belongs to</Type>
     </Relationship>
   </Relationships>
