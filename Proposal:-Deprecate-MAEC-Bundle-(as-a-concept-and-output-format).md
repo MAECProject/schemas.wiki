@@ -168,6 +168,7 @@ The following represents an example of the same Malware Subject as above, assumi
     </cybox:Properties>
   </maecPackage:Object> 
 </maecPackage:Objects>
+
 <maecPackage:Malware_Subject id="maec-test-sub-1">
   <maecPackage:Instance_Object object_id="maec-tst-obj-1"/>
 
@@ -194,7 +195,7 @@ The following represents an example of the same Malware Subject as above, assumi
 
   <maecCore:Actions>
     <maecCore:Action id="maec-tst-act-1" name="create registry key value">
-      <maecCore:Associated_Object id="maec-tst-obj-2"/>
+      <maecCore:Associated_Object_Reference object_idref="maec-tst-obj-2"/>
     </maecCore:Action>
   </maecCore:Actions>
 </maecPackage:Malware_Subject>
