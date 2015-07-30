@@ -171,20 +171,21 @@ The following represents an example of the same Malware Subject as above, assumi
   </maecPackage:Object> 
 </maecPackage:Objects>
 
-<maecPackage:Malware_Subject id="maec-test-sub-1">
-  <maecPackage:Instance_Object object_id="maec-tst-obj-1"/>
+<maecPackage:Malware_Subjects>
+  <maecPackage:Malware_Subject id="maec-test-sub-1">
+    <maecPackage:Instance_Object object_idref="maec-tst-obj-1"/>
 
-  <maecPackage:Analysis id="maec-tst-ana-1" method="static" type="in-depth">
-    <maecPackage:Discovered_Entities>
-      <maecPackage:Entity_Reference entity_idref="maec-tst-cpb-1"/>
-      <maecPackage:Entity_Reference entity_idref="maec-tst-bhv-1"/>
-      <maecPackage:Entity_Reference entity_idref="maec-tst-act-1"/>  
-    </maecPackage:Discovered_Entities>
-  </maecPackage:Analysis>
+    <maecPackage:Analysis id="maec-tst-ana-1" method="static" type="in-depth">
+      <maecPackage:Discovered_Entities>
+        <maecPackage:Entity_Reference entity_idref="maec-tst-cpb-1"/>
+        <maecPackage:Entity_Reference entity_idref="maec-tst-bhv-1"/>
+        <maecPackage:Entity_Reference entity_idref="maec-tst-act-1"/>  
+      </maecPackage:Discovered_Entities>
+    </maecPackage:Analysis>
 
-  <maecCore:Capabilities>
-    <maecCore:Capability id="maec-tst-cpb-1" name="persistence"/>
-  </maecCore:Capabilities>
+    <maecCore:Capabilities>
+      <maecCore:Capability id="maec-tst-cpb-1" name="persistence"/>
+    </maecCore:Capabilities>
 
   <maecCore:Behaviors>
     <maecCore:Behavior id="maec-tst-bhv-1">
@@ -195,12 +196,13 @@ The following represents an example of the same Malware Subject as above, assumi
     </maecCore:Behavior>
   </maecCore:Behaviors>
 
-  <maecCore:Actions>
-    <maecCore:Action id="maec-tst-act-1" name="create registry key value">
-      <maecCore:Associated_Object_Reference object_idref="maec-tst-obj-2"/>
-    </maecCore:Action>
-  </maecCore:Actions>
-</maecPackage:Malware_Subject>
+    <maecCore:Actions>
+      <maecCore:Action id="maec-tst-act-1" name="create registry key value">
+        <maecCore:Associated_Object_Reference object_idref="maec-tst-obj-2"/>
+      </maecCore:Action>
+    </maecCore:Actions>
+  </maecPackage:Malware_Subject>
+</maecPackage:Malware_Subjects>
 ```
 
 #### Impact
