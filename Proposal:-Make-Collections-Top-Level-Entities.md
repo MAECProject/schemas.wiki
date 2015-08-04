@@ -53,8 +53,8 @@ A new enumeration of possible entity types that can be captured as part of a col
     <Collection id="collection-1" entity_type="actions">
       <Name>Network Actions</Name>
       <Entity_Reference entity_idref="action-1"/>
-      <Entity_Reference entity_idref="action-1"/>
-      <Entity_Reference entity_idref="action-1"/>
+      <Entity_Reference entity_idref="action-2"/>
+      <Entity_Reference entity_idref="action-3"/>
     </Collection>
   </Collections>
   
