@@ -69,8 +69,8 @@ This example assumes that all related proposals will be implemented.
 ```xml
 <MAEC_Package>
   <Collections>
-    <Collection id="collection-1" entity_type="actions">
-      <Name>Network Actions</Name>
+    <Collection id="collection-1" type="network entities" maec_entity_type="actions">
+      <Name>Test collection of network actions</Name>
       <Entity_Reference entity_idref="action-1"/>
       <Entity_Reference entity_idref="action-2"/>
       <Entity_Reference entity_idref="action-3"/>
@@ -100,6 +100,7 @@ This change will not be backward compatible and is one of several revisions plan
 1. Should Collections be able to capture any set of related entities?
 1. Is the `CollectionType` schema type reasonably defined?
 1. Is the `maec_entity_type` field useful and necessary?
+1. Do the values in the `CollectionTypeEnum` make sense? Are there any values that are missing and should be added?
 1. Should Relationships be used to associate Collections with Malware Subjects?
 1. Are there alternative solutions to making Collections more meaningful and easier to use?
-1. Do the values in the `CollectionTypeEnum` make sense? Are there any values that are missing and should be added?
+
