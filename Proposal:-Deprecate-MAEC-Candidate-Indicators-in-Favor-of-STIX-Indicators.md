@@ -8,8 +8,8 @@ Between MAEC and STIX, there currently exist two separate structures for Indicat
 
 #### Related Proposals
 This proposal is related to the following proposed change to the schema:
-https://github.com/MAECProject/schemas/wiki/Proposal:-Make-Collections-Top-Level-Entities
-https://github.com/MAECProject/schemas/wiki/Proposal:-Deprecate-MAEC-Bundle-(as-a-concept-and-output-format)
+* https://github.com/MAECProject/schemas/wiki/Proposal:-Make-Collections-Top-Level-Entities
+* https://github.com/MAECProject/schemas/wiki/Proposal:-Deprecate-MAEC-Bundle-(as-a-concept-and-output-format)
 
 #### Proposal
 Rather than defining MAEC Candidate Indicators, we propose having the ability to populate STIX TTPs directly with information on Actions and Behaviors. Note that this will require modification to STIX TTPs so that they allow references to MAEC-derived malware data (i.e., Actions and Behaviors).
@@ -18,7 +18,7 @@ Indicator patterns for malware artifacts (e.g., files and registry keys) would b
 
 ***
 
-To continue to allow MAEC users to tag data as a potential indicator, without needing a full Indicator structure, a MAEC Collection could be used. The Name of the Collection could be used to specify that it contains potential indicators.
+To continue to allow MAEC users to tag data as a potential indicator, without needing a full Indicator structure, a MAEC Collection could be used. The `type` field on the Collection can be used as a standard mechanism for specifying that it contains potential indicators.
 
 ***
 
@@ -34,8 +34,7 @@ Accordingly, the following types in the MAEC Core (formerly MAEC Bundle) schema 
 #### Example
 
 ```xml
-<Collection id="collection-1" entity_type="various">
-  <Name>Example Potential Indicator Collection</Name> 
+<Collection id="collection-1" type="potential indicators" maec_entity_type="various">
   <Entity_Reference entity_id="action-1"/>
   <Entity_Reference entity_id="action-2"/>
   <Entity_Reference entity_id="behavior-1"/>
