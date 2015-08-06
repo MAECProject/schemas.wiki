@@ -26,7 +26,8 @@ A new `CollectionType` schema type would be defined in the MAEC Package schema w
 |Field|Type|Multiplicity|Description|
 |----|----|----|----|
 |@id|`xs:QName`|1|The id field specifies a unique identifier for the Collection.|
-|@entity_type|`maecVocabs:CollectionEntityTypeEnum`|0-1|The entity_type field specifies the type of MAEC entity that is captured in the Collection, via the CollectionEntityTypeEnum. Example types would be 'objects' or 'various'.|
+|@type|`maecVocabs:CollectionTypeEnum`|0-1|The type field specifies the nature of the contents of the Collection, via the CollectionTypeEnum.|
+|@maec_entity_type|`maecVocabs:CollectionEntityTypeEnum`|0-1|The maec_entity_type field specifies the type of MAEC entity that is captured in the Collection, via the CollectionEntityTypeEnum. Example types would be 'objects' or 'various'.|
 |Name|`xs:string`|0-1|The Name field specifies the name of the Collection.|
 |Entity_Reference|`maecCore:EntityReferenceType`|0-*|The Entity_Reference field references an existing MAEC entity that is captured in the Collection, via its ID.|
 
@@ -34,7 +35,23 @@ There may be cases where a Collection must be associated with a particular Malwa
 
 ***
 
-A new enumeration of possible entity types that can be captured as part of a collection, the `CollectionEntityTypeEnum`, would be created with the following values:
+A new enumeration of possible Collection types, the `CollectionTypeEnum`, would be created with the following values:
+
+|Value|Description|
+|----|----|
+|file system entities|The 'file system entities' value specifies that the Collection contains ONLY file system related entities; for example, this could include MAEC Actions that operate on files and/or CybOX File Objects.|
+|network entities|The 'network entities' value specifies that the Collection contains ONLY network related entities; for example, this could include MAEC Actions that operate on sockets and/or CybOX Address Objects.|
+|process entities|The 'process entities' value specifies that the Collection contains ONLY operating system process related entities; for example, this could include MAEC Actions that operate on processes and/or CybOX Process Objects.|
+|memory entities|The 'process entities' value specifies that the Collection contains ONLY memory related entities; for example, this could include MAEC Actions that operate on system memory and/or CybOX Memory Objects.|
+|ipc entities|The 'ipc entities' value specifies that the Collection contains ONLY interprocess-communication related entities; for example, this could include MAEC Actions that operate on mutexes and/or CybOX Mutex Objects.|
+|device entities|The 'device entities' value specifies that the Collection contains ONLY system device related entities; for example, this could include MAEC Actions that operate on disks and/or CybOX Disk Objects.|
+|registry entities|The 'registry entities' value specifies that the Collection contains ONLY Windows registry related entities; for example, this could include MAEC Actions that operate on registry keys and/or CybOX Windows Registry Key Objects.|
+|service entities|The 'service entities' value specifies that the Collection contains ONLY Windows service related entities; for example, this could include MAEC Actions that operate on services and/or CybOX Windows Service Objects.|
+|potential indicators|The 'potential indicators' value specifies that the Collection contains entities that could serve as potential indicators for a malware instance; for example, this could include specific CybOX File Objects that are created by the malware instance on a host system.|
+
+***
+
+A new enumeration of possible MAEC entity types that can be captured as part of a collection, the `CollectionEntityTypeEnum`, would be created with the following values:
 
 |Value|Description|
 |----|----|
@@ -82,6 +99,7 @@ This change will not be backward compatible and is one of several revisions plan
 1. Should Collections be top-level entities?
 1. Should Collections be able to capture any set of related entities?
 1. Is the `CollectionType` schema type reasonably defined?
-1. Is the `entity_type` field useful and necessary?
+1. Is the `maec_entity_type` field useful and necessary?
 1. Should Relationships be used to associate Collections with Malware Subjects?
 1. Are there alternative solutions to making Collections more meaningful and easier to use?
+1. Do the values in the `CollectionTypeEnum` make sense? Are there any values that are missing and should be added?
