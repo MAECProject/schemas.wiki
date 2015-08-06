@@ -47,6 +47,8 @@ A new enumeration of possible entity types that can be captured as part of a col
 
 #### Example 
 
+This example assumes that all related proposals will be implemented.
+
 ```xml
 <MAEC_Package>
   <Collections>
