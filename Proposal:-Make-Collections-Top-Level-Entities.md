@@ -40,7 +40,7 @@ There may be cases where a Collection must be associated with a particular Malwa
 
 ***
 
-A new enumeration of possible Collection types, the `CollectionAssociationTypeEnum`, would be created with the values below. It includes enumeration values associated with the existing `GroupingRelationshipTypeVocab`, where some values have been generalized to apply to any entity, not just Malware Subjects. The `GroupingRelationshipTypeVocab` and its corresponding enumeration would be deprecated.
+A new enumeration of possible Collection association types, the `CollectionAssociationTypeEnum`, would be created with the values below. It includes enumeration values associated with the existing `GroupingRelationshipTypeVocab`, where some values have been generalized to apply to any entity, not just Malware Subjects. The `GroupingRelationshipTypeVocab` and its corresponding enumeration would be deprecated.
 
 |Value|Description|
 |----|----|
