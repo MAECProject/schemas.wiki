@@ -67,9 +67,9 @@ A new 'Relationships' field, for capturing all relationships in a MAEC document,
 
 With Relationships defined as top level entities, the following existing fields would be deprecated:
 
-* `Relationships` in the `maecBundle:BehaviorType`
-* `Relationship` in the `maecBundle:CapabilityType`
-* `Relationships` in the `maecPackage:MalwareSubjectType`
+* 'Relationships' in the `maecBundle:BehaviorType`
+* 'Relationship' in the `maecBundle:CapabilityType`
+* 'Relationships' in the `maecPackage:MalwareSubjectType`
 
 Furthermore, the following existing vocabularies pertaining to relationships will remain unchanged:
 
