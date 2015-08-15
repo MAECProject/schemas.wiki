@@ -45,7 +45,7 @@ A new `RelationshipType` schema type would be defined in the MAEC Package schema
 
 ***
 
-Note that `maecPackage:EntityReferenceType` is defined in https://github.com/MAECProject/schemas/wiki/Proposal:-Deprecate-MAEC-Bundle-(as-a-concept-and-output-format)
+Note that `maecPackage:EntityReferenceType` is defined in the <a href="https://github.com/MAECProject/schemas/wiki/Proposal:-Deprecate-MAEC-Bundle-(as-a-concept-and-output-format)">MAEC Bundle Deprecation proposal</a>.
 
 ***
 
