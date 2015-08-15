@@ -40,6 +40,21 @@ There may be cases where a Collection must be associated with a particular Malwa
 
 ***
 
+A new enumeration of possible MAEC entity types that can be captured as part of a collection, the `CollectionEntityTypeEnum`, would be created with the following values:
+
+|Value|Description|
+|----|----|
+|malware subjects|The 'malware subjects' value specifies that the collection contains ONLY MAEC Malware Subjects.|
+|actions|The 'actions' value specifies that the collection contains ONLY MAEC Malware Actions.|
+|objects|The 'objects' value specifies that the collection contains ONLY CybOX Objects.|
+|behaviors|The 'behaviors' value specifies that the collection contains ONLY MAEC Behaviors.|
+|capabilities|The 'capabilities' value specifies that the collection contains ONLY MAEC Capabilities.|
+|tools|The 'tools' value specifies that the collection contains ONLY MAEC Tools.|
+|process trees|The 'process trees' value specifies that the collection contains ONLY MAEC Process Trees.|
+|various|The 'various' value specifies that the collection contains various types of entities, such as Malware Actions AND CybOX Objects, for example.|
+
+***
+
 A new enumeration of possible Collection association types, the `CollectionAssociationTypeEnum`, would be created with the values below. It includes enumeration values associated with the existing `GroupingRelationshipTypeVocab`, where some values have been generalized to apply to any entity, not just Malware Subjects. The `GroupingRelationshipTypeVocab` and its corresponding enumeration would be deprecated.
 
 |Value|Description|
@@ -58,21 +73,6 @@ A new enumeration of possible Collection association types, the `CollectionAssoc
 |observed together|The 'observed together' value specifies that the Collection contains entities that were abstractly observed together.|
 |part of intrusion set|The 'part of intrusion set' value specifies that the Collection contains Malware Subjects that were found as part of the same malware intrusion set.|
 |same malware toolkit|The 'same malware toolkit' value specifies that the Collection contains Malware Subjects that were created using the same malware toolkit, independent of toolkit version.|
-
-***
-
-A new enumeration of possible MAEC entity types that can be captured as part of a collection, the `CollectionEntityTypeEnum`, would be created with the following values:
-
-|Value|Description|
-|----|----|
-|malware subjects|The 'malware subjects' value specifies that the collection contains ONLY MAEC Malware Subjects.|
-|actions|The 'actions' value specifies that the collection contains ONLY MAEC Malware Actions.|
-|objects|The 'objects' value specifies that the collection contains ONLY CybOX Objects.|
-|behaviors|The 'behaviors' value specifies that the collection contains ONLY MAEC Behaviors.|
-|capabilities|The 'capabilities' value specifies that the collection contains ONLY MAEC Capabilities.|
-|tools|The 'tools' value specifies that the collection contains ONLY MAEC Tools.|
-|process trees|The 'process trees' value specifies that the collection contains ONLY MAEC Process Trees.|
-|various|The 'various' value specifies that the collection contains various types of entities, such as Malware Actions AND CybOX Objects, for example.|
 
 ***
 
@@ -123,7 +123,7 @@ This change will not be backward compatible and is one of several revisions plan
 1. Is the `CollectionType` schema type reasonably defined?
 1. Is the 'maec_entity_type' field useful and necessary?
 1. Is the 'association_type' field aptly named and useful?
-1. Do the values in the `CollectionTypeEnum` make sense? Are there any values that are missing and should be added?
+1. Do the values in the `CollectionAssociationTypeEnum` make sense? Are there any values that are missing and should be added?
 1. What other fields should be added to `AssociationMetaDataType`?
 1. Should Relationships be used to associate Collections with Malware Subjects?
 1. Are there alternative solutions to making Collections more meaningful and easier to use?
