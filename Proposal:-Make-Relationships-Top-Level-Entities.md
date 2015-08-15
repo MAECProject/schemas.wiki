@@ -78,7 +78,7 @@ Furthermore, the following existing vocabularies pertaining to relationships wil
 
 ***
 
-In addition, a new 'GeneralRelationshipTypeEnum' enumeration and corresponding vocabulary type, `GeneralRelationshipTypeVocab`, would be added to the MAEC Default vocabularies schema along with the corresponding `GeneralRelationshipTypeEnum` enumeration:
+In addition, a new `GeneralRelationshipTypeVocab` vocabulary would be added to the MAEC Default vocabularies schema along with the corresponding `GeneralRelationshipTypeEnum` enumeration:
 
 |Value|Description|
 |----|----|
