@@ -1,4 +1,4 @@
-Status:  **Closed**  
+Status:  **CLOSED**  
 Focus: **Refactoring for simplicity and ease of use**
 
 Comments close on **August 20th, 2015**
