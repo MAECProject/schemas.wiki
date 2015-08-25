@@ -1,7 +1,7 @@
-Given the current slate of (extensive) proposals around changes in MAEC v5.0, it may be difficult to grasp what the full proposed set of changes entails, especially in comparison to previous versions of MAEC. As such, this document is intended to provide an overview of these changes, based on their rationale for being included. 
+Given the current slate of (extensive) proposals around changes in MAEC 5.0, it may be difficult to grasp what the full proposed set of changes entails, especially in comparison to previous versions of MAEC. As such, this document is intended to provide an overview of these changes, based on their rationale for being included. 
 
 ### Rationale: Simplification & Reduction of Complexity
-The vast majority of major, non backwards compatible changes in MAEC v5.0 revolve around simplifying the data model for both content producers and consumers. Highlighted below are the most critical changes in this regard.
+The vast majority of major, non backwards compatible changes in MAEC 5.0 revolve around simplifying the data model for both content producers and consumers. Highlighted below are the most critical changes in this regard.
 
 #### MAEC Bundle & Container Deprecation
 The MAEC Bundle is a separate MAEC output format for malware data that was largely an artifact of early versions of MAEC. With the addition of the MAEC Package and Malware Subject constructs, it has been rendered unnecessary. Accordingly, the MAEC Container was added to support potential use cases around MAEC Package management, but has not been widely used. Thus, deprecating both the MAEC Bundle and MAEC Container allows us to simplify the data model (including removing unnecessary layers of abstraction) and focus on supporting only a single output format, the MAEC Package.
@@ -40,3 +40,9 @@ Previous versions of MAEC had a relatively roundabout way of capturing static ma
 #### Ability to Capture AV Classifications for ANY CybOX Object
 MAEC 3.x and 4.x supported the capture of AV classifications only on a Malware Subject, which meant that they could not captured on other CybOX Objects defined in a MAEC document. Having the flexibility to capture an AV classification for any CybOX Object is useful for a number of applications, including the triage of files that may be suspicious but not known with some certainty to be malware (and thus Malware Subjects). Thus, we propose deprecating the existing AV classification implementation in favor of a CybOX Object centered approach, via its respective `Domain_Specific_Object_Attributes` field.
  
+### Example
+Illustrating the nature of these changes is best done through an example, so below we'll show what an existing MAEC Package looked like (as of MAEC 4.1), and same MAEC Package with the changes that we've proposed for MAEC 5.0.
+
+#### Before - MAEC 4.1
+
+#### After - MAEC 5.0
