@@ -6,7 +6,10 @@ The vast majority of major, non backwards compatible changes in MAEC 5.0 revolve
 #### MAEC Bundle & Container Deprecation
 The MAEC Bundle is a separate MAEC output format for malware data that was largely an artifact of early versions of MAEC. With the addition of the MAEC Package and Malware Subject constructs, it has been rendered unnecessary. Accordingly, the MAEC Container was added to support potential use cases around MAEC Package management, but has not been widely used. Thus, deprecating both the MAEC Bundle and MAEC Container allows us to simplify the data model (including removing unnecessary layers of abstraction) and focus on supporting only a single output format, the MAEC Package.
 
-##### 
+##### Related Proposals
+
+* [Proposal: Deprecate MAEC Bundle (as a concept and output format)](https://github.com/MAECProject/schemas/wiki/Proposal:-Deprecate-MAEC-Bundle-(as-a-concept-and-output-format))
+* [Proposal: Deprecate MAEC Container](https://github.com/MAECProject/schemas/wiki/Proposal:-Deprecate-MAEC-Container)
 
 #### Top-level Relationships
 Relationships in previous versions of MAEC were defined on their respective entity (e.g., a Malware Subject), making them awkward to construct and parse. MAEC 5.0 proposes to fix this by making one-to-one relationships distinct objects that can be defined at the top level of a MAEC document. This simplifies their construction and use, as both target and source IDs are captured in one place, and also makes them more flexible as it permits relating any identifiable MAEC entities with a single object (instead of needing a special relationship construct for each type of MAEC entity as before).
