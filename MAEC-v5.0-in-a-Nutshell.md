@@ -58,12 +58,27 @@ The remaining changes in MAEC 5.0 are around additions of new, useful features p
 #### Capture of Malware Instance/Family Names
 The ability to capture names (e.g., as reported by an AV tool) for a malware instance, including that of the malware family that it may belong to, can be a useful tool for the rapid identification and correlation of malware. Thus, we propose supporting this capture on the Malware Subject as one of changes in MAEC 5.0.
 
+##### Related Proposals
+
+* [Proposal: Add Ability to Capture Common Malware/Family Names](https://github.com/MAECProject/schemas/wiki/Proposal:-Add-Ability-to-Capture-Common-Malware-Family-Names)
+
 #### Discrete Capture of Static Malware Features
 Previous versions of MAEC had a relatively roundabout way of capturing static malware features via the MAEC Bundle. With the deprecation of the MAEC Bundle in 5.0 and the associated layers it removes, we can now directly support the capture of static malware features (represented as one or more CybOX Objects) that are associated with a Malware Subject.
 
+##### Related Proposals
+
+* [Proposal: Add Field to MalwareSubjectType to Capture Static Features]
+(https://github.com/MAECProject/schemas/wiki/Proposal:-Add-Field-to-MalwareSubjectType-to-Capture-Static-Features)
+
 #### Capture of AV Classifications for ANY CybOX Object
 MAEC 3.x and 4.x supported the capture of AV classifications only on a Malware Subject, which meant that they could not captured on other CybOX Objects defined in a MAEC document. Having the flexibility to capture an AV classification for any CybOX Object is useful for a number of applications, including the triage of files that may be suspicious but not known with some certainty to be malware (and thus composed as Malware Subjects). Thus, we propose deprecating the existing AV classification implementation in favor of a CybOX Object centered approach.
- 
+
+##### Related Proposals
+
+* [Proposal: Allow AV Classifications to be captured for any CybOX Object]
+(https://github.com/MAECProject/schemas/wiki/Proposal:-Allow-AV-Classifications-to-be-captured-for-any-CybOX-Object)
+
+
 ### Example
 Illustrating the nature of these changes is best done through an example, so below we show what an existing MAEC Package looked like (as of MAEC 4.1), and same MAEC Package incorporating the changes that we've proposed for MAEC 5.0.
 
