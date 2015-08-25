@@ -41,13 +41,12 @@ Previous versions of MAEC had a relatively roundabout way of capturing static ma
 MAEC 3.x and 4.x supported the capture of AV classifications only on a Malware Subject, which meant that they could not captured on other CybOX Objects defined in a MAEC document. Having the flexibility to capture an AV classification for any CybOX Object is useful for a number of applications, including the triage of files that may be suspicious but not known with some certainty to be malware (and thus Malware Subjects). Thus, we propose deprecating the existing AV classification implementation in favor of a CybOX Object centered approach, via its respective `Domain_Specific_Object_Attributes` field.
  
 ### Example
-Illustrating the nature of these changes is best done through an example, so below we'll show what an existing MAEC Package looked like (as of MAEC 4.1), and same MAEC Package with the changes that we've proposed for MAEC 5.0.
+Illustrating the nature of these changes is best done through an example, so below we show what an existing MAEC Package looked like (as of MAEC 4.1), and same MAEC Package incorporating the changes that we've proposed for MAEC 5.0.
 
 #### Before - MAEC 4.1
 
 ```xml
 <maecPackage:MAEC_Package id="maec-example-pkg-1" schema_version="2.1">
-
  <maecPackage:Malware_Subjects>
   <maecPackage:Malware_Subject id="maec-example-sub-1">
    <maecPackage:Malware_Instance_Object_Attributes>
