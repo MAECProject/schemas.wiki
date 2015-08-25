@@ -31,3 +31,7 @@ Malware Actions in previous versions of MAEC have been derived from their respec
 ### Rationale: New Feature Additions
 The remaining changes in MAEC 5.0 are around additions of new, useful features previously requested by the MAEC community or noted as candidates for inclusion by the MAEC team. 
 
+#### Ability to Capture Malware Instance/Family Names
+The ability to capture names (e.g., as reported by an AV tool) for a malware instance, including that of the malware family that it may belong to, can be a useful tool for the rapid identification and correlation of malware. Thus, we propose supporting this capture on the Malware Subject as one of changes in MAEC 5.0.
+
+ 
