@@ -46,9 +46,9 @@ Illustrating the nature of these changes is best done through an example, so bel
 #### Before - MAEC 4.1
 
 ```xml
-<maecPackage:MAEC_Package id="maec-example-pkg-1" schema_version="2.1">
+<maecPackage:MAEC_Package id="example:package-1" schema_version="2.1">
  <maecPackage:Malware_Subjects>
-  <maecPackage:Malware_Subject id="maec-example-sub-1">
+  <maecPackage:Malware_Subject id="example:malware_subject-1">
    <maecPackage:Malware_Instance_Object_Attributes>
      <cybox:Properties xsi:type="WinExecFileObj:WindowsExecutableFileObjectType">
       <FileObj:File_Name>dg003_improve_8080_V132.exe</FileObj:File_Name>
@@ -67,12 +67,12 @@ Illustrating the nature of these changes is best done through an example, so bel
    <maecPackage:Relationships>
     <maecPackage:Relationship>
      <maecPackage:Type xsi:type="maecVocabs:MalwareSubjectRelationshipTypeVocab-1.0">drops</maecPackage:Type>
-     <maecPackage:Malware_Subject_Reference malware_subject_idref="maec-example-sub-2"/>
+     <maecPackage:Malware_Subject_Reference malware_subject_idref="example:malware_subject-2"/>
     </maecPackage:Relationship>
    </maecPackage:Relationships>
   </maecPackage:Malware_Subject>
   
-  <maecPackage:Malware_Subject id="maec-example-sub-2">
+  <maecPackage:Malware_Subject id="example:malware_subject-2">
    <maecPackage:Malware_Instance_Object_Attributes>
     <cybox:Properties xsi:type="WinExecFileObj:WindowsExecutableFileObjectType">
      <FileObj:File_Name>msvcr.dll</FileObj:File_Name>
@@ -84,18 +84,18 @@ Illustrating the nature of these changes is best done through an example, so bel
    <maecPackage:Relationships>
     <maecPackage:Relationship>
      <maecPackage:Type xsi:type="maecVocabs:MalwareSubjectRelationshipTypeVocab-1.0">dropped by</maecPackage:Type>
-     <maecPackage:Malware_Subject_Reference malware_subject_idref="maec-example-sub-1"/>
+     <maecPackage:Malware_Subject_Reference malware_subject_idref="example:malware_subject-1"/>
     </maecPackage:Relationship>
     <maecPackage:Relationship>
      <maecPackage:Type xsi:type="maecVocabs:MalwareSubjectRelationshipTypeVocab-1.0">downloads</maecPackage:Type>
-     <maecPackage:Malware_Subject_Reference malware_subject_idref="maec-example-sub-3"/>
-     <maecPackage:Malware_Subject_Reference malware_subject_idref="maec-example-sub-4"/>
-     <maecPackage:Malware_Subject_Reference malware_subject_idref="maec-example-sub-5"/>
+     <maecPackage:Malware_Subject_Reference malware_subject_idref="example:malware_subject-3"/>
+     <maecPackage:Malware_Subject_Reference malware_subject_idref="example:malware_subject-4"/>
+     <maecPackage:Malware_Subject_Reference malware_subject_idref="example:malware_subject-5"/>
     </maecPackage:Relationship>
    </maecPackage:Relationships>
   </maecPackage:Malware_Subject>
   
-  <maecPackage:Malware_Subject id="maec-example-sub-3">
+  <maecPackage:Malware_Subject id="example:malware_subject-3">
    <maecPackage:Malware_Instance_Object_Attributes>
     <cybox:Properties xsi:type="WinExecFileObj:WindowsExecutableFileObjectType">
      <FileObj:File_Name>fvcwin32.exe</FileObj:File_Name>
@@ -104,12 +104,12 @@ Illustrating the nature of these changes is best done through an example, so bel
    <maecPackage:Relationships>
     <maecPackage:Relationship>
      <maecPackage:Type xsi:type="maecVocabs:MalwareSubjectRelationshipTypeVocab-1.0">downloaded by</maecPackage:Type>
-     <maecPackage:Malware_Subject_Reference malware_subject_idref="maec-example-sub-2"/>
+     <maecPackage:Malware_Subject_Reference malware_subject_idref="example:malware_subject-2"/>
     </maecPackage:Relationship>
    </maecPackage:Relationships>
   </maecPackage:Malware_Subject>
   
-  <maecPackage:Malware_Subject id="maec-example-sub-4">
+  <maecPackage:Malware_Subject id="example:malware_subject-4">
    <maecPackage:Malware_Instance_Object_Attributes>
     <cybox:Properties xsi:type="WinExecFileObj:WindowsExecutableFileObjectType">
      <FileObj:File_Name>acvcwin32.exe</FileObj:File_Name>
@@ -118,12 +118,12 @@ Illustrating the nature of these changes is best done through an example, so bel
    <maecPackage:Relationships>
     <maecPackage:Relationship>
      <maecPackage:Type xsi:type="maecVocabs:MalwareSubjectRelationshipTypeVocab-1.0">downloaded by</maecPackage:Type>
-     <maecPackage:Malware_Subject_Reference malware_subject_idref="maec-example-sub-2"/>
+     <maecPackage:Malware_Subject_Reference malware_subject_idref="example:malware_subject-2"/>
     </maecPackage:Relationship>
    </maecPackage:Relationships>
   </maecPackage:Malware_Subject>
   
-  <maecPackage:Malware_Subject id="maec-example-sub-5">
+  <maecPackage:Malware_Subject id="example:malware_subject-5">
    <maecPackage:Malware_Instance_Object_Attributes>
     <cybox:Properties xsi:type="WinExecFileObj:WindowsExecutableFileObjectType">
      <FileObj:File_Name>avcwin32.exe</FileObj:File_Name>
@@ -132,7 +132,7 @@ Illustrating the nature of these changes is best done through an example, so bel
    <maecPackage:Relationships>
     <maecPackage:Relationship>
      <maecPackage:Type xsi:type="maecVocabs:MalwareSubjectRelationshipTypeVocab-1.0">downloaded by</maecPackage:Type>
-     <maecPackage:Malware_Subject_Reference malware_subject_idref="maec-example-sub-2"/>
+     <maecPackage:Malware_Subject_Reference malware_subject_idref="example:malware_subject-2"/>
     </maecPackage:Relationship>
    </maecPackage:Relationships>
   </maecPackage:Malware_Subject>
@@ -147,7 +147,7 @@ Illustrating the nature of these changes is best done through an example, so bel
 ```
 #### After - MAEC 5.0
 ```xml
-<maecPackage:MAEC_Package schema_version="5.0">
+<maecPackage:MAEC_Package id="example:package-1" schema_version="5.0">
  <maecPackage:Objects>
   <cybox:Object id="example:object-1">
    <cybox:Properties xsi:type="WinExecFileObj:WindowsExecutableFileObjectType">
