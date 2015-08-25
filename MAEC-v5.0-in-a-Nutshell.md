@@ -45,4 +45,105 @@ Illustrating the nature of these changes is best done through an example, so bel
 
 #### Before - MAEC 4.1
 
+```xml
+<maecPackage:MAEC_Package id="maec-example-pkg-1" schema_version="2.1">
+
+ <maecPackage:Malware_Subjects>
+  <maecPackage:Malware_Subject id="maec-example-sub-1">
+   <maecPackage:Malware_Instance_Object_Attributes>
+     <cybox:Properties xsi:type="WinExecFileObj:WindowsExecutableFileObjectType">
+      <FileObj:File_Name>dg003_improve_8080_V132.exe</FileObj:File_Name>
+      <FileObj:Size_In_Bytes>196608</FileObj:Size_In_Bytes>
+      <FileObj:Hashes>
+       <cyboxCommon:Hash>
+        <cyboxCommon:Type xsi:type="cyboxVocabs:HashNameVocab-1.0">MD5</cyboxCommon:Type>
+        <cyboxCommon:Simple_Hash_Value>4EC0027BEF4D7E1786A04D021FA8A67F</cyboxCommon:Simple_Hash_Value>
+       </cyboxCommon:Hash>
+      </FileObj:Hashes>
+     </cybox:Properties>
+   </maecPackage:Malware_Instance_Object_Attributes>
+   
+   <maecPackage:Label xsi:type="maecVocabs:MalwareLabelVocab-1.0">dropper file</maecPackage:Label>
+   
+   <maecPackage:Relationships>
+    <maecPackage:Relationship>
+     <maecPackage:Type xsi:type="maecVocabs:MalwareSubjectRelationshipTypeVocab-1.0">drops</maecPackage:Type>
+     <maecPackage:Malware_Subject_Reference malware_subject_idref="maec-example-sub-2"/>
+    </maecPackage:Relationship>
+   </maecPackage:Relationships>
+  </maecPackage:Malware_Subject>
+  
+  <maecPackage:Malware_Subject id="maec-example-sub-2">
+   <maecPackage:Malware_Instance_Object_Attributes>
+    <cybox:Properties xsi:type="WinExecFileObj:WindowsExecutableFileObjectType">
+     <FileObj:File_Name>msvcr.dll</FileObj:File_Name>
+    </cybox:Properties>
+   </maecPackage:Malware_Instance_Object_Attributes>
+   
+   <maecPackage:Label xsi:type="maecVocabs:MalwareLabelVocab-1.0">downloader</maecPackage:Label>
+   
+   <maecPackage:Relationships>
+    <maecPackage:Relationship>
+     <maecPackage:Type xsi:type="maecVocabs:MalwareSubjectRelationshipTypeVocab-1.0">dropped by</maecPackage:Type>
+     <maecPackage:Malware_Subject_Reference malware_subject_idref="maec-example-sub-1"/>
+    </maecPackage:Relationship>
+    <maecPackage:Relationship>
+     <maecPackage:Type xsi:type="maecVocabs:MalwareSubjectRelationshipTypeVocab-1.0">downloads</maecPackage:Type>
+     <maecPackage:Malware_Subject_Reference malware_subject_idref="maec-example-sub-3"/>
+     <maecPackage:Malware_Subject_Reference malware_subject_idref="maec-example-sub-4"/>
+     <maecPackage:Malware_Subject_Reference malware_subject_idref="maec-example-sub-5"/>
+    </maecPackage:Relationship>
+   </maecPackage:Relationships>
+  </maecPackage:Malware_Subject>
+  
+  <maecPackage:Malware_Subject id="maec-example-sub-3">
+   <maecPackage:Malware_Instance_Object_Attributes>
+    <cybox:Properties xsi:type="WinExecFileObj:WindowsExecutableFileObjectType">
+     <FileObj:File_Name>fvcwin32.exe</FileObj:File_Name>
+    </cybox:Properties>
+   </maecPackage:Malware_Instance_Object_Attributes>
+   <maecPackage:Relationships>
+    <maecPackage:Relationship>
+     <maecPackage:Type xsi:type="maecVocabs:MalwareSubjectRelationshipTypeVocab-1.0">downloaded by</maecPackage:Type>
+     <maecPackage:Malware_Subject_Reference malware_subject_idref="maec-example-sub-2"/>
+    </maecPackage:Relationship>
+   </maecPackage:Relationships>
+  </maecPackage:Malware_Subject>
+  
+  <maecPackage:Malware_Subject id="maec-example-sub-4">
+   <maecPackage:Malware_Instance_Object_Attributes>
+    <cybox:Properties xsi:type="WinExecFileObj:WindowsExecutableFileObjectType">
+     <FileObj:File_Name>acvcwin32.exe</FileObj:File_Name>
+    </cybox:Properties>
+   </maecPackage:Malware_Instance_Object_Attributes>
+   <maecPackage:Relationships>
+    <maecPackage:Relationship>
+     <maecPackage:Type xsi:type="maecVocabs:MalwareSubjectRelationshipTypeVocab-1.0">downloaded by</maecPackage:Type>
+     <maecPackage:Malware_Subject_Reference malware_subject_idref="maec-example-sub-2"/>
+    </maecPackage:Relationship>
+   </maecPackage:Relationships>
+  </maecPackage:Malware_Subject>
+  
+  <maecPackage:Malware_Subject id="maec-example-sub-5">
+   <maecPackage:Malware_Instance_Object_Attributes>
+    <cybox:Properties xsi:type="WinExecFileObj:WindowsExecutableFileObjectType">
+     <FileObj:File_Name>avcwin32.exe</FileObj:File_Name>
+    </cybox:Properties>
+   </maecPackage:Malware_Instance_Object_Attributes>
+   <maecPackage:Relationships>
+    <maecPackage:Relationship>
+     <maecPackage:Type xsi:type="maecVocabs:MalwareSubjectRelationshipTypeVocab-1.0">downloaded by</maecPackage:Type>
+     <maecPackage:Malware_Subject_Reference malware_subject_idref="maec-example-sub-2"/>
+    </maecPackage:Relationship>
+   </maecPackage:Relationships>
+  </maecPackage:Malware_Subject>
+ </maecPackage:Malware_Subjects>
+ 
+ <maecPackage:Grouping_Relationships>
+  <maecPackage:Grouping_Relationship>
+   <maecPackage:Type xsi:type="maecVocabs:GroupingRelationshipTypeVocab-1.0">observed together</maecPackage:Type>
+  </maecPackage:Grouping_Relationship>
+ </maecPackage:Grouping_Relationships>
+</maecPackage:MAEC_Package>
+```
 #### After - MAEC 5.0
