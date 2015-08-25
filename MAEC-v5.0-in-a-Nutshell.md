@@ -101,6 +101,24 @@ Illustrating the nature of these changes is best done through an example, so bel
      <FileObj:File_Name>fvcwin32.exe</FileObj:File_Name>
     </cybox:Properties>
    </maecPackage:Malware_Instance_Object_Attributes>
+   <maecPackage:Findings_Bundles>
+    <maecPackage:Bundle id="example:bundle-1" defined_subject="False">
+     <maecBundle:Actions>
+      <maecBundle:Action id="example:action-1"  action_status="Success">
+       <cybox:Name xsi:type="maecVocabs:FileActionNameVocab-1.0">create file</cybox:Name>
+       <cybox:Associated_Objects>
+        <cybox:Associated_Object id="example:object-6">
+         <cybox:Properties xsi:type="WinExecFileObj:WindowsExecutableFileObjectType">
+          <FileObj:File_Name>system.dll</FileObj:File_Name>
+          <FileObj:Full_Path>C:\WINDOWS\Debug\Data</FileObj:Full_Path>
+         </cybox:Properties>
+         <cybox:Association_Type xsi:type="maecVocabs:ActionObjectAssociationTypeVocab-1.0">output</cybox:Association_Type>
+        </cybox:Associated_Object>
+       </cybox:Associated_Objects>
+      </maecBundle:Action>
+     </maecBundle:Actions>
+    </maecPackage:Bundle>
+   </maecPackage:Findings_Bundles>
    <maecPackage:Relationships>
     <maecPackage:Relationship>
      <maecPackage:Type xsi:type="maecVocabs:MalwareSubjectRelationshipTypeVocab-1.0">downloaded by</maecPackage:Type>
@@ -115,6 +133,24 @@ Illustrating the nature of these changes is best done through an example, so bel
      <FileObj:File_Name>acvcwin32.exe</FileObj:File_Name>
     </cybox:Properties>
    </maecPackage:Malware_Instance_Object_Attributes>
+   <maecPackage:Findings_Bundles>
+    <maecPackage:Bundle id="example:bundle-2" defined_subject="False">
+     <maecBundle:Actions>
+      <maecBundle:Action id="example:action-2" action_status="Success" >
+       <cybox:Name xsi:type="maecVocabs:RegistryActionNameVocab-1.0">create registry key</cybox:Name>
+       <cybox:Associated_Objects>
+        <cybox:Associated_Object id="example:object-7">
+         <cybox:Properties xsi:type="WinRegistryKeyObj:WindowsRegistryKeyObjectType">
+          <WinRegistryKeyObj:Key>.DEFAULT\Software\Microsoft\Windows\CurrentVersion\Explorer\{19127AD2-394B-70F5-C650-B97867BAA1F7}</WinRegistryKeyObj:Key>
+          <WinRegistryKeyObj:Hive>HKEY_USERS</WinRegistryKeyObj:Hive>
+         </cybox:Properties>
+         <cybox:Association_Type xsi:type="maecVocabs:ActionObjectAssociationTypeVocab-1.0">output</cybox:Association_Type>
+        </cybox:Associated_Object>
+       </cybox:Associated_Objects>
+      </maecBundle:Action>
+     </maecBundle:Actions>
+    </maecPackage:Bundle>
+   </maecPackage:Findings_Bundles>
    <maecPackage:Relationships>
     <maecPackage:Relationship>
      <maecPackage:Type xsi:type="maecVocabs:MalwareSubjectRelationshipTypeVocab-1.0">downloaded by</maecPackage:Type>
