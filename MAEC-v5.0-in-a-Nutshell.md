@@ -182,6 +182,14 @@ Illustrating the nature of these changes is best done through an example, so bel
 </maecPackage:MAEC_Package>
 ```
 #### After - MAEC 5.0
+
+The notional MAEC 5.0 example below demonstrates the following changes:
+
+* MAEC Bundle Deprecation
+* Top-level Relationships
+* Generalized Collections
+* Refactored Malware Actions
+
 ```xml
 <maecPackage:MAEC_Package id="example:package-1" schema_version="5.0">
  <maecPackage:Objects>
