@@ -147,3 +147,119 @@ Illustrating the nature of these changes is best done through an example, so bel
 </maecPackage:MAEC_Package>
 ```
 #### After - MAEC 5.0
+```xml
+<maecPackage:MAEC_Package schema_version="5.0">
+ <maecPackage:Objects>
+  <cybox:Object id="example:object-1">
+   <cybox:Properties xsi:type="WinExecFileObj:WindowsExecutableFileObjectType">
+    <FileObj:File_Name>dg003_improve_8080_V132.exe</FileObj:File_Name>
+    <FileObj:Size_In_Bytes>196608</FileObj:Size_In_Bytes>
+    <FileObj:Hashes>
+     <cyboxCommon:Hash>
+      <cyboxCommon:Type xsi:type="cyboxVocabs:HashNameVocab-1.0">MD5</cyboxCommon:Type>
+      <cyboxCommon:Simple_Hash_Value>4EC0027BEF4D7E1786A04D021FA8A67F</cyboxCommon:Simple_Hash_Value>
+     </cyboxCommon:Hash>
+    </FileObj:Hashes>
+   </cybox:Properties>
+  </cybox:Object>
+  <cybox:Object id="example:object-2">
+   <cybox:Properties xsi:type="WinExecFileObj:WindowsExecutableFileObjectType">
+    <FileObj:File_Name>msvcr.dll</FileObj:File_Name>
+   </cybox:Properties>
+  </cybox:Object>
+  <cybox:Object id="example:object-3">
+   <cybox:Properties xsi:type="WinExecFileObj:WindowsExecutableFileObjectType">
+    <FileObj:File_Name>fvcwin32.exe</FileObj:File_Name>
+   </cybox:Properties>
+  </cybox:Object>
+  <cybox:Object id="example:object-4">
+   <cybox:Properties xsi:type="WinExecFileObj:WindowsExecutableFileObjectType">
+    <FileObj:File_Name>acvcwin32.exe</FileObj:File_Name>
+   </cybox:Properties>  
+  </cybox:Object>
+  <cybox:Object id="example:object-5">
+   <cybox:Properties xsi:type="WinExecFileObj:WindowsExecutableFileObjectType">
+    <FileObj:File_Name>avcwin32.exe</FileObj:File_Name>
+   </cybox:Properties>
+  </cybox:Object>
+  <cybox:Object id="example:object-6">
+   <cybox:Properties xsi:type="WinExecFileObj:WindowsExecutableFileObjectType">
+    <FileObj:File_Name>system.dll</FileObj:File_Name>
+    <FileObj:Full_Path>C:\WINDOWS\Debug\Data</FileObj:Full_Path>
+   </cybox:Properties>
+  </cybox:Object>
+  <cybox:Object id="example:object-7">
+   <cybox:Properties xsi:type="WinRegistryKeyObj:WindowsRegistryKeyObjectType">
+    <WinRegistryKeyObj:Key>.DEFAULT\Software\Microsoft\Windows\CurrentVersion\Explorer\{19127AD2-394B-70F5-C650-B97867BAA1F7}</WinRegistryKeyObj:Key>
+    <WinRegistryKeyObj:Hive>HKEY_USERS</WinRegistryKeyObj:Hive>
+   </cybox:Properties>
+  </cybox:Object>
+ </maecPackage:Objects>
+ 
+ <maecPackage:Actions>
+  <maecPackage:Action id="example:action-1" action_status="success">
+   <maecCore:Name xsi:type="maecVocabs:FileActionNameVocab-1.1">create file</maecCore:Name>
+   <maecCore:Associated_Object_Reference object_idref="example:object-6" association_type="output"/>
+  </maecPackage:Action>
+  <maecPackage:Action id="example:action-2" action_status="success">
+   <maecCore:Name xsi:type="maecVocabs:RegistryActionNameVocab-1.0">create registry key</maecCore:Name>
+   <maecCore:Associated_Object_Reference object_idref="example:object-7" association_type="output"/>
+  </maecPackage:Action>
+ </maecPackage:Actions>
+ 
+ <maecPackage:Relationships>
+  <maecPackage:Relationship id="example:relationship-1" source_idref="example:malware_subject-1" target_idref="example:malware_subject-2">
+   <maecPackage:Type xsi:type="maecVocabs:MalwareSubjectRelationshipTypeVocab-1.0">drops</maecPackage:Type>
+  </maecPackage:Relationship>
+  <maecPackage:Relationship id="example:relationship-2" source_idref="example:malware_subject-2" target_idref="example:malware_subject-3">
+   <maecPackage:Type xsi:type="maecVocabs:MalwareSubjectRelationshipTypeVocab-1.0">downloads</maecPackage:Type>
+  </maecPackage:Relationship>
+  <maecPackage:Relationship id="example:relationship-3" source_idref="example:malware_subject-2" target_idref="example:malware_subject-4">
+   <maecPackage:Type xsi:type="maecVocabs:MalwareSubjectRelationshipTypeVocab-1.0">downloads</maecPackage:Type>
+  </maecPackage:Relationship>
+  <maecPackage:Relationship id="example:relationship-4" source_idref="example:malware_subject-2" target_idref="example:malware_subject-5">
+   <maecPackage:Type xsi:type="maecVocabs:MalwareSubjectRelationshipTypeVocab-1.0">downloads</maecPackage:Type>
+  </maecPackage:Relationship>
+ </maecPackage:Relationships>
+ 
+ <maecPackage:Collections>
+  <maecPackage:Collection id="example:collection-1" maec_entity_type="malware subjects" association_type="observed together">
+   <maecPackage:Malware_Subject_Reference malware_subject_idref="example:malware_subject-1"/>
+   <maecPackage:Malware_Subject_Reference malware_subject_idref="example:malware_subject-2"/>
+   <maecPackage:Malware_Subject_Reference malware_subject_idref="example:malware_subject-3"/>
+   <maecPackage:Malware_Subject_Reference malware_subject_idref="example:malware_subject-4"/>
+   <maecPackage:Malware_Subject_Reference malware_subject_idref="example:malware_subject-5"/>
+  </maecPackage:Collection>
+ </maecPackage:Collections>
+ 
+ <maecPackage:Malware_Subjects>
+  <maecPackage:Malware_Subject id="example:malware_subject-1">
+   <maecPackage:Instance_Properties object_idref="example:object-1"/>
+   <maecPackage:Label xsi:type="maecVocabs:MalwareLabelVocab-1.0">dropper file</maecPackage:Label>
+ </maecPackage:Malware_Subject>
+  
+  <maecPackage:Malware_Subject id="example:malware_subject-2">
+   <maecPackage:Instance_Properties object_idref="example:object-2"/>
+   <maecPackage:Label xsi:type="maecVocabs:MalwareLabelVocab-1.0">downloader</maecPackage:Label>
+  </maecPackage:Malware_Subject>
+  
+  <maecPackage:Malware_Subject id="example:malware_subject-3">
+   <maecPackage:Instance_Properties object_idref="example:object-3"/>
+   <maecPackage:Actions>
+    <maecPackage:Action_Reference action_idref="example:action-1"/>
+   </maecPackage:Actions>
+  </maecPackage:Malware_Subject>
+  
+  <maecPackage:Malware_Subject id="example:malware_subject-4">
+   <maecPackage:Instance_Properties object_idref="example:object-4"/>
+   <maecPackage:Actions>
+    <maecPackage:Action_Reference action_idref="example:action-2"/>
+   </maecPackage:Actions>
+  </maecPackage:Malware_Subject>
+  
+  <maecPackage:Malware_Subject id="example:malware_subject-5">
+   <maecPackage:Instance_Properties object_idref="example:object-5"/>
+  </maecPackage:Malware_Subject>
+ </maecPackage:Malware_Subjects>
+</maecPackage:MAEC_Package>
+```
