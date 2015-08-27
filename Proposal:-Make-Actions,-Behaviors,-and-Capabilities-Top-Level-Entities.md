@@ -94,9 +94,9 @@ This example assumes that all related proposals will be implemented.
             
       <Analysis id="maec-tst-ana-1" method="static" type="in-depth">
         <Discovered_Entities>
-          <Entity_Reference entity_idref="maec-tst-cpb-1"/>
-          <Entity_Reference entity_idref="maec-tst-bhv-1"/>
-          <Entity_Reference entity_idref="maec-tst-act-1"/>  
+          <Capability_Reference capability_idref="maec-tst-cpb-1"/>
+          <Behavior_Reference behavior_idref="maec-tst-bhv-1"/>
+          <Action_Reference action_idref="maec-tst-act-1"/>  
         </Discovered_Entities>
       </Analysis>
             
