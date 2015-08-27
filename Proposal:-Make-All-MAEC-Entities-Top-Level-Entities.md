@@ -51,12 +51,12 @@ This example assumes that all related proposals will be implemented.
 <MAEC_Package>
   <Objects>
     <Object id="maec-tst-obj-1">
-      <Properties>
+      <Properties type=FileObjectType>
         <File_Name>qwerty.exe</File_Name>
       </Properties>
     </Object>
     <Object id="maec-tst-obj-2">
-      <Properties>
+      <Properties type=RegistryKeyObjectType>
         <Key>SOFTWARE\Microsoft\Windows\CurrentVersion\Run</Key>
         <Hive>HKEY_LOCAL_MACHINE</Hive>
         <Values>
@@ -121,5 +121,5 @@ This change will not be backward compatible and is one of several revisions plan
 
 #### Requested Feedback
 
-1. Should Actions, Behaviors, and Capabilities be top-level entities?
+1. Should Actions, Behaviors, and Capabilities be captured as top-level entities?
 
