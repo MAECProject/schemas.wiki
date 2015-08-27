@@ -1,5 +1,5 @@
-**Status**: OPEN
-**Comment Period Closes**: 2015  
+**Status**: OPEN  
+**Comment Period Closes**: September XXXX, 2015  
 **Affects Backwards Compatibility**: Yes   
 **Relevant Issues**: None
 
@@ -38,7 +38,7 @@ This change will require three new fields in the `PackageType` of the MAEC Packa
 
 ***
 
-As outlined in <a href=> the MAEC Bundle will be renamed to "MAEC Core" and will include the following name changes:
+As outlined in <a href="https://github.com/MAECProject/schemas/wiki/Proposal:-Deprecate-MAEC-Bundle-(as-a-concept-and-output-format)">MAEC Bundle Deprecation proposal</a>, the MAEC Bundle will be renamed to "MAEC Core" and will include the following name changes:
 * `maecBundle:ActionListType` will be renamed `maecCore:ActionListType`
 * `maecBundle:BehaviorListType` will be renamed `maecCore:BehaviorListType`
 * `maecBundle:CapabilityListType` will be renamed `maecCore:CapabilityListType`
@@ -49,26 +49,70 @@ This example assumes that all related proposals will be implemented.
 
 ```xml
 <MAEC_Package>
-  <Collections>
-    <Collection id="collection-1" association_type="network entities" maec_entity_type="actions">
-      <Name>Test collection of network actions</Name>
-      <Entity_Reference entity_idref="action-1"/>
-      <Entity_Reference entity_idref="action-2"/>
-      <Entity_Reference entity_idref="action-3"/>
-    </Collection>
-  </Collections>
-  
+  <Objects>
+    <Object id="maec-tst-obj-1">
+      <Properties>
+        <File_Name>qwerty.exe</File_Name>
+      </Properties>
+    </Object>
+    <Object id="maec-tst-obj-2">
+      <Properties>
+        <Key>SOFTWARE\Microsoft\Windows\CurrentVersion\Run</Key>
+        <Hive>HKEY_LOCAL_MACHINE</Hive>
+        <Values>
+          <Value>
+            <Name>MSInfo</Name>
+            <Data>%Windir%\AVBgle.exe</Data>
+          </Value>
+        </Values>
+      </Properties>
+    </Object> 
+  </Objects>
+    
+  <Capabilities>
+    <Capability id="maec-tst-cpb-1" name="persistence"/>
+  </Capabilities>
+    
+  <Behaviors>
+    <Behavior id="maec-tst-bhv-1">
+      <Description>System Reboot Persistence via Registry Startup</maecCore:Description>
+      <Action_Composition>
+        <Action_Reference action_id="maec-tst-act-1"/>
+      </Action_Composition>
+    </Behavior>
+  </Behaviors>
+    
+  <Actions>
+    <Action id="maec-tst-act-1" name="create registry key value">
+      <Associated_Object_Reference object_idref="maec-tst-obj-2"/>
+    </Action>
+  </Actions>
+    
   <Malware_Subjects>
-    <Malware_Subject id="malware-subject-1">
-     ...
+    <Malware_Subject id="maec-test-sub-1">
+      <Instance_Object object_idref="maec-tst-obj-1"/>
+            
+      <Analysis id="maec-tst-ana-1" method="static" type="in-depth">
+        <Discovered_Entities>
+          <Entity_Reference entity_idref="maec-tst-cpb-1"/>
+          <Entity_Reference entity_idref="maec-tst-bhv-1"/>
+          <Entity_Reference entity_idref="maec-tst-act-1"/>  
+        </:Discovered_Entities>
+      </Analysis>
+            
+      <Capabilities>
+        <Capability_Reference capability_idref="maec-tst-cpb-1"/>
+      </Capabilities>
+            
+      <Behaviors>
+        <Behavior_Reference behavior_idref="maec-tst-bhv-1"/>
+      </Behaviors>
+            
+      <Actions>
+        <Action_Reference action_idref="maec-tst-act-1">
+      </Actions>
     </Malware_Subject>
   </Malware_Subjects>
- 
-  <Relationships>
-    <Relationship id="relationship-1" source_id="collection-1" target_id="malware-subject-1">
-      <Type>belongs to</Type>
-    </Relationship>
-  </Relationships>
 </MAEC_Package>
 ```
 
@@ -78,5 +122,4 @@ This change will not be backward compatible and is one of several revisions plan
 #### Requested Feedback
 
 1. Should Actions, Behaviors, and Capabilities be top-level entities?
-1. Are there alternative solutions to making these entities easier to use?
 
