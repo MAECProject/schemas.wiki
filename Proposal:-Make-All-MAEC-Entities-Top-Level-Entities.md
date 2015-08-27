@@ -4,7 +4,7 @@
 **Relevant Issues**: None
 
 #### Background Information
-Currently, MAEC allows Actions, Behaviors, and Capabilities to be used in two distinct ways in a MAEC document: they can be defined inline, or they can be used to reference another entity (of the same type) via the idref field. While this offers a great deal of flexibility for producers of MAEC content, it also leads to inconsistencies by having both inlined and referenced entities. Therefore, to simplify how entities are captured and represented in MAEC, we propose making Actions, Behaviors, and Capabilities top-level entities - that is, they would only be allowed to be defined in a single location and would have to be referenced for all other uses.   
+Currently, MAEC allows Actions, Behaviors, and Capabilities to be used in two distinct ways in a MAEC document: they can be defined inline, or they can be used to reference another entity (of the same type) via the idref field. While this offers a great deal of flexibility for producers of MAEC content, it also leads to inconsistencies by resulting in both inlined and referenced entities. Therefore, to simplify how entities are captured and represented in MAEC, we propose making Actions, Behaviors, and Capabilities top-level entities - that is, they would only be allowed to be defined in a single location and would have to be referenced for all other uses.   
 
 Note that as indicated in the Related Proposals section below, we previously proposed that Collections, Relationships, Objects, and Tools also be top-level entities in MAEC 5.0. 
 
@@ -18,13 +18,13 @@ This proposal is related to the following proposed changes to the schema:
 
 #### Proposal
 
-The core of this proposal revolves around using top-level entity lists in the MAEC Package to define Actions, Behaviors, and Capabilities and then replacing all other uses of Actions, Behaviors, and Capabilities with references to those entities. This will enable more efficient re-use of MAEC entities (e.g., if two or more Malware Subjects have the same Capability, the Capability can be defined once and referenced by both Malware Subjects). Making these entities top-level will also: 
+The core of this proposal revolves around using top-level entity lists in the MAEC Package to define Actions, Behaviors, and Capabilities and then replacing all other uses of Actions, Behaviors, and Capabilities with references to the top-level entities. This will enable more efficient re-use of MAEC entities (e.g., if two or more Malware Subjects have the same Capability, the Capability can be defined once and referenced by both Malware Subjects). Making these entities top-level will also: 
 
 * Allow the arbitrary characterization and sharing of Actions, Behaviors, and Capabilities without having to associate them with a Malware Subject.
 * Eliminate any confusion as to when these entities should be defined inline or references.
 * Make make it easier to extract and manipulate these entities because they will all be in one location.
 
-We recognize that making Actions, Behaviors, and Capabilities top-level entities may make creating content more difficult for consumers because these entities will initially have to be referenced and then de-referenced; however, these potential issues can be handled effectively in an API.
+We recognize that making Actions, Behaviors, and Capabilities top-level entities may make creating content more difficult for consumers because these entities will initially have to be referenced and later will need to be de-referenced; however, these potential issues can be handled effectively in an API.
 
 ***
 
