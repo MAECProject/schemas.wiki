@@ -8,6 +8,7 @@ Currently, MAEC allows Actions, Behaviors, and Capabilities to be used in two di
 
 #### Related Proposals
 This proposal is related to the following proposed changes to the schema:
+* https://github.com/MAECProject/schemas/wiki/Proposal:-Deprecate-MAEC-Bundle-(as-a-concept-and-output-format)
 * https://github.com/MAECProject/schemas/wiki/Proposal:-Make-Collections-Top-Level-Entities
 * https://github.com/MAECProject/schemas/wiki/Proposal:-Make-Relationships-Top-Level-Entities
 * https://github.com/MAECProject/schemas/wiki/Proposal:-Make-CybOX-Objects-Top-Level-Entities
@@ -15,28 +16,21 @@ This proposal is related to the following proposed changes to the schema:
 
 #### Proposal
 
-The core of this proposal revolves around using top-level entity lists in the MAEC Package to define Actions, Behaviors, and Capabilities and the associated replacement of all other uses of Actions, Behaviors, and Capabilities with references to those entities. This will enable more efficient re-use of MAEC entities (e.g., if two or more Malware Subjects have the same Capability, the Capability can be defined once and referenced by both Malware Subjects). It will also allow arbitrary characterization and sharing of Capabilities, Behaviors, and Actions without having to associate them with a Malware Subject.
+The core of this proposal revolves around using top-level entity lists in the MAEC Package to define Actions, Behaviors, and Capabilities and the associated replacement of all other uses of Actions, Behaviors, and Capabilities with references to those entities. This will enable more efficient re-use of MAEC entities (e.g., if two or more Malware Subjects have the same Capability, the Capability can be defined once and referenced by both Malware Subjects). It will also allow arbitrary characterization and sharing of Capabilities, Behaviors, and Actions without having to associate them with a Malware Subject, it will eliminate any confusion as to when these entities should be defined inline or references, and it will make it easier to extract and manipulate these entities because they will all be in one location.
 
 We recognize that making Actions, Behaviors, and Capabilities top-level entities may make creating content more difficult for consumers because of the need to reference the corresponding entities and because consumers will need to perform additional de-referencing; however, these potential issues can be handled effectively in an API.
 
 ***
 
-The following existing schema types would be deprecated: `maecBundle:CollectionsType`, `maecBundle:BehaviorCollectionListType`, `maecBundle:BehaviorCollectionType`, `maecBundle:ActionCollectionListType`, `maecBundle:ActionCollectionType`, `maecBundle:ObjectCollectionListType`, `maecBundle:ObjectCollectionType`, `maecBundle:CandidateIndicatorCollectionListType`, `maecBundle:CandidateIndicatorCollectionType`, `maecBundle:BaseCollectionType`, `maecPackage:GroupingRelationshipType`, `maecPackage:GroupingRelationshipListType`.
-
-***
-
-A new `CollectionType` schema type would be defined in the MAEC Package schema with the following fields:
+This change will require three new fields in the `PackageType` of the MAEC Package schema for capturing all Actions, Behaviors, and Capabilities in a MAEC document:
 
 |Field|Type|Multiplicity|Description|
 |----|----|----|----|
-|@id|`xs:QName`|1|The id field specifies a unique identifier for the Collection.|
-|@maec_entity_type|`maecVocabs:CollectionEntityTypeEnum`|1|The required maec_entity_type field specifies the type of MAEC entity that is captured in the Collection, via the CollectionEntityTypeEnum. Example types would be 'objects' or 'various'. The default value is 'various'.|
-|@association_type|`maecVocabs:CollectionAssociationTypeEnum`|0-1|The association type field specifies the nature of the contents of the Collection, via the CollectionAssociationTypeEnum.|
-|Name|`xs:string`|0-1|The Name field specifies the name of the Collection.|
-|Entity_Reference|`maecCore:EntityReferenceType`|0-*|The Entity_Reference field references an existing MAEC entity that is captured in the Collection, via its ID.|
-|Association_Metadata|`maecPackage:AssociationMetadataType`|0-1|The Association_Metadata field captures metadata that may be relevant to specific association types as captured in the association_type field.|
+|Actions|`maecCore:ActionListType`|0-1|The Actions field captures a set of one or more Actions relevant to the Package content.|
+|Behaviors|`maecCore:BehaviorListType`|0-1|The Behaviors field captures a set of one or more Behaviors relevant to the Package content.|
+|Capabilities|`maecCore:CapabilityListType`|0-1|The Capabilities field captures a set of one or more Capabilities relevant to the Package content.|
 
-There may be cases where a Collection must be associated with a particular Malware Subject. To handle this requirement, we propose using a first-class relationship (see example).
+Because the MAEC Bundle will be renamed to "MAEC Core", the following schema types will be relevant: `maecBundle:ActionListType`, `maecBundle:BehaviorListType`, `maecBundle:CapabilityListType`.
 
 ***
 
