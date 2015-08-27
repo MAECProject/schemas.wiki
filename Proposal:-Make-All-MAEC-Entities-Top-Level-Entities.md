@@ -21,14 +21,14 @@ This proposal is related to the following proposed changes to the schema:
 The core of this proposal revolves around using top-level entity lists in the MAEC Package to define Actions, Behaviors, and Capabilities and then replacing all other uses of Actions, Behaviors, and Capabilities with references to the top-level entities. This will enable more efficient re-use of MAEC entities (e.g., if two or more Malware Subjects have the same Capability, the Capability can be defined once and referenced by both Malware Subjects). Making these entities top-level will also: 
 
 * Allow the arbitrary characterization and sharing of Actions, Behaviors, and Capabilities without having to associate them with a Malware Subject.
-* Eliminate any confusion as to when these entities should be defined inline or references.
+* Eliminate any confusion as to when these entities should be defined inline or referenced.
 * Make make it easier to extract and manipulate these entities because they will all be in one location.
 
 We recognize that making Actions, Behaviors, and Capabilities top-level entities may make creating content more difficult for consumers because these entities will initially have to be referenced and later will need to be de-referenced; however, these potential issues can be handled effectively in an API.
 
 ***
 
-This change will require three new fields in the `PackageType` of the MAEC Package schema for capturing all Actions, Behaviors, and Capabilities in a MAEC document:
+This change will require three new fields in the `PackageType` of the MAEC Package schema:
 
 |Field|Type|Multiplicity|Description|
 |----|----|----|----|
