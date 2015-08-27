@@ -97,7 +97,7 @@ This example assumes that all related proposals will be implemented.
           <Entity_Reference entity_idref="maec-tst-cpb-1"/>
           <Entity_Reference entity_idref="maec-tst-bhv-1"/>
           <Entity_Reference entity_idref="maec-tst-act-1"/>  
-        </:Discovered_Entities>
+        </Discovered_Entities>
       </Analysis>
             
       <Capabilities>
