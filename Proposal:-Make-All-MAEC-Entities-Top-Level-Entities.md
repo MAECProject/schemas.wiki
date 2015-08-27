@@ -1,10 +1,12 @@
-**Status**: OPEN
-**Comment Period Closes**: 2015  
+**Status**: OPEN  
+**Comment Period Closes**: September XXXX, 2015  
 **Affects Backwards Compatibility**: Yes   
 **Relevant Issues**: None
 
 #### Background Information
-Currently, MAEC allows Actions, Behaviors, and Capabilities to be used in two distinct ways in a MAEC document: they can be defined in place, or used to reference another entity (of the same type) via its ID. While this offers a great deal of flexibility for producers of MAEC content, it also leads to inconsistencies by having both inlined and referenced entities. We have already proposed that Collections, Relationships, Objects, and Tools be top-level entities in MAEC 5.0. Therefore, to simply how entities are captured and represented in MAEC, we propose making <it>all</it> entities top-level - that is, they would only be allowed to be defined in a single location and must be referenced for all other uses.   
+Currently, MAEC allows Actions, Behaviors, and Capabilities to be used in two distinct ways in a MAEC document: they can be defined in place, or used to reference another entity (of the same type) via its id field. While this offers a great deal of flexibility for producers of MAEC content, it also leads to inconsistencies by having both inlined and referenced entities. Therefore, to simply how entities are captured and represented in MAEC, we propose making these entities top-level - that is, they would only be allowed to be defined in a single location and must be referenced for all other uses.   
+
+Note that as indicated in the Related Proposals section below, we previously proposed that Collections, Relationships, Objects, and Tools also be top-level entities in MAEC 5.0. 
 
 #### Related Proposals
 This proposal is related to the following proposed changes to the schema:
@@ -16,9 +18,13 @@ This proposal is related to the following proposed changes to the schema:
 
 #### Proposal
 
-The core of this proposal revolves around using top-level entity lists in the MAEC Package to define Actions, Behaviors, and Capabilities and the associated replacement of all other uses of Actions, Behaviors, and Capabilities with references to those entities. This will enable more efficient re-use of MAEC entities (e.g., if two or more Malware Subjects have the same Capability, the Capability can be defined once and referenced by both Malware Subjects). It will also allow arbitrary characterization and sharing of Capabilities, Behaviors, and Actions without having to associate them with a Malware Subject, it will eliminate any confusion as to when these entities should be defined inline or references, and it will make it easier to extract and manipulate these entities because they will all be in one location.
+The core of this proposal revolves around using top-level entity lists in the MAEC Package to define Actions, Behaviors, and Capabilities and then replacing all other uses of Actions, Behaviors, and Capabilities with references to those entities. This will enable more efficient re-use of MAEC entities (e.g., if two or more Malware Subjects have the same Capability, the Capability can be defined once and referenced by both Malware Subjects). Making these entities top-level will also: 
 
-We recognize that making Actions, Behaviors, and Capabilities top-level entities may make creating content more difficult for consumers because of the need to reference the corresponding entities and because consumers will need to perform additional de-referencing; however, these potential issues can be handled effectively in an API.
+* Allow the arbitrary characterization and sharing of Actions, Behaviors, and Capabilities without having to associate them with a Malware Subject.
+* Eliminate any confusion as to when these entities should be defined inline or references.
+* Make make it easier to extract and manipulate these entities because they will all be in one location.
+
+We recognize that making Actions, Behaviors, and Capabilities top-level entities may make creating content more difficult for consumers because these entities will initially have to be referenced and then de-referenced; however, these potential issues can be handled effectively in an API.
 
 ***
 
@@ -30,53 +36,12 @@ This change will require three new fields in the `PackageType` of the MAEC Packa
 |Behaviors|`maecCore:BehaviorListType`|0-1|The Behaviors field captures a set of one or more Behaviors relevant to the Package content.|
 |Capabilities|`maecCore:CapabilityListType`|0-1|The Capabilities field captures a set of one or more Capabilities relevant to the Package content.|
 
-Because the MAEC Bundle will be renamed to "MAEC Core", the following schema types will be relevant: `maecBundle:ActionListType`, `maecBundle:BehaviorListType`, `maecBundle:CapabilityListType`.
-
 ***
 
-A new enumeration of possible MAEC entity types that can be captured as part of a collection, the `CollectionEntityTypeEnum`, would be created with the following values:
-
-|Value|Description|
-|----|----|
-|malware subjects|The 'malware subjects' value specifies that the collection contains ONLY MAEC Malware Subjects.|
-|actions|The 'actions' value specifies that the collection contains ONLY MAEC Malware Actions.|
-|objects|The 'objects' value specifies that the collection contains ONLY CybOX Objects.|
-|behaviors|The 'behaviors' value specifies that the collection contains ONLY MAEC Behaviors.|
-|capabilities|The 'capabilities' value specifies that the collection contains ONLY MAEC Capabilities.|
-|tools|The 'tools' value specifies that the collection contains ONLY MAEC Tools.|
-|process trees|The 'process trees' value specifies that the collection contains ONLY MAEC Process Trees.|
-|various|The 'various' value specifies that the collection contains various types of entities, such as Malware Actions AND CybOX Objects, for example.|
-
-***
-
-A new enumeration of possible Collection association types, the `CollectionAssociationTypeEnum`, would be created with the values below. It includes enumeration values associated with the existing `GroupingRelationshipTypeVocab`, where some values have been generalized to apply to any entity, not just Malware Subjects. The `GroupingRelationshipTypeVocab` and its corresponding enumeration would be deprecated.
-
-|Value|Description|
-|----|----|
-|file system entities|The 'file system entities' value specifies that the Collection contains ONLY file system related entities; for example, this could include MAEC Actions that operate on files and/or CybOX File Objects.|
-|network entities|The 'network entities' value specifies that the Collection contains ONLY network related entities; for example, this could include MAEC Actions that operate on sockets and/or CybOX Address Objects.|
-|process entities|The 'process entities' value specifies that the Collection contains ONLY operating system process related entities; for example, this could include MAEC Actions that operate on processes and/or CybOX Process Objects.|
-|memory entities|The 'process entities' value specifies that the Collection contains ONLY memory related entities; for example, this could include MAEC Actions that operate on system memory and/or CybOX Memory Objects.|
-|ipc entities|The 'ipc entities' value specifies that the Collection contains ONLY interprocess-communication related entities; for example, this could include MAEC Actions that operate on mutexes and/or CybOX Mutex Objects.|
-|device entities|The 'device entities' value specifies that the Collection contains ONLY system device related entities; for example, this could include MAEC Actions that operate on disks and/or CybOX Disk Objects.|
-|registry entities|The 'registry entities' value specifies that the Collection contains ONLY Windows registry related entities; for example, this could include MAEC Actions that operate on registry keys and/or CybOX Windows Registry Key Objects.|
-|service entities|The 'service entities' value specifies that the Collection contains ONLY Windows service related entities; for example, this could include MAEC Actions that operate on services and/or CybOX Windows Service Objects.|
-|potential indicators|The 'potential indicators' value specifies that the Collection contains entities that could serve as potential indicators for a malware instance; for example, this could include specific CybOX File Objects that are created by the malware instance on a host system.|
-|same malware family|The 'same malware family' value specifies that the Collection contains Malware Subjects that are all part of the same malware family.|
-|clustered together|The 'clustered together' value specifies that the Collection contains entities that were clustered together by some algorithm or other capability.|
-|observed together|The 'observed together' value specifies that the Collection contains entities that were abstractly observed together.|
-|part of intrusion set|The 'part of intrusion set' value specifies that the Collection contains Malware Subjects that were found as part of the same malware intrusion set.|
-|same malware toolkit|The 'same malware toolkit' value specifies that the Collection contains Malware Subjects that were created using the same malware toolkit, independent of toolkit version.|
-
-***
-
-Finally, a new `AssociationMetatdataType` schema type (based on the existing `GroupingRelationshipType`) would be defined in the MAEC Package schema with the following fields:
-
-|Field|Type|Multiplicity|Description|
-|----|----|----|----|
-|Malware_Family_Name|`xs:string`|0-1|The Malware_Family_Name field specifies the name of the malware family referred to by the 'same malware family' association type.|
-|Malware_Toolkit_Name|`xs:string`|0-1|The Malware_Toolkit_Name field specifies the name of the malware toolkit referred to by the 'same malware toolkit' association type.|
-|Intrusion_Set_Name|`xs:string`|0-1|The Intrusion_Set_Name field specifies the name of the intrusion set referred to by the ‘part of intrusion set’ association type.|
+As outlined in <a href="https://github.com/MAECProject/schemas/wiki/Proposal:-Deprecate-MAEC-Bundle-(as-a-concept-and-output-format)">MAEC Bundle Deprecation proposal</a>, the MAEC Bundle will be renamed to "MAEC Core" and will include the following name changes:
+* `maecBundle:ActionListType` will be renamed `maecCore:ActionListType`
+* `maecBundle:BehaviorListType` will be renamed `maecCore:BehaviorListType`
+* `maecBundle:CapabilityListType` will be renamed `maecCore:CapabilityListType`
 
 #### Example 
 
@@ -112,13 +77,6 @@ This change will not be backward compatible and is one of several revisions plan
 
 #### Requested Feedback
 
-1. Should Collections be top-level entities?
-1. Should Collections be able to capture any set of related entities?
-1. Is the `CollectionType` schema type reasonably defined?
-1. Is the 'maec_entity_type' field useful and necessary?
-1. Is the 'association_type' field aptly named and useful?
-1. Do the values in the `CollectionAssociationTypeEnum` make sense? Are there any values that are missing and should be added?
-1. What other fields should be added to `AssociationMetaDataType`?
-1. Should Relationships be used to associate Collections with Malware Subjects?
-1. Are there alternative solutions to making Collections more meaningful and easier to use?
+1. Should Actions, Behaviors, and Capabilities be top-level entities?
+1. Are there alternative solutions to making these entities easier to use?
 
