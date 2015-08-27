@@ -1,5 +1,5 @@
-**Status**: OPEN  
-**Comment Period Closes**: September XXXX, 2015  
+**Status**: OPEN
+**Comment Period Closes**: 2015  
 **Affects Backwards Compatibility**: Yes   
 **Relevant Issues**: None
 
@@ -38,7 +38,7 @@ This change will require three new fields in the `PackageType` of the MAEC Packa
 
 ***
 
-As outlined in <a href="https://github.com/MAECProject/schemas/wiki/Proposal:-Deprecate-MAEC-Bundle-(as-a-concept-and-output-format)">MAEC Bundle Deprecation proposal</a>, the MAEC Bundle will be renamed to "MAEC Core" and will include the following name changes:
+As outlined in <a href=> the MAEC Bundle will be renamed to "MAEC Core" and will include the following name changes:
 * `maecBundle:ActionListType` will be renamed `maecCore:ActionListType`
 * `maecBundle:BehaviorListType` will be renamed `maecCore:BehaviorListType`
 * `maecBundle:CapabilityListType` will be renamed `maecCore:CapabilityListType`
