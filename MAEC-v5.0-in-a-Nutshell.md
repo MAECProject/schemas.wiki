@@ -33,7 +33,7 @@ Accordingly, the following entities will be made top-level Objects:
 
 ##### Related Proposals
 
-* [Proposal:Make Actions, Behaviors, and Capabilities Top-level Entities](https://github.com/MAECProject/schemas/wiki/Proposal:-Make-Actions,-Behaviors,-and-Capabilities-Top-Level-Entities)
+* [Proposal: Make Actions, Behaviors, and Capabilities Top-level Entities](https://github.com/MAECProject/schemas/wiki/Proposal:-Make-Actions,-Behaviors,-and-Capabilities-Top-Level-Entities)
 * [Proposal: Make Collections Top Level Entities](https://github.com/MAECProject/schemas/wiki/Proposal:-Make-Collections-Top-Level-Entities)
 * [Proposal: Make Tools Top Level Entities](https://github.com/MAECProject/schemas/wiki/Proposal:-Make-Tools-Top-Level-Entities)
 * [Proposal: Make CybOX Objects Top Level Entities](https://github.com/MAECProject/schemas/wiki/Proposal:-Make-CybOX-Objects-Top-Level-Entities)
