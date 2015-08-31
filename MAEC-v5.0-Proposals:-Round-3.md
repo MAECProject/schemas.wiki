@@ -3,6 +3,7 @@ Focus: New feature addition
 
 **Comments close on xxxxx**
 
+* [Proposal: Make Actions, Behaviors, and Capabilities Top-level Entities](https://github.com/MAECProject/schemas/wiki/Proposal:-Make-Actions,-Behaviors,-and-Capabilities-Top-Level-Entities)
 * [Proposal: Allow AV Classifications to be captured for any CybOX Object]
 (https://github.com/MAECProject/schemas/wiki/Proposal:-Allow-AV-Classifications-to-be-captured-for-any-CybOX-Object)
 * [Proposal: Add Field to AVClassificationType to Indicate AV Tool Detection]
