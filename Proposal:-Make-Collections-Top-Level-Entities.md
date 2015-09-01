@@ -76,7 +76,7 @@ A new enumeration of possible Collection association types, the `CollectionAssoc
 
 ***
 
-Finally, a new `AssociationMetatdataType` schema type (based on the existing `GroupingRelationshipType`) would be defined in the MAEC Package schema with the following fields:
+Finally, a new `AssociationMetadataType` schema type (based on the existing `GroupingRelationshipType`) would be defined in the MAEC Package schema with the following fields:
 
 |Field|Type|Multiplicity|Description|
 |----|----|----|----|
