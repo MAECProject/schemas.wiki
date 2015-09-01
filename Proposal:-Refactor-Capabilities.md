@@ -34,6 +34,8 @@ Thus, after some further thinking along what the Capabilities data model should 
 * A Capability corresponds to a high-level ability that a malware instance possesses.
 * Because some Capabilities are more abstract than others, they may have one or more **Subcapabilities**, which represents a more granular characterization of a Capability. Not all Capabilities have Subcapabilities. E.g., "hide executing code" is a Subcapability of the "anti-detection."
 * A Capability or Subcapability can have one more Behaviors that represent its implementation in a Malware Instance. 
+* All existing Tactical Objectives should be recast as Behaviors; most Strategic Objectives, with a few exceptions (explained below), should be recast as Behaviors as well. 
+    * Certain existing Strategic Objectives (e.g., "anti-vm") that were at a high enough level of abstraction compared to others (e.g., "patch operating system files") were recast as Subcapabilities. 
 
 ##### Implementation
 
