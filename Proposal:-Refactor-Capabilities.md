@@ -29,7 +29,7 @@ On the other hand, a Behavior corresponds to the specific purpose behind a parti
 
 While this sort of breakdown made sense on paper, after the release of MAEC v4.1 we realized that Objectives and Behaviors served almost identical purposes, and accordingly that Objectives could subsume Behaviors, which was contradictory to their intent. After some deliberation, we came to the conclusion that Objectives are simply unnecessary and that what we had previously defined as Objectives in our vocabularies should for the most part be recast as Behaviors (especially since almost all tended to have some verb in them, e.g. "move, test, detect", etc.).  
 
-Thus, after some further thinking along what the Capabilities data model should encompass, we came to the following notion:
+Thus, after some further thinking along what the Capabilities data model should encompass, we came to the following notions:
 
 * A Capability corresponds to a high-level ability that a malware instance possesses.
 * Because some Capabilities are more abstract than others, they may have one or more **Subcapabilities**, which represents a more granular characterization of a Capability. Not all Capabilities have Subcapabilities. E.g., "hide executing code" is a Subcapability of the "anti-detection."
