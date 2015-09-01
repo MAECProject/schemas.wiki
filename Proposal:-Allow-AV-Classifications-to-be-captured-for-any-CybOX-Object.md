@@ -73,6 +73,5 @@ This change will not be backward compatible and is one of several revisions plan
 
 1. Is it important to capture AV classifications of CybOX Objects (and not just malware instances)?
 1. Would it be preferable to define AV Classifications as top level objects in a MAEC Package?
-1. Is there any issue with `AVClassificationType` duplicating the Name and Vendor fields in the `cyboxCommon:ToolInformationType`?
 1. Is the scan_date field sufficient for capturing changes in scans over time?
 1. Would it work well for an Analysis to reference an AV classification by its id field?
