@@ -1,8 +1,10 @@
 Status:  
-Focus: New feature addition 
+Focus: New feature additions, further refactoring
 
 **Comments close on xxxxx**
 
+* [Proposal: Refactor Capabilities](https://github.com/MAECProject/schemas/wiki/Proposal:-Refactor-Capabilities)
+* [Proposal: Refactor Behaviors](https://github.com/MAECProject/schemas/wiki/Proposal:-Refactor-Behaviors)
 * [Proposal: Make Actions, Behaviors, and Capabilities Top-level Entities](https://github.com/MAECProject/schemas/wiki/Proposal:-Make-Actions,-Behaviors,-and-Capabilities-Top-Level-Entities)
 * [Proposal: Allow AV Classifications to be captured for any CybOX Object]
 (https://github.com/MAECProject/schemas/wiki/Proposal:-Allow-AV-Classifications-to-be-captured-for-any-CybOX-Object)
