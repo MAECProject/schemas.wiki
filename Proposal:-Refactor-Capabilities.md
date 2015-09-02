@@ -150,45 +150,28 @@ The new `CapabilityNameEnum-1.0` will have the following values:
 
 **Before this change - MAEC 4.1**
 ```xml
-<maecBundle:Action id="maec-example-act-22" action_status="Success">
-  <cybox:Name xsi:type="maecVocabs:ProcessActionNameVocab-1.0">create process</cybox:Name>
-  <cybox:Associated_Objects>
-    <cybox:Associated_Object id="maec-example-obj-24">
-      <cybox:Properties xsi:type="WinProcessObj:WindowsProcessObjectType">
-        <ProcessObj:Image_Info>
-          <ProcessObj:Command_Line>acvcwin32.exe</ProcessObj:Command_Line>
-          <ProcessObj:Path>C:\WINDOWS\Debug</ProcessObj:Path>
-        </ProcessObj:Image_Info>
-      </cybox:Properties>
-    <cybox:Association_Type xsi:type="maecVocabs:ActionObjectAssociationTypeVocab-1.0">output</cybox:Association_Type>
-    </cybox:Associated_Object>
-  </cybox:Associated_Objects>
-</maecBundle:Action>
+<maecBundle:Capability id="example:capability-1" name="persistence">
+    <maecBundle:Strategic_Objective id="example:objective-1">
+        <maecBundle:Name xsi:type="maecVocabs:PersistenceStrategicObjectivesVocab-1.0">persist to continuously execute on system</maecBundle:Name>
+    </maecBundle:Strategic_Objective>
+</maecBundle:Capability>
 ```
 
-**After this change (and the others listed in the related proposals) - MAEC 5.0**
+**After this change - MAEC 5.0**
 ```xml
-<maecCore:Action id="maec-example-act-22" action_status="Success">
-  <maecCore:Name xsi:type="maecVocabs:MalwareActionNameVocab-1.0">create process</maecCore:Name>
-  <maecCore:Associated_Object_Reference object_idref="maec-example-obj-24" association_type="output"/>
-</maecCore:Action>
-<cybox:Object id="maec-example-obj-24">
-  <cybox:Properties xsi:type="WinProcessObj:WindowsProcessObjectType">
-    <ProcessObj:Image_Info>
-      <ProcessObj:Command_Line>acvcwin32.exe</ProcessObj:Command_Line>
-      <ProcessObj:Path>C:\WINDOWS\Debug</ProcessObj:Path>
-    </ProcessObj:Image_Info>
-  </cybox:Properties>
-</cybox:Object>
+<maecCore:Capability id="example:capability-1">
+  <maecCore:Name xsi:type="maecVocabs:CapabilityNameVocab-1.0">persistence</Name>
+</maecCore:Capability>
+<maecCore:Capability id="example:capability-2">
+  <maecCore:Name xsi:type="maecVocabs:CapabilityNameVocab-1.0">continuous execution</Name>
+</maecCore:Capability>
 ```
-
-As you can see, the MAEC 5.0 implementation of Malware Actions saves two lines of XML in this example.
 
 #### Impact
 This change will not be backward compatible and is one of several revisions planned in new major version. 
 
 #### Requested Feedback
 
-1. Does this refactoring of Actions with respect to simplicity and compactness make sense?
-1. Do the changes with respect to Action name handling in the MAEC default vocabularies make sense?
-1. Is the loss of compatibility with CybOX with respect to the implementation of Actions sensible and justified?
+1. Do the changes to the Capability data model with respect to deprecating Objectives in favor of Behaviors make sense?
+1. Should Capabilities and Subcapabilities be flattened into a single vocabulary, or would it make more sense to split them up?
+1. Do the values in the `CapabilityNameEnum-1.0` make sense?
