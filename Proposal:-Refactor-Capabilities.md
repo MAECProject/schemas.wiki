@@ -16,29 +16,30 @@ The core of this proposal revolves around how we think about malware capabilitie
 
 ##### Data Model
 
-In MAEC v4.1, we had the following related entities:
+In MAEC v4.1, we had the following associated entities:
 
-1. Capabilities
-1. Capability Strategic Objectives
-1. Capability Tactical Objectives
-1. Behaviors
+1. **Capabilities**
+1. **Capability Strategic Objectives**
+1. **Capability Tactical Objectives**
+1. **Behaviors**
 
-The notion was that a Capability corresponds to a high-level ability that a malware instance possesses. Examples include anti-detection, command and control, and privilege escalation. Strategic Objectives and Tactical Objectives then serve to more granularly capture the details of each Capability. Simply put, a Capability can have one or more Strategic Objectives that it attempts to carry out, and accordingly a Strategic Objective can have one or more Tactical Objectives in the same manner. For example, let's say that for the Data Exfiltration Capability a malware instance could have a Strategic Objective of “Stage Data for Exfiltration,” which in turn could have a Tactical Objective of “Move Data to Staging Server.
+The notion was that a **Capability** corresponds to a high-level ability that a malware instance possesses. Examples include anti-detection, command and control, and privilege escalation. **Strategic Objectives** and **Tactical Objectives** then serve to more granularly capture the details of each Capability. Simply put, a Capability can have one or more Strategic Objectives that it attempts to carry out, and accordingly a Strategic Objective can have one or more Tactical Objectives in the same manner. For example, let's say that for the Data Exfiltration Capability a malware instance could have a Strategic Objective of “Stage Data for Exfiltration,” which in turn could have a Tactical Objective of “Move Data to Staging Server.
 
-On the other hand, a Behavior corresponds to the specific purpose behind a particular snippet of code, as executed by a malware instance. Examples include keylogging, detecting a virtual machine, and installing a backdoor. In relation to Capabilities, the notion was that a Capability could have one or more Behaviors that serve as its implementations in a malware instance (i.e. how the malware instance carries out the Capability); the same was true for both Strategic and Tactical Objectives.
+On the other hand, a **Behavior** corresponds to the specific purpose behind a particular snippet of code, as executed by a malware instance. Examples include keylogging, detecting a virtual machine, and installing a backdoor. In relation to Capabilities, the notion was that a Capability could have one or more Behaviors that serve as its implementations in a malware instance (i.e. how the malware instance carries out the Capability); the same was true for both Strategic and Tactical Objectives.
 
-While this sort of breakdown made sense on paper, after the release of MAEC v4.1 we realized that Objectives and Behaviors served almost identical purposes, and accordingly that Objectives could subsume Behaviors, which was contradictory to their intent. After some deliberation, we came to the conclusion that Objectives are simply unnecessary and that what we had previously defined as Objectives in our vocabularies should for the most part be recast as Behaviors (especially since almost all tended to have some verb in them, e.g. "move, test, detect", etc.).  
+While this sort of breakdown made sense on paper, after the release of MAEC v4.1 we realized that Objectives and Behaviors served almost identical purposes, and accordingly that Objectives could subsume Behaviors, which was contradictory to their intent. After some deliberation, we came to the conclusion that Objectives are simply unnecessary and that what we had previously defined as Objectives in our vocabularies should for the most part be recast as Behaviors (especially because almost all tended to have some verb in their name, e.g. "move, test, detect", etc.).  
 
-Thus, after some further thinking along what the Capabilities data model should encompass, we came to the following notions:
+Thus, after some further thinking along what the Capabilities data model should encompass, we came to the following conclusions:
 
 * A Capability corresponds to a high-level ability that a malware instance possesses.
-* Because some Capabilities are more abstract than others, they may have one or more **Subcapabilities**, which represents a more granular characterization of a Capability. Not all Capabilities have Subcapabilities. E.g., "hide executing code" is a Subcapability of the "anti-detection."
-* A Capability or Subcapability can have one more Behaviors that represent its implementation in a Malware Instance. 
-* All existing Tactical Objectives should be recast as Behaviors; most Strategic Objectives, with a few exceptions (explained below), should be recast as Behaviors as well. 
-    * Certain existing Strategic Objectives (e.g., "anti-vm") that were at a high enough level of abstraction compared to others (e.g., "patch operating system files") were recast as Subcapabilities.
+* Because some Capabilities are more abstract than others, they may have one or more **Subcapabilities**, which represents a more granular characterization of a Capability. Not all Capabilities have Subcapabilities. E.g., "hide executing code" is a Subcapability of the "anti-detection" Capability.
 * Capabilities and Subcapabilities have two primary purposes:
     * Specifying, at a high level, the abilities of a malware instance.
     * As organizational structures for the creation of a taxonomy of malware behaviors. 
+* A Capability or Subcapability can have one more Behaviors that represent its implementation in a Malware Instance. 
+* Accordingly, all existing Tactical Objectives should be recast as Behaviors; most Strategic Objectives, with a few exceptions (explained below), should be recast as Behaviors as well. 
+    * Certain existing Strategic Objectives (e.g., "anti-vm") that are at a high enough level of abstraction compared to others (e.g., "patch operating system files") should be recast as Subcapabilities.
+* Strategic and Tactical Objectives should be deprecated.
 
 ##### Implementation
 
