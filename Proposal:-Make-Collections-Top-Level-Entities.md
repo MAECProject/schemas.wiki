@@ -85,7 +85,7 @@ Finally, a new `AssociationMetadataType` schema type (based on the existing `Gro
 |Intrusion_Set_Name|`xs:string`|0-1|The Intrusion_Set_Name field specifies the name of the intrusion set referred to by the ‘part of intrusion set’ association type.|
 |Clustering_Metadata|`maecPackage:ClusteringMetadataType`|0-1|The Clustering_Metadata field captures any metadata associated with the 'clustered together' association type.|
 
-The `ClusteringMetadataType` schema type would be modified: the 'Clustering_Composition' field would be removed. All other fields - 'Algorithm_Name', 'Algorithm_Version', 'Algorithm Parameters', 'Cluster_Size', and 'Cluster_Description' would remain.
+The `ClusteringMetadataType` schema type would be modified by removing the 'Clustering_Composition' field. All other fields - 'Algorithm_Name', 'Algorithm_Version', 'Algorithm Parameters', 'Cluster_Size', and 'Cluster_Description' - would remain.
 
 #### Example 
 
@@ -128,6 +128,7 @@ This change will not be backward compatible and is one of several revisions plan
 1. Is the 'association_type' field aptly named and useful?
 1. Do the values in the `CollectionAssociationTypeEnum` make sense? Are there any values that are missing and should be added?
 1. What other fields should be added to `AssociationMetaDataType`?
+1. Is the 'Clustering_Metadata' field (of the modified `ClusteringMetadataType` type) still appropriate for capturing clustering information.
 1. Should Relationships be used to associate Collections with Malware Subjects?
 1. Are there alternative solutions to making Collections more meaningful and easier to use?
 
