@@ -83,6 +83,7 @@ Finally, a new `AssociationMetadataType` schema type (based on the existing `Gro
 |Malware_Family_Name|`xs:string`|0-1|The Malware_Family_Name field specifies the name of the malware family referred to by the 'same malware family' association type.|
 |Malware_Toolkit_Name|`xs:string`|0-1|The Malware_Toolkit_Name field specifies the name of the malware toolkit referred to by the 'same malware toolkit' association type.|
 |Intrusion_Set_Name|`xs:string`|0-1|The Intrusion_Set_Name field specifies the name of the intrusion set referred to by the ‘part of intrusion set’ association type.|
+|Clustering_Metadata|`maecPackage:ClusteringMetadataType`|0-1|The Clustering_Metadata field captures any metadata associated with the `clustered together` association type.|
 
 #### Example 
 
