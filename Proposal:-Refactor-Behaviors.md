@@ -1,5 +1,5 @@
-**Status**:    
-**Comment Period Closes**:          
+**Status**: Open
+**Comment Period Closes**:  September 24th, 2015        
 **Affects Backwards Compatibility**: Yes   
 
 #### Background Information
