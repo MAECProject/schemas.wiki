@@ -50,7 +50,7 @@ Note that `maecPackage:EntityReferenceType` is defined in the <a href="https://g
 
 ***
 
-A new abstract `RelationshipMetadataType` would be defined in the MAEC Package schema. Given that this is an abstract type, it is intended for extension by other types (like the `RelationshipDistanceMetadataType` below) and accordingly has no fields.
+A new abstract `RelationshipMetadataType` would be defined in the MAEC Package schema. Given that this is an abstract type, it is intended for extension by other types (like the `RelationshipDistanceMetadataType` below) and has no fields.
 
 Accordingly, a new `RelationshipDistanceMetadataType` would be defined in the MAEC Package schema, for capturing distance measures between the source and target in a relationship, and is most applicable to Malware Subjects and CybOX Objects. This type would extend the `RelationshipMetadataType` with the following fields:
 
