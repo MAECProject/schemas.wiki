@@ -23,6 +23,7 @@ Accordingly, this entails that the refactored `BehaviorType`, found in the MAEC 
 |----|----|----|----|
 |@id|`xs:QName`|1|The required id field specifies a unique id for this Behavior.|
 |@status|`cyboxCommon:ActionStatusTypeEnum`|0-1|The status field specifies the execution status of the Behavior, i.e. whether it was successful or not.|
+|@reference|`xs:anyURI`|0-1|The reference field specifies the URL of the corresponding entry in the MAEC Semantic MediaWiki for the Behavior.|
 |Name|`cyboxCommon:ControlledVocabularyStringType`|1|The required Name field captures the name of the Behavior. The default vocabulary for this field is the BehaviorNameVocab from the MAEC Default Vocabularies schema.|
 |Description|`cyboxCommon:StructuredTextType`|0-1|The Description field contains a basic textual description of the Behavior.|
 |Property|`maecCore:BehaviorPropertyType`|0-N|The Property field permits the capture of a single property of the Behavior, as a key/value pair. More than one property can be specified via multiple occurrences of this field.|
@@ -71,7 +72,7 @@ The new `BehaviorNameEnum-1.0` will incorporate all Behavior values marked as no
 |----|----|
 |detect debugging|The 'detect debugging' Behavior detects whether the malware instance is being executed inside of a debugger.|
 |steal SMS database|The 'steal SMS database' Behavior steals a user's short message service (SMS) (text messaging) database (i.e. on a mobile device).|
-|determine host IP address|The 'determine host ip address' Behavior determines the IP address of the host system on which the malware instance is executing.|
+|determine host IP address|The 'determine host IP address' Behavior determines the IP address of the host system on which the malware instance is executing.|
 |inventory security products|The 'inventory security products' Behavior creates an inventory of the security products installed or running on a system.|
 
 #### Example 
@@ -90,7 +91,7 @@ Note that in MAEC 4.1 (and prior), there was no standard way of naming or otherw
 
 **After this change - MAEC 5.0**
 ```xml
-<maecCore:Behavior id="example:behavior-1" status="Success">
+<maecCore:Behavior id="example:behavior-1" status="Success" reference="https://collaborate.mitre.org/maec/index.php/Behavior:8">
   <maecCore:Name xsi:type="maecVocabs:BehaviorNameVocab-1.0">inventory security products</maecCore:Name>
   <maecCore:Action_Reference action_id="example:action-1"/>
 </maecCore:Behavior>
