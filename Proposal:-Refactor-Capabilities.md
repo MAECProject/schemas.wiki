@@ -53,6 +53,7 @@ Accordingly, this entails that the refactored `CapabilityType`, found in the MAE
 |Field|Type|Multiplicity|Description|
 |----|----|----|----|
 |@id|`xs:QName`|1|The required id field specifies a unique id for this Capability.|
+|@reference|`xs:anyURI`|0-1|The reference field specifies the URL of the corresponding entry in the MAEC Semantic MediaWiki for the Capability.|
 |Name|`cyboxCommon:ControlledVocabularyStringType`|1|The required Name field captures the name of the Capability or Subcapability. The default vocabulary for this field is the CapabilityNameVocab from the MAEC Default Vocabularies schema.|
 |Description|`cyboxCommon:StructuredTextType`|0-1|The Description field contains a basic textual description of the Capability or Subcapability.|
 |Property|`maecCore:CapabilityPropertyType`|0-N|The Property field permits the capture of a single property of the Capability, as a key/value pair. More than one property can be specified via multiple occurrences of this field.|
