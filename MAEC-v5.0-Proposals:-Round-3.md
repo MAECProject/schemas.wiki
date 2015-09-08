@@ -14,3 +14,5 @@ Focus: New feature additions, further refactoring
 (https://github.com/MAECProject/schemas/wiki/Proposal:-Add-Field-to-MalwareSubjectType-to-Capture-Static-Features)
 * [Proposal: Add Support for Characterizing Interesting Data]
 (https://github.com/MAECProject/schemas/wiki/Proposal:-Add-Support-for-Characterizing-Interesting-Data)
+* [Proposal: Make Relationships Top-level Entities](https://github.com/MAECProject/schemas/wiki/Proposal:-Make-Relationships-Top-Level-Entities)
+     * This proposal was updated from its previous iteration to add support for capturing distance scores as part of a relationship.
