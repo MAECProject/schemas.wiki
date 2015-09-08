@@ -98,10 +98,12 @@ In addition, a new `GeneralRelationshipTypeVocab` vocabulary would be added to t
 |Value|Description|
 |----|----|
 |equivalent|The 'equivalent' value specifies that the pair of entities referenced by the source_id and target_id fields in the relationship are equivalent.|
+|has distance|The 'has distance' value specifies that the pair of entities referenced by the source_id and target_id fields have some associated distance score, which is captured via the Additional_Metadata field.|
+
 
 #### Example 
 
-Before (with old entity-defined relationships) - MAEC 4.1
+##### Before (with old entity-defined relationships) - MAEC 4.1
 ```xml
 <Malware_Subjects>
   <Malware_Subject id="malware-subject-1">
@@ -124,7 +126,7 @@ Before (with old entity-defined relationships) - MAEC 4.1
 </Malware_Subjects>
 ```
 
-After (with top-level relationships) - MAEC 5.0
+##### After (with top-level relationships) - MAEC 5.0
 ```xml
 <Malware_Subjects>
   <Malware_Subject id="malware-subject-1">
@@ -139,6 +141,33 @@ After (with top-level relationships) - MAEC 5.0
 <Relationships>
   <Relationship id="relationship-1" source_id="malware-subject-1" target_id="malware-subject-2" timestamp="2015-05-30T09:00:00">
     <Type xsi:type="maecVocabs:MalwareSubjectRelationshipTypeVocab-1.1">drops</Type>
+  </Relationship>
+</Relationships>
+```
+
+##### Capturing distance scores - MAEC 5.0
+
+The following example demonstrates how the new `RelationshipType` can be used to capture distance scores in conjunction with the `RelationshipDistanceMetadataType`.
+
+```xml
+<Malware_Subjects>
+  <Malware_Subject id="malware-subject-1">
+   ...
+  </Malware_Subject>
+
+  <Malware_Subject id="malware-subject-2">
+   ...
+  </Malware_Subject>
+</Malware_Subjects>
+
+<Relationships>
+  <Relationship id="relationship-1" source_id="malware-subject-1" target_id="malware-subject-2">
+    <Type xsi:type="maecVocabs:GeneralRelationshipTypeVocab-1.0">has distance</Type>
+    <Additional_Metadata xsi:type="maecPackage:RelationshipDistanceMetadataType">
+      <Distance_Score>0.33</Distance_Score>
+      <Algorithm_Name>NCD</Algorithm_Name>
+      <Algorithm_Version>1.0</Algorithm_Version>
+    </Additional_Metadata>
   </Relationship>
 </Relationships>
 ```
