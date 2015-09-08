@@ -1,7 +1,6 @@
 **Status**: Open  
 **Comment Period Closes**: September 24th, 2015  
 **Affects Backwards Compatibility**: Yes   
-**Relevant Issues**: None
 
 #### Background Information
 Currently, MAEC allows Actions, Behaviors, and Capabilities to be used in two distinct ways in a MAEC document: they can be defined inline, or they can be used to reference another entity (of the same type) via the idref field. While this offers a great deal of flexibility for producers of MAEC content, it also leads to inconsistencies by resulting in both inlined and referenced entities. Therefore, to simplify how entities are captured and represented in MAEC, we propose making Actions, Behaviors, and Capabilities top-level entities - that is, they would only be allowed to be defined in a single location and would have to be referenced for all other uses.   
