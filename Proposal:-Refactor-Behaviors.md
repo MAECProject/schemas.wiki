@@ -72,6 +72,7 @@ The new `BehaviorNameEnum-1.0` will incorporate all Behavior values marked as no
 |detect debugging|The 'detect debugging' Behavior detects whether the malware instance is being executed inside of a debugger.|
 |steal SMS database|The 'steal SMS database' Behavior steals a user's short message service (SMS) (text messaging) database (i.e. on a mobile device).|
 |determine host IP address|The 'determine host ip address' Behavior determines the IP address of the host system on which the malware instance is executing.|
+|inventory security products|The 'inventory security products' Behavior creates an inventory of the security products installed or running on a system.|
 
 #### Example 
 
