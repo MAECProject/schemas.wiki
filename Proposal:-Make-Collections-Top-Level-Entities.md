@@ -85,7 +85,15 @@ Finally, a new `AssociationMetadataType` schema type (based on the existing `Gro
 |Intrusion_Set_Name|`xs:string`|0-1|The Intrusion_Set_Name field specifies the name of the intrusion set referred to by the ‘part of intrusion set’ association type.|
 |Clustering_Metadata|`maecPackage:ClusteringMetadataType`|0-1|The Clustering_Metadata field captures any metadata associated with the 'clustered together' association type.|
 
-The `ClusteringMetadataType` schema type would be modified by removing the 'Clustering_Composition' field. All other fields - 'Algorithm_Name', 'Algorithm_Version', 'Algorithm Parameters', 'Cluster_Size', and 'Cluster_Description' - would remain.
+***
+
+Because the composition of a cluster (when using the 'clustered together' association type) is inherently defined by a Collection, the `ClusteringMetadataType` in the MAEC Package would be modified by removing the 'Clustering_Composition' field.
+
+Accordingly, the following types associated with cluster composition would be deprecated:
+* `ClusterCompositionType`
+* `ClusterEdgeNodePairType`. 
+
+All other fields in the `ClusteringMetadataType` - 'Algorithm_Name', 'Algorithm_Version', 'Algorithm Parameters', 'Cluster_Size', and 'Cluster_Description' - would remain.
 
 #### Example 
 
