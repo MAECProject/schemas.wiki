@@ -22,7 +22,7 @@ Accordingly, this entails that the refactored `BehaviorType`, found in the MAEC 
 |Field|Type|Multiplicity|Description|
 |----|----|----|----|
 |@id|`xs:QName`|1|The required id field specifies a unique id for this Behavior.|
-|@status|`cyboxCommon:ActionStatusTypeEnum`|0-1|The The status field specifies the execution status of the Behavior, i.e. whether it was successful or not.|
+|@status|`cyboxCommon:ActionStatusTypeEnum`|0-1|The status field specifies the execution status of the Behavior, i.e. whether it was successful or not.|
 |Name|`cyboxCommon:ControlledVocabularyStringType`|1|The required Name field captures the name of the Behavior. The default vocabulary for this field is the BehaviorNameVocab from the MAEC Default Vocabularies schema.|
 |Description|`cyboxCommon:StructuredTextType`|0-1|The Description field contains a basic textual description of the Behavior.|
 |Property|`maecCore:BehaviorPropertyType`|0-N|The Property field permits the capture of a single property of the Behavior, as a key/value pair. More than one property can be specified via multiple occurrences of this field.|
