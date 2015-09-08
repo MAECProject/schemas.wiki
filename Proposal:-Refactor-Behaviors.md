@@ -10,6 +10,7 @@ This proposal is related to the following proposed changes to the schema:
 https://github.com/MAECProject/schemas/wiki/Proposal:-Make-Actions,-Behaviors,-and-Capabilities-Top-Level-Entities
 https://github.com/MAECProject/schemas/wiki/Proposal:-Deprecate-MAEC-Bundle-(as-a-concept-and-output-format)
 https://github.com/MAECProject/schemas/wiki/Proposal:-Refactor-Capabilities
+https://github.com/MAECProject/schemas/wiki/Proposal:-Make-Relationships-Top-Level-Entities
 
 #### Proposal
 There are two driving forces behind the changes with regards to the implementation of Behaviors in the MAEC schema:
