@@ -10,6 +10,7 @@ This proposal is related to the following proposed changes to the schema:
 https://github.com/MAECProject/schemas/wiki/Proposal:-Make-Actions,-Behaviors,-and-Capabilities-Top-Level-Entities
 https://github.com/MAECProject/schemas/wiki/Proposal:-Deprecate-MAEC-Bundle-(as-a-concept-and-output-format)
 https://github.com/MAECProject/schemas/wiki/Proposal:-Refactor-Behaviors
+https://github.com/MAECProject/schemas/wiki/Proposal:-Make-Relationships-Top-Level-Entities
 
 #### Proposal
 The core of this proposal revolves around how we think about malware capabilities and behaviors, and therefore we break this discussion down into two components: the data model itself, and the schema implementation that goes along with it. 
