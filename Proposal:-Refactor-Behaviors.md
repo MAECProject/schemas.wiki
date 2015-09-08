@@ -12,19 +12,30 @@ https://github.com/MAECProject/schemas/wiki/Proposal:-Deprecate-MAEC-Bundle-(as-
 https://github.com/MAECProject/schemas/wiki/Proposal:-Refactor-Capabilities
 
 #### Proposal
-There are two primary high-level changes with regards to the implementation of Behaviors in the MAEC schema, based on the associated changes outlined in the proposal on [refactoring Capabilities](https://github.com/MAECProject/schemas/wiki/Proposal:-Refactor-Capabilities):
+There are two driving forces behind the changes with regards to the implementation of Behaviors in the MAEC schema:
 
-* The majority of existing Capability Objectives (from MAEC v4.1) will now be recast as Behaviors.
+* Based on the associated changes outlined in the proposal on [refactoring Capabilities](https://github.com/MAECProject/schemas/wiki/Proposal:-Refactor-Capabilities), the majority of existing Capability Objectives (from MAEC v4.1) will now be recast as Behaviors, necessitating a corresponding change to the `BehaviorType` and also the creation of new vocabularies around Behaviors.
+* Simplification; as one of the primary drivers of change in MAEC 5.0, we feel that the existing implementation of Behaviors can be simplified to coincide with related changes.
 
-Accordingly, this entails that the refactored `CapabilityType`, found in the MAEC Core (formerly MAEC Bundle) schema, should have the following fields:
+Accordingly, this entails that the refactored `BehaviorType`, found in the MAEC Core (formerly MAEC Bundle) schema, should have the following fields:
 
 |Field|Type|Multiplicity|Description|
 |----|----|----|----|
-|@id|`xs:QName`|1|The required id field specifies a unique id for this Capability.|
-|Name|`cyboxCommon:ControlledVocabularyStringType`|1|The required name field captures the name of the Capability or Subcapability. The default vocabulary for this field is the CapabilityNameVocab from the MAEC Default Vocabularies schema.|
-|Description|`cyboxCommon:StructuredTextType`|0-1|The Description field contains a basic textual description of the Capability or Subcapability.|
-|Property|`maecCore:CapabilityPropertyType`|0-N|The Property field permits the capture of a single property of the Capability, as a key/value pair. More than one property can be specified via multiple occurrences of this field.|
-|Behavior_Reference|`maecCore:BehaviorReferenceType`|0-N|The Behavior_Reference field captures a reference to a Behavior that serves as an implementation of the Capability.|
+|@id|`xs:QName`|1|The required id field specifies a unique id for this Behavior.|
+|Name|`cyboxCommon:ControlledVocabularyStringType`|1|The required Name field captures the name of the Behavior. The default vocabulary for this field is the BehaviorNameVocab from the MAEC Default Vocabularies schema.|
+|Description|`cyboxCommon:StructuredTextType`|0-1|The Description field contains a basic textual description of the Behavior.|
+|Property|`maecCore:BehaviorPropertyType`|0-N|The Property field permits the capture of a single property of the Behavior, as a key/value pair. More than one property can be specified via multiple occurrences of this field.|
+|Action_Reference|`maecCore:BehavioralActionReferenceType`|0-N|The Action_Reference field specifies a reference to a single Action that serves as the underlying implementation of the Behavior. More than one such Action can be referenced via multiple occurrences of this field.|
+
+***
+
+Accordingly, the following types found in the MAEC Core (formerly MAEC Bundle) schema would be deprecated:
+
+* `BehavioralActionType`
+* `BehavioralActionEquivalenceReferenceType`
+* `BehavioralActionsType`
+* `BehaviorPurposeType`
+
 
 ***
 
