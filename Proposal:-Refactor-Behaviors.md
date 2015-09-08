@@ -102,6 +102,5 @@ This change will not be backward compatible and is one of several revisions plan
 
 #### Requested Feedback
 
-1. Do the changes to the Capability data model with respect to deprecating Objectives in favor of Behaviors make sense?
-1. Should Capabilities and Subcapabilities be flattened into a single vocabulary, or would it make more sense to split them up?
-1. Do the values in the `CapabilityNameEnum-1.0` make sense?
+1. Do the changes to the `BehaviorType` and its fields make sense?
+1. Do the corresponding vocabulary-related changes around Behaviors make sense? Are there any values that are missing from the `BehaviorNameVocab` and `BehaviorPropertyNameVocab`?
