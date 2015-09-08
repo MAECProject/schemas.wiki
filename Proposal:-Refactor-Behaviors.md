@@ -77,25 +77,22 @@ The new `BehaviorNameEnum-1.0` will incorporate all Behavior values marked as no
 
 **Before this change - MAEC 4.1**
 ```xml
-  <maecBundle:Behaviors>
-      <maecBundle:Behavior id="maec-example-bhv-1" status="Success">
-       <maecBundle:Description>Anti-virus software checking behavior. 
-        The binary checks if the victim has Kaspersky, ESET, BitDefender, AVG, NOD32, Rising or 360+ installed by enumerating the values of a registry key.
-       </maecBundle:Description>
-       <maecBundle:Action_Composition>
-        <maecBundle:Action_Reference action_id="maec-example-act-34"/>
-       </maecBundle:Action_Composition>
-      </maecBundle:Behavior>
+<maecCore:Behavior id="example:behavior-1" status="Success">
+  <maecCore:Description>Anti-virus software checking behavior.</maecCore:Description>
+  <maecCore:Action_Composition>
+    <maecCore:Action_Reference action_id="example:action-1"/>
+  </maecCore:Action_Composition>
+</maecCore:Behavior>
 ```
+
+Note that in MAEC 4.1 (and prior), there was no standard way of naming or otherwise identifying Behaviors; instead, it was done through the free-form Description field.
 
 **After this change - MAEC 5.0**
 ```xml
-<maecCore:Capability id="example:capability-1">
-  <maecCore:Name xsi:type="maecVocabs:CapabilityNameVocab-1.0">persistence</Name>
-</maecCore:Capability>
-<maecCore:Capability id="example:capability-2">
-  <maecCore:Name xsi:type="maecVocabs:CapabilityNameVocab-1.0">continuous execution</Name>
-</maecCore:Capability>
+<maecCore:Behavior id="example:behavior-1" status="Success">
+  <maecCore:Name xsi:type="maecVocabs:BehaviorNameVocab-1.0">inventory security products</maecCore:Name>
+  <maecCore:Action_Reference action_id="example:action-1"/>
+</maecCore:Behavior>
 ```
 
 #### Impact
