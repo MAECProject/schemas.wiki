@@ -128,7 +128,7 @@ This change will not be backward compatible and is one of several revisions plan
 1. Is the 'association_type' field aptly named and useful?
 1. Do the values in the `CollectionAssociationTypeEnum` make sense? Are there any values that are missing and should be added?
 1. What other fields should be added to `AssociationMetaDataType`?
-1. Is the 'Clustering_Metadata' field (of the modified `ClusteringMetadataType` type) still appropriate for capturing clustering information.
+1. Is the 'Clustering_Metadata' field of `AssociationMetaDataType` appropriate for capturing clustering information?
 1. Should Relationships be used to associate Collections with Malware Subjects?
 1. Are there alternative solutions to making Collections more meaningful and easier to use?
 
