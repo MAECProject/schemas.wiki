@@ -27,15 +27,28 @@ Accordingly, this entails that the refactored `BehaviorType`, found in the MAEC 
 |Property|`maecCore:BehaviorPropertyType`|0-N|The Property field permits the capture of a single property of the Behavior, as a key/value pair. More than one property can be specified via multiple occurrences of this field.|
 |Action_Reference|`maecCore:BehavioralActionReferenceType`|0-N|The Action_Reference field specifies a reference to a single Action that serves as the underlying implementation of the Behavior. More than one such Action can be referenced via multiple occurrences of this field.|
 
+Note that the new `Property` field replaces the previous `Purpose` field. The primary intent of the `Purpose` field was to identify any vulnerabilities exploited by the Behavior, which can now be stated as a property (see below for example). 
+
 ***
 
-Accordingly, the following types found in the MAEC Core (formerly MAEC Bundle) schema would be deprecated:
+The new `BehaviorPropertyType` is very similar to the `CapabilityPropertyType` and therefore should have the following fields:
+
+|Field|Type|Multiplicity|Description|
+|----|----|----|----|
+|Name|`cyboxCommon:ControlledVocabularyStringType`|0-1|The Name field specifies the name of the Behavioral property being captured. The name can be either free form text or a standardized value from a vocabulary included in the MAEC Default Vocabularies schema. The default vocabulary for this field is the BehaviorPropertyVocab from the MAEC Default Vocabularies schema.|
+|Value|`xs:string`|0-1|The Value field specifies the value of the Behavioral property being captured.|
+
+***
+
+Based on the above changes, the following types found in the MAEC Core (formerly MAEC Bundle) schema would be deprecated:
 
 * `BehavioralActionType`
 * `BehavioralActionEquivalenceReferenceType`
 * `BehavioralActionsType`
 * `BehaviorPurposeType`
-
+* `ExploitType`
+* `CVEVulnerabilityType`
+* `PlatformListType`
 
 ***
 
