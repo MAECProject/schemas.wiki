@@ -59,6 +59,13 @@ Malware Actions in previous versions of MAEC have been derived from their respec
 * [Proposal: Refactor Malware Actions]
 (https://github.com/MAECProject/schemas/wiki/Proposal:-Refactor-Malware-Actions)
 
+#### Refactored Capabilities and Behaviors
+
+##### Related Proposals
+
+* [Proposal: Refactor Capabilities](https://github.com/MAECProject/schemas/wiki/Proposal:-Refactor-Capabilities)
+* [Proposal: Refactor Behaviors](https://github.com/MAECProject/schemas/wiki/Proposal:-Refactor-Behaviors)
+
 ### Rationale: New Feature Additions
 The remaining changes in MAEC 5.0 are around additions of new, useful features previously requested by the MAEC community or noted as candidates for inclusion by the MAEC team. Highlighted below are some of the most relevant new features that are proposed for inclusion.
 
