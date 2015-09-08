@@ -64,7 +64,7 @@ The new `BehaviorPropertyEnum-1.0` will have the following values:
 |vulnerability ID (CVE)|The 'vulnerability ID (CVE)' field specifies the Common Vulnerabilities and Exposures (CVE) ID of a vulnerability that may be exploited by the Behavior.|
 |vulnerability ID (OSVDB)|The 'vulnerability ID (OSVDB)' field specifies the Open Source Vulnerability Database (OSVDB) ID of a vulnerability that may be exploited by the Behavior.|
 
-The new `BehaviorNameEnum-1.0` will incorporate all Behavior values marked as non-experimental in the [MAEC Semantic MediaWiki](https://collaborate.mitre.org/maec/index.php/Behaviors}. For example, this will include the following values:
+The new `BehaviorNameEnum-1.0` will incorporate all Behavior values marked as non-experimental in the [MAEC Semantic MediaWiki](https://collaborate.mitre.org/maec/index.php/Behaviors). For example, this will include the following values:
 
 |Value|Description|
 |----|----|
