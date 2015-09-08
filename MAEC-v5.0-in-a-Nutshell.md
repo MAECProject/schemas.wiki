@@ -60,7 +60,7 @@ Malware Actions in previous versions of MAEC have been derived from their respec
 (https://github.com/MAECProject/schemas/wiki/Proposal:-Refactor-Malware-Actions)
 
 #### Refactored Capabilities and Behaviors
-Owing to the significant overlap in functionality between Capability Objectives (Strategic and Tactical) and Behaviors, we have proposed to deprecate Objectives entirely and recast them as more granular Capabilities or Behaviors (as appropriate), leading to the simplification of the Capability data model and implementation. Accordingly, we have proposed to refactor Behaviors in order to better align their implementation with this change and also for the sake of further simplification.
+Owing to the significant overlap in functionality between Capability Objectives (Strategic and Tactical) and Behaviors, we have proposed to deprecate Objectives entirely and recast them as more granular Capabilities or Behaviors, as appropriate, leading to the simplification of the Capability data model and its implementation. Accordingly, we have proposed to refactor Behaviors in order to align their implementation with this change and also for the sake of further simplification.
 
 ##### Related Proposals
 
