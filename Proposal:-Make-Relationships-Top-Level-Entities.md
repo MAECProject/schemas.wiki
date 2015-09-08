@@ -180,3 +180,4 @@ This change will not be backward compatible and is one of several revisions plan
 1. Should Relationships be top-level entities?
 1. Does the outlined set of changes to the MAEC schema to enable relationships to serve as top-level entities make sense?
 1. Do the values in the `GeneralRelationshipTypeEnum` enumeration make sense? Are there any missing values that should be added?
+1. Is it reasonable to allow for the capture of distance scores and other additional metadata as part of a relationship?
