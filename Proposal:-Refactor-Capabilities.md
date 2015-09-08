@@ -3,7 +3,7 @@
 **Affects Backwards Compatibility**: Yes   
 
 #### Background Information
-Capturing the capabilities possessed by a malware instance is one of the key components of MAEC (along with actions and behaviors). However, we feel that there are some issues around the current model of Capabilities (as of MAEC v4.1), including an arbitrary and likely unnecessary distinction between Capabilities and Objectives. Accordingly, we feel that the model around Capabilities and its corresponding implementation in the MAEC schema should be refactored to address this and other issues.
+Capturing the capabilities possessed by a malware instance is one of the key components of MAEC (along with actions and behaviors). However, we feel that there are some issues around the current model of Capabilities (as of MAEC v4.1), including an arbitrary and likely unnecessary distinction between Capabilities and Strategic and Tactical Objectives. Accordingly, we feel that the model around Capabilities and its corresponding implementation in the MAEC schema should be refactored to address this and other issues.
 
 #### Related Proposals
 This proposal is related to the following proposed changes to the schema:
@@ -99,55 +99,55 @@ The new `CapabilityNameEnum-1.0` will have the following values, based on the en
 |secondary operation|The 'secondary operation' Capability indicates that the malware instance is able to achieve secondary objectives in conjunction with or after achieving its primary objectives.|
 |security degradation|The 'security degradation' Capability indicates that the malware instance is able to bypass or disable security features and/or controls.|
 |spying|The 'spying' Capability indicates that the malware instance is able to capture information from a system related to user or system activity (e.g., from a system's peripheral devices).|
-|OS security feature degradation|The ‘OS security feature degradation’ Subcapability indicates that the malware instance is able to bypass or disable operating system (OS) security mechanisms.|
-|access control degradation|The ‘access control degradation’ Subcapability indicates that the malware instance is able to bypass or disable access control mechanisms designed to prevent unauthorized or unprivileged use or execution of applications or files.|
-|anti-VM|The 'anti-VM' Subcapability indicates that the malware instance is able to prevent virtual machine (VM) based behavioral analysis or make it more difficult.|
-|anti-debugging|The 'anti-debugging' Subcapability indicates that the malware instance is able to prevent itself from being debugged and/or from being run in a debugger or is able to make debugging more difficult.|
-|anti-disassembly|The 'anti-disassembly' Subcapability indicates that the malware instance is able to prevent itself from being disassembled or make disassembly more difficult.|
-|anti-memory forensics|The 'anti-memory forensics' Subcapability indicates that the malware instance is able to prevent or make memory forensics more difficult.|
-|anti-sandbox|The 'anti-sandbox' Subcapability specifies that the malware instance is able to prevent sandbox-based behavioral analysis or make it more difficult.|
-|authentication credentials theft|The 'authentication credentials theft' Subcapability indicates that the malware instance is able to steal authentication credentials.|
-|clean traces of infection|The 'clean traces of infection' Subcapability indicates that the malware instance is able to clean traces of its infection (e.g., file system artifacts) from a system.|
-|compromise data availability|The 'compromise data availability' Subcapability indicates that the malware instance is able to compromise the availability of data on the local system on which it is executing and/or one or more remote systems.|
-|compromise system availability|The 'compromise system availability' Subcapability indicates that the malware instance is able to compromise the availability of the local system on which it is executing and/or one or more remote systems.|
-|continuous execution|The 'continuous execution' Subcapability indicates that the malware instance is able to continue to execute on a system after significant system events, such as a system reboot.|
-|data integrity violation|The 'data integrity violation' Subcapability indicates that the malware instance is able to compromise the integrity of some data that resides on (e.g., in the case of files) or is received/transmitted (e.g., in the case of network traffic) by the system on which it is executing.|
-|data obfuscation|The 'data obfuscation' Subcapability indicates that the malware is able to obfuscate data that will be exfiltrated.|
-|data staging|The 'data staging' Subcapability indicates that the malware instance is able to gather, prepare, and stage data for exfiltration.|
-|determine c2 server|The 'determine c2 server' Subcapability indicates that the malware instance is able to identify one or more command and control (C2) servers with which to communicate..|
-|email spam|The 'email spam' Subcapability indicates that the malware instance is able to send spam email messages.|
-|ensure compatibility|The 'ensure compatibility' Subcapability indicates that the malware instance is able to manipulate or modify the system on which it executes to ensure that it is able to continue executing.|
-|environment awareness|The 'environment awareness' Subcapability indicates that the malware instance can fingerprint or otherwise identify the environment in which it is executing, for the purpose of altering its behavior based on this environment.|
-|file infection|The 'file infection' Subcapability indicates that the malware instance is able to infect one or more files.|
+|OS security feature degradation|The ‘OS security feature degradation’ Capability indicates that the malware instance is able to bypass or disable operating system (OS) security mechanisms.|
+|access control degradation|The ‘access control degradation’ Capability indicates that the malware instance is able to bypass or disable access control mechanisms designed to prevent unauthorized or unprivileged use or execution of applications or files.|
+|anti-VM|The 'anti-VM' Capability indicates that the malware instance is able to prevent virtual machine (VM) based behavioral analysis or make it more difficult.|
+|anti-debugging|The 'anti-debugging' Capability indicates that the malware instance is able to prevent itself from being debugged and/or from being run in a debugger or is able to make debugging more difficult.|
+|anti-disassembly|The 'anti-disassembly' Capability indicates that the malware instance is able to prevent itself from being disassembled or make disassembly more difficult.|
+|anti-memory forensics|The 'anti-memory forensics' Capability indicates that the malware instance is able to prevent or make memory forensics more difficult.|
+|anti-sandbox|The 'anti-sandbox' Capability specifies that the malware instance is able to prevent sandbox-based behavioral analysis or make it more difficult.|
+|authentication credentials theft|The 'authentication credentials theft' Capability indicates that the malware instance is able to steal authentication credentials.|
+|clean traces of infection|The 'clean traces of infection' Capability indicates that the malware instance is able to clean traces of its infection (e.g., file system artifacts) from a system.|
+|compromise data availability|The 'compromise data availability' Capability indicates that the malware instance is able to compromise the availability of data on the local system on which it is executing and/or one or more remote systems.|
+|compromise system availability|The 'compromise system availability' Capability indicates that the malware instance is able to compromise the availability of the local system on which it is executing and/or one or more remote systems.|
+|continuous execution|The 'continuous execution' Capability indicates that the malware instance is able to continue to execute on a system after significant system events, such as a system reboot.|
+|data integrity violation|The 'data integrity violation' Capability indicates that the malware instance is able to compromise the integrity of some data that resides on (e.g., in the case of files) or is received/transmitted (e.g., in the case of network traffic) by the system on which it is executing.|
+|data obfuscation|The 'data obfuscation' Capability indicates that the malware is able to obfuscate data that will be exfiltrated.|
+|data staging|The 'data staging' Capability indicates that the malware instance is able to gather, prepare, and stage data for exfiltration.|
+|determine c2 server|The 'determine c2 server' Capability indicates that the malware instance is able to identify one or more command and control (C2) servers with which to communicate..|
+|email spam|The 'email spam' Capability indicates that the malware instance is able to send spam email messages.|
+|ensure compatibility|The 'ensure compatibility' Capability indicates that the malware instance is able to manipulate or modify the system on which it executes to ensure that it is able to continue executing.|
+|environment awareness|The 'environment awareness' Capability indicates that the malware instance can fingerprint or otherwise identify the environment in which it is executing, for the purpose of altering its behavior based on this environment.|
+|file infection|The 'file infection' Capability indicates that the malware instance is able to infect one or more files.|
 |hide artifacts|The 'hide artifacts' Behavior indicates that the malware instance is able to hide its artifacts, such as files and open ports.|
-|hide executing code| The 'hide executing code' Subcapability indicates that the malware instance is able to hide its executing code.|
-|host configuration probing|The 'host configuration probing' Subcapability indicates that the malware instance is able to probe the configuration of the host system on which it executes.|
-|information gathering for improvement|The 'information gathering for improvement' Subcapability indicates that the malware instance is able to gather information from its environment to make itself less likely to be detected.|
-|input peripheral capture|The 'input peripheral capture' Subcapability indicates that the malware instance is able to capture data from a system's input peripheral devices, such as a keyboard or mouse.|
-|install other components|The 'install other components' Subcapability indicates that the malware instance is able to install additional components. This encompasses the dropping/downloading of other malicious components such as libraries, other malware, and tools.|
-|local machine control|The 'local machine control' Subcapability indicates that the malware instance is able to control the machine on which it is executing.|
-|network environment probing|The 'network environment probing' Subcapability indicates that the malware instance is able to probe the properties of its network environment, e.g. to determine whether it funnels traffic through a proxy.|
+|hide executing code| The 'hide executing code' Capability indicates that the malware instance is able to hide its executing code.|
+|host configuration probing|The 'host configuration probing' Capability indicates that the malware instance is able to probe the configuration of the host system on which it executes.|
+|information gathering for improvement|The 'information gathering for improvement' Capability indicates that the malware instance is able to gather information from its environment to make itself less likely to be detected.|
+|input peripheral capture|The 'input peripheral capture' Capability indicates that the malware instance is able to capture data from a system's input peripheral devices, such as a keyboard or mouse.|
+|install other components|The 'install other components' Capability indicates that the malware instance is able to install additional components. This encompasses the dropping/downloading of other malicious components such as libraries, other malware, and tools.|
+|local machine control|The 'local machine control' Capability indicates that the malware instance is able to control the machine on which it is executing.|
+|network environment probing|The 'network environment probing' Capability indicates that the malware instance is able to probe the properties of its network environment, e.g. to determine whether it funnels traffic through a proxy.|
 |capture system output peripheral data|The 'capture system output peripheral data' Behavior captures data sent to a system's output peripherals, such as a display.|
-|physical entity destruction|The 'physical entity destruction' Subcapability indicates that the malware instance is able to destroy physical entities.|
-|prevent artifact access|The 'prevent artifact access' Subcapability indicates that the malware instance is able to prevent its artifacts (e.g., files, registry keys, etc.) from being accessed.|
-|prevent artifact deletion|The 'prevent artifact deletion' Subcapability indicates that the malware instance is able to prevent its artifacts (e.g., files, registry keys, etc.) from being deleted.|
-|consume system resources|The 'consume system resources' Subcapability indicates that the malware instance is able to consume system resources for its own purposes, such as password cracking.|
-|receive data from c2 server|The 'receive data from c2 server' Subcapability indicates that the malware instance is able to receive some data from a command and control server.|
-|remote machine access|The 'remote machine access' Subcapability indicates that the malware instance is able to access one or more remote machines.|
-|remote machine infection|The 'remote machine infection' Subcapability indicates that the malware instance is able to self-propagate to a remote machine or infect a machine with malware that is different than itself.|
-|security software degradation|The 'security software degradation' Subcapability indicates that the malware instance is able to bypass or disable security programs running on a system, either by stopping them from executing or by making changes to their code or configuration parameters.|
-|security software evasion|The 'security software evasion' Subcapability indicates that the malware instance is able to evade security software (e.g., anti-virus tools).|
-|self-modification|The 'self-modification' Subcapability indicates that the malware instance is able to modify itself.|
-|send data to c2 server|The 'send data to c2 server' Subcapability indicates that the malware instance is able to send some data to a command and control server.|
-|service provider security feature degradation|The ‘service provider security feature degradation’ Subcapability indicates that the malware instance is able to bypass or disable mobile device service provider security features that would otherwise identify or notify users of its presence.|
-|stored information theft|The 'stored information theft' Subcapability indicates that the malware instance is able to steal information stored on a system (e.g., files).|
-|system interface data capture|The 'system interface data capture' Subcapability indicates that the malware instance is able to capture data from a system's logical or physical interfaces, such as from a network interface.|
-|system operation integrity violation|The 'system operational integrity violation' Subcapability indicates that the malware instance is able to compromise the operational integrity of the system on which it is executing and/or one or more remote systems, e.g., by causing them to operate beyond their set of specified operational parameters.|
-|system re-infection|The 'system re-infection' Subcapability indicates that the malware instance is able to re-infect a system after one or more of its components have been removed.|
-|system state data capture|The 'system state data capture' Subcapability indicates that the malware instance is able to capture information about a system's state (e.g., data currently in its RAM).|
-|system update degradation|The 'system update degradation' Subcapability indicates that the malware instance is able to disable the downloading and installation of system updates and patches.|
-|user data theft|The 'user data theft' Subcapability indicates that the malware instance is able to steal data associated with one or more users (e.g., browser history).|
-|virtual entity destruction|The 'virtual entity destruction' Subcapability indicates that the malware instance is able to destroy a virtual entity.|
+|physical entity destruction|The 'physical entity destruction' Capability indicates that the malware instance is able to destroy physical entities.|
+|prevent artifact access|The 'prevent artifact access' Capability indicates that the malware instance is able to prevent its artifacts (e.g., files, registry keys, etc.) from being accessed.|
+|prevent artifact deletion|The 'prevent artifact deletion' Capability indicates that the malware instance is able to prevent its artifacts (e.g., files, registry keys, etc.) from being deleted.|
+|consume system resources|The 'consume system resources' Capability indicates that the malware instance is able to consume system resources for its own purposes, such as password cracking.|
+|receive data from c2 server|The 'receive data from c2 server' Capability indicates that the malware instance is able to receive some data from a command and control server.|
+|remote machine access|The 'remote machine access' Capability indicates that the malware instance is able to access one or more remote machines.|
+|remote machine infection|The 'remote machine infection' Capability indicates that the malware instance is able to self-propagate to a remote machine or infect a machine with malware that is different than itself.|
+|security software degradation|The 'security software degradation' Capability indicates that the malware instance is able to bypass or disable security programs running on a system, either by stopping them from executing or by making changes to their code or configuration parameters.|
+|security software evasion|The 'security software evasion' Capability indicates that the malware instance is able to evade security software (e.g., anti-virus tools).|
+|self-modification|The 'self-modification' Capability indicates that the malware instance is able to modify itself.|
+|send data to c2 server|The 'send data to c2 server' Capability indicates that the malware instance is able to send some data to a command and control server.|
+|service provider security feature degradation|The ‘service provider security feature degradation’ Capability indicates that the malware instance is able to bypass or disable mobile device service provider security features that would otherwise identify or notify users of its presence.|
+|stored information theft|The 'stored information theft' Capability indicates that the malware instance is able to steal information stored on a system (e.g., files).|
+|system interface data capture|The 'system interface data capture' Capability indicates that the malware instance is able to capture data from a system's logical or physical interfaces, such as from a network interface.|
+|system operation integrity violation|The 'system operational integrity violation' Capability indicates that the malware instance is able to compromise the operational integrity of the system on which it is executing and/or one or more remote systems, e.g., by causing them to operate beyond their set of specified operational parameters.|
+|system re-infection|The 'system re-infection' Capability indicates that the malware instance is able to re-infect a system after one or more of its components have been removed.|
+|system state data capture|The 'system state data capture' Capability indicates that the malware instance is able to capture information about a system's state (e.g., data currently in its RAM).|
+|system update degradation|The 'system update degradation' Capability indicates that the malware instance is able to disable the downloading and installation of system updates and patches.|
+|user data theft|The 'user data theft' Capability indicates that the malware instance is able to steal data associated with one or more users (e.g., browser history).|
+|virtual entity destruction|The 'virtual entity destruction' Capability indicates that the malware instance is able to destroy a virtual entity.|
 
 #### Example 
 
@@ -176,5 +176,4 @@ This change will not be backward compatible and is one of several revisions plan
 #### Requested Feedback
 
 1. Do the changes to the Capability data model with respect to deprecating Objectives in favor of Behaviors make sense?
-1. Should Capabilities and Subcapabilities be flattened into a single vocabulary, or would it make more sense to split them up?
 1. Do the values in the `CapabilityNameEnum-1.0` make sense?
