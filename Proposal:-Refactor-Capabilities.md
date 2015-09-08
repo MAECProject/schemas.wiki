@@ -38,7 +38,7 @@ Thus, after some further thinking along what the Capabilities data model should 
     * As organizational structures for the creation of a taxonomy of malware behaviors. 
 * A Capability can have one more Behaviors that represent its implementation in a Malware Instance. 
 * Accordingly, all existing Tactical Objectives should be recast as Behaviors; most Strategic Objectives, with a few exceptions (explained below), should be recast as Behaviors as well. 
-    * Certain existing Strategic Objectives (e.g., "anti-vm") that are at a high enough level of abstraction compared to others (e.g., "patch operating system files") should be recast as Subcapabilities.
+    * Certain existing Strategic Objectives (e.g., "anti-vm") that are at a high enough level of abstraction compared to others (e.g., "patch operating system files") should be recast as more abstract Capabilities.
 * Strategic and Tactical Objectives should be deprecated.
 
 ##### Implementation
