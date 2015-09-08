@@ -32,12 +32,11 @@ While this sort of breakdown made sense on paper, after the release of MAEC v4.1
 
 Thus, after some further thinking along what the Capabilities data model should encompass, we came to the following conclusions:
 
-* A Capability corresponds to a high-level ability that a malware instance possesses.
-* Because some Capabilities are more abstract than others, they may have one or more **Subcapabilities**, which represent a more granular characterization of a Capability. Not all Capabilities have Subcapabilities. E.g., "hide executing code" is a Subcapability of the "anti-detection" Capability.
-* Capabilities and Subcapabilities have two primary purposes:
+* A Capability corresponds to a high-level ability that a malware instance possesses. Some Capabilities are intentionally more abstract than others (e.g., "persistence" versus "continuous execution"), in order to more generally serve as a label for identifying the particular abilities possessed by a malware instance. 
+* Capabilities have two primary purposes:
     * Specifying, at a high level, the abilities of a malware instance.
     * As organizational structures for the creation of a taxonomy of malware behaviors. 
-* A Capability or Subcapability can have one more Behaviors that represent its implementation in a Malware Instance. 
+* A Capability can have one more Behaviors that represent its implementation in a Malware Instance. 
 * Accordingly, all existing Tactical Objectives should be recast as Behaviors; most Strategic Objectives, with a few exceptions (explained below), should be recast as Behaviors as well. 
     * Certain existing Strategic Objectives (e.g., "anti-vm") that are at a high enough level of abstraction compared to others (e.g., "patch operating system files") should be recast as Subcapabilities.
 * Strategic and Tactical Objectives should be deprecated.
@@ -47,7 +46,7 @@ Thus, after some further thinking along what the Capabilities data model should 
 There are two primary changes with regards to the implementation of Capabilities in the MAEC schema, based on the associated data model changes discussed above:
 
 * Strategic and Tactical Objectives are deprecated, and no longer included. 
-* Subcapabilities are now supported, but through re-use of the existing Capability structure and through a flattened vocabulary implementation. This is primarily for ease-of-use, as we felt that it wasn't useful to enforce a notional hierarchy of Capabilities/Subcapabilities in the MAEC serialization.
+* Additional, less abstract Capabilities, are now included in the default Capabilities vocabulary.
 
 Accordingly, this entails that the refactored `CapabilityType`, found in the MAEC Core (formerly MAEC Bundle) schema, should have the following fields:
 
@@ -55,8 +54,8 @@ Accordingly, this entails that the refactored `CapabilityType`, found in the MAE
 |----|----|----|----|
 |@id|`xs:QName`|1|The required id field specifies a unique id for this Capability.|
 |@reference|`xs:anyURI`|0-1|The reference field specifies the URL of the corresponding entry in the MAEC Semantic MediaWiki for the Capability.|
-|Name|`cyboxCommon:ControlledVocabularyStringType`|1|The required Name field captures the name of the Capability or Subcapability. The default vocabulary for this field is the CapabilityNameVocab from the MAEC Default Vocabularies schema.|
-|Description|`cyboxCommon:StructuredTextType`|0-1|The Description field contains a basic textual description of the Capability or Subcapability.|
+|Name|`cyboxCommon:ControlledVocabularyStringType`|1|The required Name field captures the name of the Capability. The default vocabulary for this field is the CapabilityNameVocab from the MAEC Default Vocabularies schema.|
+|Description|`cyboxCommon:StructuredTextType`|0-1|The Description field contains a basic textual description of the Capability.|
 |Property|`maecCore:CapabilityPropertyType`|0-N|The Property field permits the capture of a single property of the Capability, as a key/value pair. More than one property can be specified via multiple occurrences of this field.|
 |Behavior_Reference|`maecCore:BehaviorReferenceType`|0-N|The Behavior_Reference field captures a reference to a Behavior that serves as an implementation of the Capability.|
 
