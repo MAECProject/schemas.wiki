@@ -41,11 +41,26 @@ A new `RelationshipType` schema type would be defined in the MAEC Package schema
 |@target_id|`xs:QName`|1|The required target_id field specifies a reference to the ID of the entity in the MAEC document that corresponds to the target in the (source->target) relationship.|
 |@timestamp|`xs:dateTime`|0-1|The timestamp field specifies a timestamp that states when the relationship was created.|
 |Type|`cyboxCommon:ControlledVocabularyStringType`|1|The Type field specifies the type of relationship being expressed, and may make use of a defined controlled vocabulary when used with the xsi:type extension mechanism. The possible vocabularies for use with this field are the MalwareSubjectRelationshipTypeVocab, CapabilityObjectiveRelationshipTypeVocab, and GeneralRelationshipTypeVocab.|
+|Additional_Metadata|`maecPackage:RelationshipMetadataType`|0-1|The Additional_Metadata field captures any additional metadata that may associated with the Relationship.|
 |Supporting_Reference|`maecPackage:EntityReferenceType`|0-*|The Supporting_Reference field references an entity in the MAEC document (e.g., Action or Object) that may support the Relationship.|
 
 ***
 
 Note that `maecPackage:EntityReferenceType` is defined in the <a href="https://github.com/MAECProject/schemas/wiki/Proposal:-Deprecate-MAEC-Bundle-(as-a-concept-and-output-format)">MAEC Bundle Deprecation proposal</a>.
+
+***
+
+A new abstract `RelationshipMetadataType` would be defined in the MAEC Package schema. Given that this is an abstract type, it is intended for extension by other types (like the `RelationshipDistanceMetadataType` below) and accordingly has no fields.
+
+Accordingly, a new `RelationshipDistanceMetadataType` would be defined in the MAEC Package schema, for capturing distance measures between the source and target in a relationship, and is most applicable to Malware Subjects and CybOX Objects. This type would extend the `RelationshipMetadataType` with the following fields:
+
+|Field|Type|Multiplicity|Description|
+|----|----|----|----|
+|Distance_Score|`xs:double`|1|The required Distance_Score field captures the distance score between the source and target in the relationship. This is most commonly represented as a floating point value between zero and one (with a higher value representing a greater distance between the two), e.g., "0.62".|
+|Algorithm_Name|`xs:string`|0-1|The Algorithm_Name field captures the name of the algorithm used in calculating the distance score specified in the Distance_Score field.|
+|Algorithm_Version|`xs:string`|0-1|The Algorithm_Version field captures the version of the algorithm used in calculating the distance score specified in the Distance_Score field.|
+
+Additional extensions of the `RelationshipMetadataType`, for capturing other types of relationship metadata, may be defined in future versions of MAEC.
 
 ***
 
