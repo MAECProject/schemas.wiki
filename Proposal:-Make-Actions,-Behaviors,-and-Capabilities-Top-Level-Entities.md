@@ -14,6 +14,8 @@ This proposal is related to the following proposed changes to the schema:
 * https://github.com/MAECProject/schemas/wiki/Proposal:-Make-Relationships-Top-Level-Entities
 * https://github.com/MAECProject/schemas/wiki/Proposal:-Make-CybOX-Objects-Top-Level-Entities
 * https://github.com/MAECProject/schemas/wiki/Proposal:-Make-Tools-Top-Level-Entities
+* https://github.com/MAECProject/schemas/wiki/Proposal:-Refactor-Capabilities
+* https://github.com/MAECProject/schemas/wiki/Proposal:-Refactor-Behaviors
 
 #### Proposal
 
@@ -121,4 +123,3 @@ This change will not be backward compatible and is one of several revisions plan
 #### Requested Feedback
 
 1. Should Actions, Behaviors, and Capabilities be captured as top-level entities?
-
