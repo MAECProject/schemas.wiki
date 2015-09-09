@@ -5,7 +5,7 @@ The vast majority of major, non backwards compatible changes in MAEC 5.0 revolve
 
 * 1 schema (MAEC Container)
 * 2 output formats (MAEC Bundle, MAEC Container)
-* ~35 schema types (final count still ongoing)
+* ~45 schema types (final count still ongoing)
 
 Highlighted below are the most critical changes in this regard.
 
