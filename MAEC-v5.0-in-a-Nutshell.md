@@ -259,6 +259,7 @@ The notional MAEC 5.0 example below demonstrates the following changes:
 * Generalized Collections
 * Refactored Malware Actions
 * Refactored Capabilities
+* Refactored Behaviors
 
 ```xml
 <maecPackage:MAEC_Package id="example:package-1" schema_version="5.0">
@@ -320,6 +321,13 @@ The notional MAEC 5.0 example below demonstrates the following changes:
   </maecPackage:Action>
  </maecPackage:Actions>
 
+ <maecPackage:Behaviors>
+   <maecCore:Behavior id="example:behavior-1" status="Success">
+     <maecCore:Name xsi:type="maecVocabs:BehaviorNameVocab-1.0">persist after system reboot</maecCore:Name>
+     <maecCore:Action_Reference action_id="example:action-1"/>
+   </maecCore:Behavior>
+ </maecPackage:Behaviors>
+
  <maecPackage:Capabilities>
    <maecCore:Capability id="example:capability-1">
      <maecCore:Name xsi:type="maecVocabs:CapabilityNameVocab-1.0">persistence</Name>
@@ -367,10 +375,6 @@ The notional MAEC 5.0 example below demonstrates the following changes:
   
   <maecPackage:Malware_Subject id="example:malware_subject-3">
    <maecPackage:Instance_Properties object_idref="example:object-3"/>
-   <maecPackage:Capabilities>
-     <maecPackage:Capability_Reference capability_idref="example:capability-1"/>
-     <maecPackage:Capability_Reference capability_idref="example:capability-2"/>
-   </maecPackage:Capabilities>
    <maecPackage:Actions>
     <maecPackage:Action_Reference action_idref="example:action-1"/>
    </maecPackage:Actions>
@@ -378,6 +382,13 @@ The notional MAEC 5.0 example below demonstrates the following changes:
   
   <maecPackage:Malware_Subject id="example:malware_subject-4">
    <maecPackage:Instance_Properties object_idref="example:object-4"/>
+   <maecPackage:Capabilities>
+     <maecPackage:Capability_Reference capability_idref="example:capability-1"/>
+     <maecPackage:Capability_Reference capability_idref="example:capability-2"/>
+   </maecPackage:Capabilities>
+   <maecPackage:Behaviors>
+     <maecPackage:Behavior_Reference behavior_idref="example:behavior-1"/>
+   </maecPackage:Behaviors>
    <maecPackage:Actions>
     <maecPackage:Action_Reference action_idref="example:action-2"/>
    </maecPackage:Actions>
