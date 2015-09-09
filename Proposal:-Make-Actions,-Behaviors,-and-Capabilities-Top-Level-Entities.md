@@ -71,15 +71,15 @@ This example assumes that all related proposals will be implemented.
   </Objects>
     
   <Capabilities>
-    <Capability id="maec-tst-cpb-1" name="persistence"/>
+    <Capability id="maec-tst-cpb-1">
+      <Name xsi:type="maecVocabs:CapabilityNameVocab-1.0">persistence</Name>
+    </Capability>
   </Capabilities>
     
   <Behaviors>
     <Behavior id="maec-tst-bhv-1">
-      <Description>System Reboot Persistence via Registry Startup</maecCore:Description>
-      <Action_Composition>
-        <Action_Reference action_id="maec-tst-act-1"/>
-      </Action_Composition>
+      <Name xsi:type="maecVocabs:BehaviorNameVocab-1.0">persist after system reboot</Name>
+      <Action_Reference action_id="maec-tst-act-1"/>
     </Behavior>
   </Behaviors>
     
