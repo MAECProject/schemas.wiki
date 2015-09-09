@@ -160,7 +160,7 @@ Illustrating the nature of these changes is best done through an example, so bel
      <maecBundle:Capabilities>
        <maecBundle:Capability id="example:capability-1" name="persistence">
          <maecBundle:Strategic_Objective id="example:objective-1">
-           <maecBundle:Name xsi:type="maecVocabs:PersistenceStrategicObjectivesVocab-1.0">persist to   continuously execute on system</maecBundle:Name>
+           <maecBundle:Name xsi:type="maecVocabs:PersistenceStrategicObjectivesVocab-1.0">persist to  continuously execute on system</maecBundle:Name>
         </maecBundle:Strategic_Objective>
        </maecBundle:Capability>
      </maecBundle:Capabilities>
