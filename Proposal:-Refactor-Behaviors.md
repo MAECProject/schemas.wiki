@@ -27,19 +27,19 @@ Accordingly, this entails that the refactored `BehaviorType`, found in the MAEC 
 |@reference|`xs:anyURI`|0-1|The reference field specifies the URL of the corresponding entry in the MAEC Semantic MediaWiki for the Behavior.|
 |Name|`cyboxCommon:ControlledVocabularyStringType`|1|The required Name field captures the name of the Behavior. The default vocabulary for this field is the BehaviorNameVocab from the MAEC Default Vocabularies schema.|
 |Description|`cyboxCommon:StructuredTextType`|0-1|The Description field contains a basic textual description of the Behavior.|
-|Property|`maecCore:BehaviorPropertyType`|0-N|The Property field permits the capture of a single property of the Behavior, as a key/value pair. More than one property can be specified via multiple occurrences of this field.|
+|Attribute|`maecCore:BehaviorAttributeType`|0-N|The Attribute field permits the capture of a single attribute of the Behavior, as a key/value pair. More than one attribute can be specified via multiple occurrences of this field.|
 |Action_Reference|`maecCore:BehavioralActionReferenceType`|0-N|The Action_Reference field specifies a reference to a single Action that serves as the underlying implementation of the Behavior. More than one such Action can be referenced via multiple occurrences of this field.|
 
-Note that the new `Property` field replaces the previous `Purpose` field. The primary intent of the `Purpose` field was to identify any vulnerabilities exploited by the Behavior, which can now be stated as a property (see below for example). 
+Note that the new `Attribute` field replaces the previous `Purpose` field in terms of functionality. The primary intent of the `Purpose` field was to identify any vulnerabilities exploited by the Behavior, which can now be stated as an attribute (see below for example). 
 
 ***
 
-The new `BehaviorPropertyType` is very similar to the `CapabilityPropertyType` and therefore should have the following fields:
+The new `BehaviorAttributeType` is very similar to the `CapabilityAttributeType` and therefore should have the following fields:
 
 |Field|Type|Multiplicity|Description|
 |----|----|----|----|
-|Name|`cyboxCommon:ControlledVocabularyStringType`|0-1|The Name field specifies the name of the Behavioral property being captured. The name can be either free form text or a standardized value from a vocabulary included in the MAEC Default Vocabularies schema. The default vocabulary for this field is the BehaviorPropertyNameVocab from the MAEC Default Vocabularies schema.|
-|Value|`xs:string`|0-1|The Value field specifies the value of the Behavioral property being captured.|
+|Name|`cyboxCommon:ControlledVocabularyStringType`|0-1|The Name field specifies the name of the Behavioral attribute being captured. The name can be either free form text or a standardized value from a vocabulary included in the MAEC Default Vocabularies schema. The default vocabulary for this field is the BehaviorAttributeNameVocab from the MAEC Default Vocabularies schema.|
+|Value|`xs:string`|0-1|The Value field specifies the value of the Behavioral attribute being captured.|
 
 ***
 
@@ -58,9 +58,9 @@ Based on the above changes, the following types found in the MAEC Core (formerly
 The following vocabulary related changes will be made:
 
 * A new vocabulary of Behavior names, `BehaviorNameVocab-1.0`, will be created, along with a corresponding enumeration, the `BehaviorNameEnum-1.0`.
-* A new vocabulary of Behavior property names, `BehaviorPropertyNameVocab-1.0`, will be created, along with a corresponding enumeration, the `BehaviorPropertyNameEnum-1.0`.             
+* A new vocabulary of Behavior property names, `BehaviorAttributeNameVocab-1.0`, will be created, along with a corresponding enumeration, the `BehaviorAttributeNameEnum-1.0`.             
       
-The new `BehaviorPropertyEnum-1.0` will have the following values:      
+The new `BehaviorAttributeEnum-1.0` will have the following values:      
 
 |Value|Description|
 |----|----|
@@ -104,4 +104,4 @@ This change will not be backward compatible and is one of several revisions plan
 #### Requested Feedback
 
 1. Do the changes to the `BehaviorType` and its fields make sense?
-1. Do the corresponding vocabulary-related changes around Behaviors make sense? Are there any values that are missing from the `BehaviorNameVocab` and `BehaviorPropertyNameVocab`?
+1. Do the corresponding vocabulary-related changes around Behaviors make sense? Are there any values that are missing from the `BehaviorNameVocab` and `BehaviorAttributeNameVocab`?
