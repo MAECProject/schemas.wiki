@@ -250,6 +250,7 @@ The notional MAEC 5.0 example below demonstrates the following changes:
 * Top-level Relationships
 * Generalized Collections
 * Refactored Malware Actions
+* Refactored Capabilities
 
 ```xml
 <maecPackage:MAEC_Package id="example:package-1" schema_version="5.0">
