@@ -310,6 +310,15 @@ The notional MAEC 5.0 example below demonstrates the following changes:
    <maecCore:Associated_Object_Reference object_idref="example:object-7" association_type="output"/>
   </maecPackage:Action>
  </maecPackage:Actions>
+
+ <maecPackage:Capabilities>
+   <maecCore:Capability id="example:capability-1">
+     <maecCore:Name xsi:type="maecVocabs:CapabilityNameVocab-1.0">persistence</Name>
+   </maecCore:Capability>
+   <maecCore:Capability id="example:capability-2">
+     <maecCore:Name xsi:type="maecVocabs:CapabilityNameVocab-1.0">continuous execution</Name>
+   </maecCore:Capability>
+ </maecPackage:Capabilities>
  
  <maecPackage:Relationships>
   <maecPackage:Relationship id="example:relationship-1" source_idref="example:malware_subject-1" target_idref="example:malware_subject-2">
