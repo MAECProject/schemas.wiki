@@ -1,5 +1,5 @@
 Status: **OPEN**  
-Focus: New feature additions, further refactoring
+Focus: _New feature additions, further refactoring_
 
 **Comments close on September 24th, 2015**
 
