@@ -56,7 +56,7 @@ Accordingly, this entails that the refactored `CapabilityType`, found in the MAE
 |@reference|`xs:anyURI`|0-1|The reference field specifies the URL of the corresponding entry in the MAEC Semantic MediaWiki for the Capability.|
 |Name|`cyboxCommon:ControlledVocabularyStringType`|1|The required Name field captures the name of the Capability. The default vocabulary for this field is the CapabilityNameVocab from the MAEC Default Vocabularies schema.|
 |Description|`cyboxCommon:StructuredTextType`|0-1|The Description field contains a basic textual description of the Capability.|
-|Property|`maecCore:CapabilityPropertyType`|0-N|The Property field permits the capture of a single property of the Capability, as a key/value pair. More than one property can be specified via multiple occurrences of this field.|
+|Attribute|`maecCore:CapabilityAttributeType`|0-N|The Attribute field permits the capture of a single attribute of the Capability, as a key/value pair. More than one attribute can be specified via multiple occurrences of this field.|
 |Behavior_Reference|`maecCore:BehaviorReferenceType`|0-N|The Behavior_Reference field captures a reference to a Behavior that serves as an implementation of the Capability.|
 
 ***
