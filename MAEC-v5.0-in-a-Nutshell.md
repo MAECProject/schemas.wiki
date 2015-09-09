@@ -358,6 +358,10 @@ The notional MAEC 5.0 example below demonstrates the following changes:
   
   <maecPackage:Malware_Subject id="example:malware_subject-3">
    <maecPackage:Instance_Properties object_idref="example:object-3"/>
+   <maecPackage:Capabilities>
+     <maecPackage:Capability_Reference capability_idref="example:capability-1"/>
+     <maecPackage:Capability_Reference capability_idref="example:capability-2"/>
+   </maecPackage:Capabilities>
    <maecPackage:Actions>
     <maecPackage:Action_Reference action_idref="example:action-1"/>
    </maecPackage:Actions>
