@@ -324,7 +324,7 @@ The notional MAEC 5.0 example below demonstrates the following changes:
  <maecPackage:Behaviors>
    <maecCore:Behavior id="example:behavior-1" status="Success">
      <maecCore:Name xsi:type="maecVocabs:BehaviorNameVocab-1.0">persist after system reboot</maecCore:Name>
-     <maecCore:Action_Reference action_id="example:action-1"/>
+     <maecCore:Action_Reference action_id="example:action-2"/>
    </maecCore:Behavior>
  </maecPackage:Behaviors>
 
