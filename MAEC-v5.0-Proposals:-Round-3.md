@@ -12,9 +12,7 @@ Focus: New feature additions, further refactoring
 (https://github.com/MAECProject/schemas/wiki/Proposal:-Add-Field-to-AVClassificationType-to-Indicate-AV-Tool-Detection)
 * [Proposal: Add Field to MalwareSubjectType to Capture Static Features]
 (https://github.com/MAECProject/schemas/wiki/Proposal:-Add-Field-to-MalwareSubjectType-to-Capture-Static-Features)
-* [Proposal: Add Support for Characterizing Interesting Data]
-(https://github.com/MAECProject/schemas/wiki/Proposal:-Add-Support-for-Characterizing-Interesting-Data)
 * [Proposal: Make Relationships Top-level Entities](https://github.com/MAECProject/schemas/wiki/Proposal:-Make-Relationships-Top-Level-Entities)
-     * This proposal was updated from its previous iteration to add support for capturing distance scores as part of a relationship.
+     * This proposal was included in a previous round. It has been updated from its previous iteration to add support for capturing distance scores as part of a relationship, and therefore we have re-opened it for comment.
 * [Proposal: Make Collections Top-level Entities](https://github.com/MAECProject/schemas/wiki/Proposal:-Make-Collections-Top-Level-Entities)
-     * This proposal was updated from its previous iteration to add support for the capture of clustering metadata that may be associated with a collection.
+     * This proposal was included in a previous round. It has been updated from its previous iteration to add support for the capture of clustering metadata that may be associated with a collection, and therefore we have re-opened it for comment.
