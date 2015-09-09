@@ -157,6 +157,13 @@ Illustrating the nature of these changes is best done through an example, so bel
    </maecPackage:Malware_Instance_Object_Attributes>
    <maecPackage:Findings_Bundles>
     <maecPackage:Bundle id="example:bundle-1" defined_subject="False">
+     <maecBundle:Capabilities>
+       <maecBundle:Capability id="example:capability-1" name="persistence">
+         <maecBundle:Strategic_Objective id="example:objective-1">
+           <maecBundle:Name xsi:type="maecVocabs:PersistenceStrategicObjectivesVocab-1.0">persist to   continuously execute on system</maecBundle:Name>
+        </maecBundle:Strategic_Objective>
+       </maecBundle:Capability>
+     </maecBundle:Capabilities>
      <maecBundle:Actions>
       <maecBundle:Action id="example:action-1"  action_status="Success">
        <cybox:Name xsi:type="maecVocabs:FileActionNameVocab-1.0">create file</cybox:Name>
