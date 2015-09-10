@@ -66,6 +66,10 @@ The following existing types found in the MAEC Core (formerly MAEC Bundle) schem
 * `CapabilityObjectiveType`
 * `CapabilityObjectiveReferenceType`
 
+The following existing types found in the MAEC Core (formerly MAEC Bundle) schema will be renamed:
+
+* `CapabilityPropertyType` will be renamed to `CapabilityAttributeType`
+
 ***
 
 The following vocabulary related changes will be made:
