@@ -41,7 +41,7 @@ Thus, after some further thinking along what the Capabilities data model should 
     * Certain existing Strategic Objectives (e.g., "anti-vm") that are at a high enough level of abstraction compared to others (e.g., "patch operating system files") should be recast as more abstract Capabilities.
 * Strategic and Tactical Objectives should be deprecated.
 
-##### Implementation
+##### Schema Implementation
 
 There are two primary changes with regards to the implementation of Capabilities in the MAEC schema, based on the associated data model changes discussed above:
 
