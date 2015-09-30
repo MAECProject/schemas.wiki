@@ -1,7 +1,5 @@
-Status: **OPEN**  
+Status: **CLOSED**  
 Focus: _New feature additions, further refactoring_
-
-**Comments close on September 24th, 2015**
 
 * [Proposal: Refactor Capabilities](https://github.com/MAECProject/schemas/wiki/Proposal:-Refactor-Capabilities)
 * [Proposal: Refactor Behaviors](https://github.com/MAECProject/schemas/wiki/Proposal:-Refactor-Behaviors)
