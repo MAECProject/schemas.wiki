@@ -4,12 +4,12 @@ Focus: **Refactoring for simplicity and ease of use**
 Comments close on **August 20th, 2015**
 
 * [Proposal: Deprecate MAEC Bundle (as a concept and output format)](https://github.com/MAECProject/schemas/wiki/Proposal:-Deprecate-MAEC-Bundle-(as-a-concept-and-output-format))
-    * Status: Implemented
+    * **Implemented**
 * [Proposal: Deprecate MAEC Container](https://github.com/MAECProject/schemas/wiki/Proposal:-Deprecate-MAEC-Container)
-    * Status: Implemented
+    * **Implemented**
 * [Proposal: Deprecate MAEC Candidate Indicators in Favor of STIX Indicators]
 (https://github.com/MAECProject/schemas/wiki/Proposal:-Deprecate-MAEC-Candidate-Indicators-in-Favor-of-STIX-Indicators)
-    * Status: Implemented
+    * **Implemented**
 * [Proposal: Refactor Malware Actions]
 (https://github.com/MAECProject/schemas/wiki/Proposal:-Refactor-Malware-Actions)
 * [Proposal: Make Collections Top Level Entities](https://github.com/MAECProject/schemas/wiki/Proposal:-Make-Collections-Top-Level-Entities)
