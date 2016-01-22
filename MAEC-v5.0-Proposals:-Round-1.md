@@ -3,9 +3,9 @@ Status: **Closed**
 **Comments closed on July 28th**
 
 * [Proposal: Add Ability to Capture Common Malware/Family Names](https://github.com/MAECProject/schemas/wiki/Proposal:-Add-Ability-to-Capture-Common-Malware-Family-Names)
-    * Status: will be implemented, based on discussed changes.
+    * Status: Implemented.
 * [Proposal: Modify MalwareLabelEnum Enumeration](https://github.com/MAECProject/schemas/wiki/Proposal:-Modify-MalwareLabelEnum-Enumeration)
-    * Status: will be implemented.
+    * Status: Implemented.
 * [Proposal: Rename Malware_Instance_Object_Attributes Field](https://github.com/MAECProject/schemas/wiki/Proposal:-Rename-Malware_Instance_Object_Attributes-Field)
     * Status: will be implemented, based on discussed changes.
     * **Implemented**
