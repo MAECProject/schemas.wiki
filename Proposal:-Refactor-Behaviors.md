@@ -80,12 +80,12 @@ The new `BehaviorNameEnum-1.0` will incorporate all Behavior values marked as no
 
 **Before this change - MAEC 4.1**
 ```xml
-<maecCore:Behavior id="example:behavior-1" status="Success">
-  <maecCore:Description>Anti-virus software checking behavior.</maecCore:Description>
-  <maecCore:Action_Composition>
-    <maecCore:Action_Reference action_id="example:action-1"/>
-  </maecCore:Action_Composition>
-</maecCore:Behavior>
+<maecBundle:Behavior id="example:behavior-1" status="Success">
+  <maecBundle:Description>Anti-virus software checking behavior.</maecBundle:Description>
+  <maecBundle:Action_Composition>
+    <maecBundle:Action_Reference action_id="example:action-1"/>
+  </maecBundle:Action_Composition>
+</maecBundle:Behavior>
 ```
 
 Note that in MAEC 4.1 (and prior), there was no standard way of naming or otherwise identifying Behaviors; instead, it was done through the free-form Description field.
