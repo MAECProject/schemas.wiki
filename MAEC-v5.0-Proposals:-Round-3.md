@@ -14,6 +14,7 @@ Focus: _New feature additions, further refactoring_
     * **Implemented**
 * [Proposal: Add Field to MalwareSubjectType to Capture Static Features]
 (https://github.com/MAECProject/schemas/wiki/Proposal:-Add-Field-to-MalwareSubjectType-to-Capture-Static-Features)
+    * **Implemented**
 * [Proposal: Make Relationships Top-level Entities](https://github.com/MAECProject/schemas/wiki/Proposal:-Make-Relationships-Top-Level-Entities)
      * This proposal was included in a previous round. It has been updated from its previous iteration to add support for capturing distance scores as part of a relationship, and therefore we have re-opened it for comment.
 * [Proposal: Make Collections Top-level Entities](https://github.com/MAECProject/schemas/wiki/Proposal:-Make-Collections-Top-Level-Entities)
