@@ -11,6 +11,7 @@ Focus: _New feature additions, further refactoring_
     * **Implemented**
 * [Proposal: Add Field to AVClassificationType to Indicate AV Tool Detection]
 (https://github.com/MAECProject/schemas/wiki/Proposal:-Add-Field-to-AVClassificationType-to-Indicate-AV-Tool-Detection)
+    * **Implemented**
 * [Proposal: Add Field to MalwareSubjectType to Capture Static Features]
 (https://github.com/MAECProject/schemas/wiki/Proposal:-Add-Field-to-MalwareSubjectType-to-Capture-Static-Features)
 * [Proposal: Make Relationships Top-level Entities](https://github.com/MAECProject/schemas/wiki/Proposal:-Make-Relationships-Top-Level-Entities)
