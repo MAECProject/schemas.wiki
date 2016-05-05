@@ -6,6 +6,7 @@ Focus: _New feature additions, further refactoring_
 * [Proposal: Refactor Behaviors](https://github.com/MAECProject/schemas/wiki/Proposal:-Refactor-Behaviors)
     * **Implemented**
 * [Proposal: Make Actions, Behaviors, and Capabilities Top-level Entities](https://github.com/MAECProject/schemas/wiki/Proposal:-Make-Actions,-Behaviors,-and-Capabilities-Top-Level-Entities)
+    * **Implemented**
 * [Proposal: Allow AV Classifications to be captured for any CybOX Object]
 (https://github.com/MAECProject/schemas/wiki/Proposal:-Allow-AV-Classifications-to-be-captured-for-any-CybOX-Object)
     * **Implemented**
