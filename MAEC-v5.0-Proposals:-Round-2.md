@@ -14,6 +14,7 @@ Comments close on **August 20th, 2015**
 (https://github.com/MAECProject/schemas/wiki/Proposal:-Refactor-Malware-Actions)
     * **Implemented**
 * [Proposal: Make Collections Top Level Entities](https://github.com/MAECProject/schemas/wiki/Proposal:-Make-Collections-Top-Level-Entities)
+    * **Implemented**
 * [Proposal: Make Tools Top Level Entities](https://github.com/MAECProject/schemas/wiki/Proposal:-Make-Tools-Top-Level-Entities)
 * [Proposal: Make Relationships Top Level Entities](https://github.com/MAECProject/schemas/wiki/Proposal:-Make-Relationships-Top-Level-Entities)
 * [Proposal: Make CybOX Objects Top Level Entities](https://github.com/MAECProject/schemas/wiki/Proposal:-Make-CybOX-Objects-Top-Level-Entities)
