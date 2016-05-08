@@ -18,5 +18,6 @@ Comments close on **August 20th, 2015**
 * [Proposal: Make Tools Top Level Entities](https://github.com/MAECProject/schemas/wiki/Proposal:-Make-Tools-Top-Level-Entities)
     * **Implemented**
 * [Proposal: Make Relationships Top Level Entities](https://github.com/MAECProject/schemas/wiki/Proposal:-Make-Relationships-Top-Level-Entities)
+    * **Implemented**
 * [Proposal: Make CybOX Objects Top Level Entities](https://github.com/MAECProject/schemas/wiki/Proposal:-Make-CybOX-Objects-Top-Level-Entities)
     * **Implemented**
